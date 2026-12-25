@@ -1,0 +1,261 @@
+# MESSAGE boxes: file | heading (empty = MESSAGE stays) | text; \n = new line. Same texts as the PS1 game (panels.txt) where the Japanese is the same.
+26f7||Commands for everything to do with information, such as checking data and funding the Intelligence bureau.
+26f8||Select an area, then give it military orders: move units, build weapons, manage personnel and so on.
+26f9||Commands for weapon development and military research. Research makes new weapon proposals available for development.
+26fa||Ask enemy armies and neutral powers for help, or offer aid. Diplomacy changes your relations with each power, and good or bad relations change what you can do and how well it works.
+26fb||Save the game data or change the game settings.\n\nMake a habit of saving often.
+26fc||Save your game data. Make a habit of saving often.
+26fd||Carry out special plans proposed by your staff. They can turn the game in your favor.\n\n<Advice>\nA Speech can be given once per turn. It works best just before an offensive.
+26fe||End the strategy phase and go on to the setup phase. This can't be cancelled, so take care.
+26ff||View information on your own and enemy armies. Fund Intelligence to raise its ability and you will see more detailed data.\n\n<Advice>\nSwitch between armies with the L1 and R1 buttons.
+2700||Put funds into the Intelligence bureau. With funding it can obtain enemy information, enemy technology and enemy development plans.\n\n<Advice>\nSome events change depending on the state of Intelligence. Play and find out.
+2701||Select a unit from the list to view its details.
+2702||Select a character from the list to view the details.
+2703||Select a weapon from the list to view its details.
+2704||Select an area from the list to view its details.
+2705||Select and command the units in the area. Before a battle you can change their armament or form, load them onto carriers, combine them, merge them and more.
+2706||Move units in this area to another area.\nMoving to some special enemy areas requires a special operation first, so take care.\n\n<Advice>\nLoad units onto transport ships and planes to move them around smoothly.
+2707||Launch units in this area into space. Units without launch ability can't do this, so take care.\n\n<Advice>\nSome weapons can launch once they transform. Try to find them.
+2708||Send units in this area down to Earth. Units without re-entry ability can't do this, so take care.\n\n<Advice>\nSome weapons become able to re-enter once they transform. Try to find them.
+2709||Build weapons in a special area. This costs funds and resources. If you are short of either, you can't build, so take care.\n\n<Advice>\nEach special area can build up to 8 units at a time. Plan ahead, keeping the building time in mind.
+270a||Replace the lost machines of units in this area. This costs funds and resources. If you are short of either, you can't refill, so take care.\n\n<Advice>\nUnlike building, refilling takes no time, and it can be done in normal areas too.
+270b||Scrap units you don't need in this area and recover their resources.\n\n<Advice>\nScrapping returns all the resources spent on building the unit. Make good use of it.
+270c||Manage the characters assigned to units in this area and those not assigned. You can Assign, Dismiss or Promote them.
+270d||View the battle map of the area. Check the terrain and station the units that suit it best.
+270e||Load units onto weapons able to carry them. Use this to transport slow units, to launch into space or for re-entry to Earth.\n\n<Advice>\nLoaded units recover durability, supplies and fatigue. Make good use of it.
+270f||Deploy the units on board. Once deployed, they can be used just like normal units.
+2710||Change a weapon's armament. Its abilities change with it, so choose what suits the situation.\nSome weapons can change their armament at any time.\n\n<Advice>\nSome armaments can only be used after you develop them and then fit them with Modify > Special Arms.
+2711||Change a weapon's form. Its abilities change completely, so choose what suits the situation.\n\n<Advice>\nSome weapons gain special abilities such as launch or re-entry by transforming.
+2712||Combine two weapons into one. Their abilities change, so try various combinations.\n\n<Advice>\nIf both units have a character, the one in the unit being joined becomes unassigned. Take care.
+2713||Separate one weapon into two.\n\n<Advice>\nYou can't separate when you have the maximum number of units. Take care.
+2714||Merge two units of the same weapon into one. This lets you restore a unit's numbers even during a battle.\n\n<Advice>\nIf both units have a character, the one in the unit being joined becomes unassigned. Take care.
+2715||View the abilities of a unit: the data of the weapon and of the character assigned to it.
+2716||Lists the mobile suits you can build.
+2717||Lists the mobile armors you can build.
+2718||Lists the vehicles (ground weapons) you can build.
+2719||Lists the aircraft (air weapons) you can build.
+271a||Lists the spacecraft (space weapons) you can build.
+271b||Lists the ships (space and naval weapons) you can build.
+271c||Assign characters to units in this area, whether they already have a unit here or none at all.\n\n<Advice>\nYou can assign and dismiss as often as you like. Put your characters in the areas that suit the situation best.
+271d||Dismiss a character from a unit in this area. The character becomes unassigned.\n\n<Advice>\nOn the same turn, the character can be assigned again within the same area. After one turn, the character can be assigned to units in any area.
+271e||Raise a character's rank. This requires merit points, which are earned by destroying enemies of high rank.\n\n<Advice>\nA higher rank widens the command range and improves the combat ability of nearby units.
+271f||Fund basic research to raise your basic technology level.\nIt mainly affects the development of vehicles, aircraft, spacecraft and ships.\n\n<Advice>\nIt also matters for MS and MA, so keep your research balanced.
+2720||Fund MS research to raise your MS technology level.\nIt mainly affects the development of MS.\n\n<Advice>\nSome MS can't be developed with MS technology alone. Research the other fields too.
+2721||Fund MA research to raise your MA technology level.\nIt mainly affects the development of MA.\n\n<Advice>\nSome MS can't be developed without MA technology. Keep your research balanced.
+2722||Select a development plan and develop a new weapon. It takes funds and time, so develop only the weapons the war situation calls for.\n\n<Advice>\nTo develop enemy weapons you need enemy technology. Use Intelligence to obtain it.
+2723||Ask an enemy army to withdraw from a contested area. If it does, the battle there ends. In return you will be asked for funds, and your relations will suffer.\n\n<Advice>\nYou can only ask this when the enemy has entered your area, not in an area that you attacked yourself.
+2724||Ask an enemy army for a temporary truce. For 3 turns there will be no fighting at all with that army. In return you will be asked for funds, and your relations will suffer.\n\n<Advice>\nAfter a truce request your relations drop sharply. Choose the moment well.
+2725||Ask an enemy army to attack another enemy area. It will then send units there to fight. In return you will be asked for funds, and your relations will suffer.\n\n<Advice>\nEven if you enter that area yourself, you can't fight side by side. You will be at war with them as with any other enemy unit.
+2726||Give aid to enemy armies, neutral powers and the war industry to improve relations. The kind of aid depends on the power and on your relations.\n\n<Advice>\nSide 6, the lunar cities, the Jupiter Fleet and the war industry bring you trade income and goods according to your relations.
+2727||Ask neutral powers and the war industry for help. The kind of help depends on the power and on your relations.\n\n<Advice>\nThe better your relations, the greater the effect of their help.
+2728||Make a backroom deal with the enemy's war industry. This lets you buy the enemy's development plans.\n\n<Advice>\nWith this command and Fund Intelligence, you can even play using nothing but enemy weapons.
+2729||Set the speaker output to stereo or monaural.
+272a||Set the volume of the voices.\nOFF turns the voices off completely.
+272b||Choose from three message speeds. If you are impatient, try playing with voices OFF and message speed FAST.
+272c||Set the talk events that take place at the start and end of battles.\nON shows the talk events, OFF skips them.
+272d||Skips the battle scenes. If you only want to see the results, turn this OFF. The game itself plays the same, so use it when you are short of time.
+272e||Shows the hex lines (grid) on the battle map. Turn them OFF for atmosphere, or ON for a clearer view of the situation.
+272f||For those who don't like fiddly controls. When this is ON, the computer handles the setup phase for you.\nYou can focus on strategy and the game moves faster, so use it whenever it suits you.
+2730||Saves the settings you have changed. Set the game up just the way you like it.\nThe DATABASE is updated at the same time, so be sure to use it.
+2731||Shows a small version of the battle map. Check the position of units and bases.\n\n<Advice>\nLook at the small map at the start of a turn and plan your operation. It gives you a quick grasp of the situation.
+2732||Check where on the world map this battle map is located.\n\n<Advice>\nUse it before you Enter another area or Retreat.
+2733||Lists the units on the battle map. Pick a unit from the list and the cursor jumps to it.
+2734||Stop playing and save your progress.\nChoose CONTINUE on the title screen to resume the game.
+2735||End the setup phase and go on to the attack phase.\nAll the attacks and bombardments you have set are then carried out at once, so check that nothing is wrong or forgotten.
+2736||Move the unit. Moving uses up supplies, so keep an eye on them.\n\n<Advice>\nUnits move quickly along lines you control (lines in your own color).
+2737||Stay where you are. Use this after moving, when there is nothing you can do or want to do.
+2738||Capture a base. A captured base becomes your territory, where units can resupply and recover durability.\n\n<Advice>\nA base must be linked to your other bases by lines, or it can't resupply units.
+2739||Descend to an area on Earth. You can only do this on a re-entry point, marked with a green frame.\n\n<Advice>\nUnits without re-entry ability can't do this. Check the weapon data.
+273a||Enter an enemy area. The unit moves to that area, and battle begins there on the next turn.\n\n<Advice>\nUsed well, this can disrupt the enemy's supplies and reinforcements.
+273b||Retreat to one of your own areas. Use this when you seem to be losing.\n\n<Advice>\nTo find out about an enemy country, send in a fast unit or a scout plane and retreat at once. Give it a try.
+273c||Set an attack on an enemy unit. When you end the setup phase, the attack phase begins and your units engage the targets you set.\n\n<Advice>\nFighting uses up supplies equal to the action cost. With too few supplies you can't attack, so take care.
+273d||Cancels an attack or bombardment you have set. You can then choose another target, so use this to change your plans.
+273e||Search for unidentified enemy units. If you succeed, you can view the enemy unit's data, and your ranged weapons hit more often.\n\n<Advice>\nDense Minovsky particles lower the chance of success.
+273f||Change the battle order of stacked units.\n\n<Advice>\nThe further back a unit stands, the less likely it is to be attacked. Keep your important units as far back as you can.
+2740||Move a character to another unit in the same stack.\n\n<Advice>\nOn board a carrier, characters can switch between the ship and the machines it carries.
+2741||Change a weapon's armament. Its abilities change with it, so choose what suits the situation. Only possible while on board a carrier.\n\n<Advice>\nTo change armament you must first develop it, just like a new weapon.
+2742||Use a weapon's special abilities. There are many kinds, and good use of them can turn the game in your favor. Be sure to use them.
+2743||Scatter Minovsky particles. On those hexes ranged weapons hit less often and searches fail more often, among other effects.\n\n<Advice>\nScattered Minovsky particles thin out as time passes.
+2744||Create a beam disruption film on the map. It makes beam weapons useless. The effect wears off after one turn, so use it wisely.\n\n<Advice>\nYou can do great damage by teaming up with weapons that have powerful solid ammunition.
+2745||Set a target to bombard. When you end the setup phase, the attack phase begins and the target is bombarded. It hits a wide area, friend and foe alike, so take care.\n\n<Advice>\nIt takes supplies of twice the action cost. Try to save your supplies.
+2746||Change a weapon's armament. Its abilities change with it, so choose what suits the situation.\nSome weapons can change their armament at any time.\n\n<Advice>\nSome armaments can only be used after you develop them and then fit them with Modify > Special Arms.
+2747||Give supplies to other units. Only ships, large machines, submarines and the like can do this. Other weapons recover supplies on board a carrier or on bases and lines.\n\n<Advice>\nThis takes 300 supplies. Try to save your supplies.
+2748||Strike back at an attacking enemy unit. As with an attack, this costs supplies and causes fatigue.\n\n<Advice>\nSelect the target with the L1 and R1 buttons.
+2749||Defend against an enemy attack. You can't attack at all, but your evasion or defense rate goes up.\n\n<Advice>\nWorks well when defending a base or when supplies are low.
+274a||Use funds and resources to modify a weapon. You can create a machine made for its pilot, or machines suited to deserts, water and other terrain.\n\n<Advice>\nWeapons whose development is complete are added to the Modify menu.
+274b||Modify the machine to fit its current pilot.\n\nIt becomes that pilot's personal machine, and its performance improves greatly.\n\n<Advice>\nIf you change its pilot, a personal machine can no longer show its full performance.
+274c||Modify a weapon into a machine that performs well in ground combat.\n\nThe modified machine has better movement and attack power on the ground.
+274d||Modify a weapon into a machine that performs well in space combat.\n\nThe modified machine has better movement and attack power in space.
+274e||Modify a weapon into a machine that performs well in desert combat.\n\nThe modified machine has better movement and attack power in the desert.
+274f||Modify a weapon into a machine that performs well in underwater combat.\n\nThe modified machine has better movement and attack power in the water.
+2750||Strengthen a weapon's melee performance and modify it into a machine for close combat.\n\nIt will be powerful at close range, but its shooting performance goes down.
+2751||Strengthen a weapon's shooting performance and modify it into a machine for ranged combat.\n\nIts shooting performance improves greatly.
+2752||Strengthen a weapon's mobility and modify it into a high mobility machine.\n\nThis improves its movement on the map and its evasion in battle.
+2753||Upgrade a weapon to high performance.\n\nThis greatly improves its durability, attack power, movement and other abilities.
+2754||Strengthen a weapon's armor to greatly raise its durability.\n\nWith much higher durability it is harder to destroy, but its mobility goes down, so it is hit more easily.
+2755||Add a flight unit to a weapon that is able to ride one.\n\nUnits with a flight unit are riding it when they deploy from their carrier.\n\n<Advice>\nA weapon with a flight unit can't be modified in any other way until you use Drop Flight Unit.
+2756||Remove the flight unit from a weapon that has been given one.\n\nOnce it is removed, the weapon can be modified in other ways again.
+2757||Fit special arms, such as armament for bombardment or long-range attacks.\n\nSpecial Arms is then added to the weapon's Arms menu, and the special arms can be used.
+2758||Modify a weapon into a multi-purpose one, able to handle all kinds of situations.\n\nYou can also use this first and then modify the machine into something else.
+2759||Set the volume of the sound effects.\nOFF turns the sound effects off completely.
+275a||Set the volume of the BGM.\nOFF turns the BGM off completely.
+275b||Set the talk events that take place in the setup phase when you move a unit and certain conditions are met.\nON shows the talk events, OFF skips them.
+275c||Change the game settings.\n\nAdjust them to your own way of playing to enjoy the game in comfort.
+275d||Save your game data. Make a habit of saving often.
+275e||End the game and return to the title screen.\n\nYour game is not saved, so save it before you return to the title.
+275f||Delegate the actions of your units in the setup phase to the computer.\n\n<Advice>\nEven when Delegate is set to AUTO, you can still give units orders yourself.
+2760||Take off from the ground and rise into the air. In the air, units can move without being affected by the terrain.\n\n<Advice>\nWeapons in the air have less attack power but better movement.
+2761||Land on the ground. On the ground, units can use melee attacks and capture bases.\n\n<Advice>\nWeapons on the ground have less movement but better attack power.
+2762||Use the separation system to transform into a mobile suit.\n\nThe weapon returns to its former state when it is loaded onto a carrier.\n\n<Advice>\nAfter separating, a weapon has less movement but better attack power.
+2763||Use the escape system to get the pilot out of a unit whose durability has run low.\n\nThe unit is scrapped, and an escape unit appears on the map.\n\n<Advice>\nOnce a unit is destroyed, its pilot can no longer escape. Use this before that happens.
+2764||Scrap an HLV on the map.\n\n<Advice>\nUnlike Scrap in the strategy phase, you recover no resources. Use it only when you really must.
+2765||Change the game settings. Adjust them to your own way of playing to enjoy the game in comfort.
+2766||Set the sound output.\nChoose between stereo and mono.
+2767||Set the zoom of the map.\nChoose the one of the three levels that you find easiest to play with.
+2768|EXAM Research|Research the computer system EXAM. An MS equipped with EXAM can match the mobility of a Newtype even with an ordinary pilot.\n\n<Effects>\n- High-performance weapons with EXAM
+2769|GM Upgrade Plan|Strengthen our forces by transferring the combat data that Newtype pilot Amuro Ray gathered in Gundam Unit 2 to our main MS, the GM.\n\n<Effects>\n- Better performance for the GM
+276a|MC Tech Research|Research magnet coating, which wraps the drive parts of weapons in a magnetic field to reduce friction. Once completed, it will greatly improve the response of our MS.\n\n<Effects>\n- Mobile weapons using MC technology\n- Better performance for current models
+276b|NT Research Founding|Found a research institute for the military use of Newtype abilities, to counter Zeon's Flanagan Institute.\n\n<Effects>\n- Military use of Newtypes\n- Development of Newtype weapons
+276c|RX Series Recovery Plan|Send the assault landing ship White Base to Side 7 to recover the machines and data developed in Operation V.\n\n<Effects>\n- Basic, MS and MA technology up (+1)\n- Recovery of the blueprints
+276d|Operation V|The Federation's mobile suit development plan. Based on the RX Project begun before the war, it will produce mobile suits and an MS carrier in a short time.\n\n<Effects>\n- Basis for MS and MA development\n- High-performance RX machines\n- Pegasus class assault landing ship
+276e|Z Plan|Develop a super-high-performance machine from the technology of the Titans' Gundam Mk-II and Gundarium Gamma, a new armor supplied by the A.E.U.G.\n\n<Effects>\n- Super-high-performance transformable MS
+276f|Operation Star One|This operation makes it possible to attack the space fortress A Baoa Qu, until now out of our reach.\n\n<Effects>\n- Opens a route into A Baoa Qu
+2770|Axis Capture|This operation makes it possible to attack the space fortress Axis, until now out of our reach. Capturing it will defeat the Axis army led by Haman.\n\n<Effects>\n- Opens a route into Axis
+2771|Augusta Lab Founding|Found a research institute for the military use of Newtype abilities. Its main task is to develop Cyber Newtypes: pilots given great combat ability through enhancement.\n\n<Effects>\n- Combat ability through enhancement\n- Development of Newtype weapons
+2772|Operation Odessa|This operation makes it possible to attack the Odessa mining base, until now out of our reach.\n\n<Effects>\n- Opens a route into Odessa
+2773|California Assault|This operation makes it possible to attack California Base, until now out of our reach.\n\n<Effects>\n- Opens a route into California
+2774|Gundam Devel. Plan|A project proposed by General Kowen. Based on the RX-78 data, it seeks the strongest mobile weapon from many angles. Using the latest technology and sacrificing productivity, it aims at machines far above the standard, to guide future MS development.\n\n<Effects>\n- Design of the prototype Gundams begins
+2775|Kilimanjaro Assault|This operation makes it possible to attack the Kilimanjaro base, until now out of our reach.\n\n<Effects>\n- Opens a route into Kilimanjaro
+2776|Granada Assault|This operation makes it possible to attack the lunar base Granada, until now out of our reach.\n\n<Effects>\n- Opens a route into Granada
+2777|Granada Capture|This operation makes it possible to attack the lunar base Granada, until now out of our reach. Capturing it will defeat the Neo Zeon army led by Casval.\n\n<Effects>\n- Opens a route into Granada
+2778|Gryps 2 Capture|This operation makes it possible to attack Gryps 2, until now out of our reach. Capturing it will defeat the Titans.\n\n<Effects>\n- Opens a route into Gryps 2
+2779|Odessa Assault|This operation makes it possible to attack Odessa, until now out of our reach.\n\n<Effects>\n- Opens a route into Odessa
+277a|Side 3 Assault|This operation makes it possible to attack Side 3, until now out of our reach. Capturing it will defeat the Principality of Zeon led by Gihren Zabi.\n\n<Effects>\n- Opens a route into Side 3
+277b|Side 3 Capture|This operation makes it possible to attack Side 3, until now out of our reach. Capturing it will completely defeat the Principality of Zeon led by Gihren Zabi.\n\n<Effects>\n- Opens a route into Side 3
+277c|Solar System Devel. Plan|Develop an anti-fortress weapon that burns its target to ashes with the intense heat of focused sunlight.\n\n<Effects>\n- Attack on the space fortress Solomon\n- Attack on enemy units in space areas
+277d|Titans Infiltration|Infiltrate a Titans research facility and seize the new Gundam they developed on their own. Quattro Bajeena, who proposed the operation, will command it, supported by former members of the A.E.U.G.\n\n<Effects>\n- Capture of the Titans' new Gundam
+277e|Test Pilot Adoption|To make up for the shortage of pilots at the front, enlist test pilots as regular pilots. The best will be chosen from those serving at rear bases and research facilities.\n\n<Effects>\n- More pilots
+277f|New York Assault|This operation makes it possible to attack New York City, until now out of our reach.\n\n<Effects>\n- Opens a route into New York
+2780|Hawaii Assault|This operation makes it possible to attack the Hawaiian Islands, until now out of our reach.\n\n<Effects>\n- Opens a route into Hawaii
+2781|Vinson Plan|Rebuild the space fleet lost in the Battle of Loum. Existing warships will be given the capacity to carry MS, to meet a kind of war now centered on MS.\n\n<Effects>\n- Design of an MS-carrying Salamis class\n- Design of an MS-carrying Magellan class
+2782|Beijing Assault|This operation makes it possible to attack Beijing, until now out of our reach.\n\n<Effects>\n- Opens a route into Beijing
+2783|Murasame Lab Founding|Found a research institute for the military use of Newtype abilities. Its main task is to develop Cyber Newtypes: pilots given Newtype abilities through enhancement.\n\n<Effects>\n- Newtype abilities through enhancement\n- Development of Newtype weapons
+2784|Granada Capture|This operation makes it possible to attack Granada, until now out of our reach. Capturing it will defeat the A.E.U.G.\n\n<Effects>\n- Opens a route into Granada
+2785|Garden of Thorns Capture|This operation makes it possible to attack the Garden of Thorns, until now out of our reach. Capturing it will defeat the Delaz Fleet led by Delaz.\n\n<Effects>\n- Opens a route into the Garden of Thorns
+2786|Naval Review|Hold a ceremony with our main fleet to display our overwhelming strength and raise the soldiers' morale.\n\n<Effects>\n- Morale of all units up (+30)
+2787|Cyber Newtype Devel. Plan|Research at the NT Institute into creating Newtypes artificially. Drugs, implanted obsessions and other methods act on the body and the deep psyche and sharpen the reflexes, giving pilots Newtype abilities.\n\n<Effects>\n- Newtype abilities for pilots
+2788|Solomon Assault|This operation makes it possible to attack the space fortress Solomon, until now out of our reach.\n\n<Effects>\n- Opens a route into Solomon
+2789|Emergency Draft Plan|To make up for the shortage of pilots at the front, lower the draft age.\n\n<Effects>\n- More pilots
+278a|Speech|Give a speech to dispel the war-weariness spreading through the ranks and raise the units' morale.\n\n<Effects>\n- Morale of all units up (+15)
+278b|Astaroth Devel. Plan|Develop Astaroth, a biological weapon that does not violate the Antarctic Treaty's ban on the use of biological weapons. It kills plants and ruins crops, so the food shortage strikes at the Federation indirectly.\n\n<Effects>\n- Indirect damage to resources
+278c|Apsalus Devel. Plan|Develop the Apsalus, an anti-fortress MA proposed by engineering officer Ginias Sahalin. Able to slip into enemy territory with a Minovsky craft and strike with a large mega particle cannon, it will make an assault on Jaburo possible.\n\n<Effects>\n- The anti-fortress MA Apsalus
+278d|A.E.U.G. Support Plan|Fund the A.E.U.G. so that it grows and weakens the Titans. The aid goes through civilian companies, so our part in it stays completely hidden.\n\n<Effects>\n- Weakens the Titans
+278e|Garma's State Funeral|Hold a state funeral for His Excellency Garma Zabi, who died an honorable death in battle against the Federation's Trojan Horse.\n\n<Effects>\n- Morale of all units up (+20)
+278f|Gyan Production Plan|Officially adopt the MS-15 Gyan as our next main MS, replacing the MS-06 Zaku II. Design of the mass production type and variants will then begin.\n\n<Effects>\n- Mass production of the MS-15 Gyan\n- Development of its variants
+2790|Granada Capture|This operation makes it possible to attack the lunar base Granada, until now out of our reach. Capturing it will defeat the Legitimate Zeon army led by Kycilia.\n\n<Effects>\n- Opens a route into Granada
+2791|Gelgoog Production Plan|Officially adopt the MS-14 Gelgoog as our next main MS, replacing the MS-06 Zaku II. Design of the mass production type and variants will then begin.\n\n<Effects>\n- Mass production of the MS-14 Gelgoog\n- Development of its variants
+2792|Jaburo Assault|Using the way in found by the Mad Angler Squadron, it becomes possible to attack Jaburo Base, until now out of our reach. Capturing it will defeat the Earth Federation led by General Revil.\n\n<Effects>\n- Opens a route into Jaburo
+2793|Jaburo Assault MS Devel.|The underground fortress Jaburo is very strong, and entering it is highly dangerous. The operations staff has concluded that infiltration from under water and under ground is the safest way. Begin development of four MS able to do this.\n\n<Effects>\n- Four MS for attacking Jaburo
+2794|Jaburo Drop|The colony that fell in the 2nd Operation British makes it possible to attack Jaburo Base, until now out of our reach. Capturing it will completely defeat the Earth Federation led by General Revil.\n\n<Effects>\n- Opens a route into Jaburo
+2795|Jaburo Capture|This operation makes it possible to attack Jaburo Base, until now out of our reach. Capturing it will completely defeat the Earth Federation Forces.\n\n<Effects>\n- Opens a route into Jaburo
+2796|Jaburo Infiltration|The MS for attacking Jaburo proposed by Development make it possible to attack Jaburo Base. Capturing it will defeat the Earth Federation led by General Revil.\n\n<Effects>\n- Agg, Juaggu, Agguguy and Zogok can enter Jaburo
+2797|Solar Ray Devel. Plan|Convert a closed-type colony of Side 3 into a giant laser cannon, 6.5 km in diameter and 32 km long.\n\n<Effects>\n- Intercepts Federation forces invading our space fortresses
+2798|Titans Support Plan|Fund the Titans so that they grow and weaken the Federation. The aid goes through civilian companies, so our part in it stays completely hidden.\n\n<Effects>\n- Weakens the Federation
+2799|Torrington Assault|This operation makes it possible to attack Torrington Base, until now out of our reach.\n\n<Effects>\n- Opens a route into Torrington
+279a|New York Capture|This operation makes it possible to attack New York City, until now out of our reach. Capturing it will defeat the Zeon Reborn army led by Garma.\n\n<Effects>\n- Opens a route into New York
+279b|Flanagan Founding|Found a research institute for the military use of Newtype abilities. Led by Dr. Flanagan, it will study Newtypes and develop the psycommu.\n\n<Effects>\n- Discovery and training of Newtypes\n- Development of Newtype weapons
+279c|Pezun Plan|The war drags on, and the battlefields spread. To meet the demands from the front, begin the MS for special local combat proposed by Development.\n\n<Effects>\n- High-performance MS for local combat
+279d|Belfast Assault|This operation makes it possible to attack Belfast Base, until now out of our reach.\n\n<Effects>\n- Opens a route into Belfast
+279e|Madras Assault|This operation makes it possible to attack Madras Base, until now out of our reach.\n\n<Effects>\n- Opens a route into Madras
+279f|Luna II Assault|This operation makes it possible to attack the space fortress Luna II, until now out of our reach.\n\n<Effects>\n- Opens a route into Luna II
+27a0|Rubicon Plan|Send Steiner, Misha and Garcia of the Cyclops Team and the recruit Bernard Wiseman into a Federation research facility to seize an MS built for Newtypes. Success is very unlikely, and the operation may fail.\n\n<Effects>\n- Capture of the Federation's Newtype MS
+27a1|Cyber NT Devel. Plan|Use the Murasame Institute's Cyber Newtype technology in tests on people with weak Newtype abilities. Drugs, implanted obsessions and other methods act on the body and the deep psyche to strengthen those abilities.\n\n<Effects>\n- Development of Cyber Newtypes
+27a2|New Gundam Theft Plan|Infiltrate an enemy research facility and seize the new Gundam armed with a nuclear weapon. Anavel Gato and picked men of the Royal Guard will carry out the operation.\n\n<Effects>\n- Capture of the nuclear-armed new Gundam
+27a3|Operation Stardust|Carry out a colony drop with a damaged colony from the shoal zone. To make sure of success, a diversion will run at the same time: Gundam GP02 will raid the Federation's naval review.\n\n<Effects>\n- Unpredictable...
+27a4|On Superior Human Survival|To raise the soldiers' morale, publish the sequel to His Excellency Gihren's book "The Survival of the Superior Race".\n\n<Effects>\n- Morale of all units up (+20)
+27a5|First Drop|This operation makes it possible to land at the Odessa mining base, until now out of our reach.\n\n<Effects>\n- Opens a route into Odessa
+27a6|Second Operation British|Carry out a colony drop with Green Noa, a colony of Side 7. As in Operation British, the target is Jaburo, the Federation's headquarters.\n\n<Effects>\n- Unpredictable...
+27a7|Second Drop|This operation makes it possible to land at California Base and New York City, until now out of our reach.\n\n<Effects>\n- Opens a route into California\n- Opens a route into New York
+27a8|Third Drop|This operation makes it possible to land at the Kilimanjaro base, until now out of our reach.\n\n<Effects>\n- Opens a route into Kilimanjaro
+27a9|Integration Plan|Unify the MS control systems to ease the burden on our pilots. At the same time, revise the designs to improve current machines, and share production lines to cut costs.\n\n<Effects>\n- Better units through unified controls\n- Improved versions of current machines
+27aa|Side 1 Capture|This operation makes it possible to attack Side 1, until now out of our reach. Capturing it will completely defeat the Neo Zeon led by Char Aznable.\n\n<Effects>\n- Opens a route into Side 1
+27ab|ZZ Gundam Devel. Plan|Based on the technology gained in Project Z, develop a high-performance MS able to combine and transform.\n\n<Effects>\n- Super-high-performance MS able to combine and transform
+27ac|Nu Gundam Devel. Plan|Bring together the most advanced technology to develop a super-high-performance MS.\n\n<Effects>\n- Super-high-performance mobile suit
+27ad|Solar System Firing|This operation makes it possible to use the Solar System against enemy units in space.\n\n<Effects>\n- Attack on enemy units in space areas
+27ae|Colony Laser Firing|This operation makes it possible to use the Colony Laser against enemy units in space.\n\n<Effects>\n- Attack on enemy units in space areas
+27af|Colony Drop|This operation makes it possible to use a colony drop against enemy units at bases on Earth.\n\n<Effects>\n- Attack on enemy units in ground areas
+27b0|Suppress Riots|Send out security forces to put down the riots. This makes the new operations possible again that could not be carried out for a time.\n\n<Effects>\n- Special plans restored
+27b1|News Control|Control news harmful to our forces and improve their image.\n\n<Effects>\n- Alignment recovers
+27b2|Extra Funds Collection|Collect extra funds from the regions we control.\n\n<Effects>\n- Alignment goes down\n- Funds go up
+27b3|Extra Resources Collection|Collect extra resources from the regions we control.\n\n<Effects>\n- Alignment goes down\n- Resources go up
+27b4|Plunder Funds|Plunder funds from the regions we control and use them to pay for the war.\n\n<Effects>\n- Alignment goes down greatly\n- Funds go up greatly
+27b5|Plunder Resources|Plunder resources from the regions we control and use them for the war.\n\n<Effects>\n- Alignment goes down greatly\n- Resources go up greatly
+27b6|Bribe Enemy Engineer|Bribe an engineering officer to obtain secret information on enemy weapon development.\n\n<Effects>\n- Alignment goes down\n- Enemy technology goes up greatly
+27b7|Reuse Nuclear Weapons Plan|Resume the military use of nuclear weapons, banned by the Antarctic Treaty.\n\n<Effects>\n- Nuclear-armed mobile suits developed again
+27b8|Solar Ray Firing|This operation makes it possible to use the Solar Ray against enemy units in space.\n\n<Effects>\n- Attack on enemy units in space areas
+27b9|Side 4 Suppression|This operation makes it possible to suppress the rebels in Side 4.\n\n<Effects>\n- Opens a route into Side 4
+27ba|Side 1 Suppression|This operation makes it possible to suppress the rebels in Side 1.\n\n<Effects>\n- Opens a route into Side 1
+27bb|Side 5 Suppression|This operation makes it possible to suppress the rebels in Side 5.\n\n<Effects>\n- Opens a route into Side 5
+27bc|Side 2 Suppression|This operation makes it possible to suppress the rebels in Side 2.\n\n<Effects>\n- Opens a route into Side 2
+27bd|Side 6 Suppression|This operation makes it possible to suppress the rebels in Side 6.\n\n<Effects>\n- Opens a route into Side 6
+27be|N. America Suppression|This operation makes it possible to suppress the rebels in New York and California.\n\n<Effects>\n- Opens a route into New York\n- Opens a route into California
+27bf|Europe Assault|This operation makes it possible to suppress the rebels in Belfast and Odessa.\n\n<Effects>\n- Opens a route into Belfast\n- Opens a route into Odessa
+27c0|Space Invasion Operation|This operation makes it possible to attack Side 1 and Solomon, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 1\n- Opens a route into Solomon
+27c1|New Gundam Devel. Plan|Shut out the former Zeon engineers and develop a new Gundam worthy to be the symbol of the Titans.\n\n<Effects>\n- Development of a new Gundam
+27c2|Augusta Institute Support Plan|Support the Augusta Newtype Institute and study Newtypes for military use.\n\n<Effects>\n- Newtype abilities through enhancement\n- Development of Newtype weapons
+27c3|Murasame Institute Support Plan|Support the Murasame Newtype Institute and study Newtypes for military use.\n\n<Effects>\n- Newtype abilities through enhancement\n- Development of Newtype weapons
+27c4|End Alliance|Inform Axis that we are ending the alliance.\n\n<Effects>\n- Ends the alliance with Axis\n- Alignment goes down greatly
+27c5|New Gundam Devel. Plan|Develop a new Gundam using the new armor material Gundarium Gamma.\n\n<Effects>\n- A new machine with better durability and mobility
+27c6|New Gundam Theft Operation|Infiltrate a Titans research facility and seize the new Gundam that they are developing.\n\n<Effects>\n- Capture of the Titans' new Gundam
+27c7|Side 3 Capture|This operation makes it possible to attack Side 3, until now out of our reach. Capturing it will completely defeat Glemy Toto's forces.\n\n<Effects>\n- Opens a route into Side 3
+27c8|Side 2 Liberation|This operation makes it possible to drive out the Titans stationed in Side 2.\n\n<Effects>\n- Opens a route into Side 2
+27c9|Side 5 Liberation|This operation makes it possible to drive out the Titans stationed in Side 5.\n\n<Effects>\n- Opens a route into Side 5
+27ca|Side 6 Liberation|This operation makes it possible to drive out the Titans stationed in Side 6.\n\n<Effects>\n- Opens a route into Side 6
+27cb|Side 1 Liberation|This operation makes it possible to drive out the Titans stationed in Side 1.\n\n<Effects>\n- Opens a route into Side 1
+27cc|Side 4 Liberation|This operation makes it possible to drive out the Titans stationed in Side 4.\n\n<Effects>\n- Opens a route into Side 4
+27cd|Jaburo Assault|This operation makes it possible to attack Jaburo, until now out of our reach.\n\n<Effects>\n- Opens a route into Jaburo
+27ce|N. America Assault|This operation makes it possible to attack California Base and New York Base, until now out of our reach.\n\n<Effects>\n- Opens a route into California\n- Opens a route into New York
+27cf|Colony Volunteers Plan|Recruit volunteers in the colonies to make up for the serious shortage of personnel.\n\n<Effects>\n- More personnel
+27d0|Destroy A Baoa Qu Operation|Crash Axis into the Titans base A Baoa Qu to wipe out the units stationed there.\n\n<Effects>\n- Destruction of A Baoa Qu
+27d1|Side 1 Assault|This operation makes it possible to attack Side 1, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 1
+27d2|Side 4 Assault|This operation makes it possible to attack Side 4, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 4
+27d3|Side 5 Assault|This operation makes it possible to attack Side 5, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 5
+27d4|Side 2 Assault|This operation makes it possible to attack Side 2, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 2
+27d5|Side 6 Assault|This operation makes it possible to attack Side 6, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 6
+27d6|Earth Drop|This operation makes it possible to land at the Kilimanjaro base, until now out of our reach.\n\n<Effects>\n- Opens a route into Kilimanjaro
+27d7|Ireland: Colony Drop|Drop a colony on Ireland to intimidate the Earth Federation government.\n\n<Effects>\n- Devastating damage around Ireland
+27d8|Newtype Research Plan|Study Newtypes, based on data provided by Glemy Toto.\n\n<Effects>\n- Military use of Newtypes\n- Development of Newtype weapons
+27d9|Cyber NT Research Plan|Study Cyber Newtypes, based on data obtained from a Titans laboratory.\n\n<Effects>\n- Military use of Newtypes\n- Development of Newtype weapons
+27da|Side 3 Capture|This operation makes it possible to attack Side 3, until now out of our reach. Capturing it will completely defeat Haman Karn's forces.\n\n<Effects>\n- Opens a route into Side 3
+27db|Gryps 2 Assault|This operation makes it possible to attack Gryps 2, until now out of our reach. Capturing it will defeat the Titans.\n\n<Effects>\n- Opens a route into Gryps 2
+27dc|End Alliance|Inform the A.E.U.G. that we are ending the alliance.\n\n<Effects>\n- Ends the alliance with the A.E.U.G.\n- Alignment goes down greatly
+27dd|Space Offensive Operation|This operation makes it possible to attack Side 1 and Solomon, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 1\n- Opens a route into Solomon
+27de|Side 3 Assault|This operation makes it possible to attack Side 3, until now out of our reach.\n\n<Effects>\n- Opens a route into Side 3
+27df|Colony Laser Devel. Plan|Convert Gryps 2 into a giant laser cannon with great destructive power.\n\n<Effects>\n- Attack on enemy units in space areas
+27e0|Sell Resources|@
+27e6||Units will descend to Earth.\nIs this OK?
+27e7||Entering an enemy area.\nIs this OK?
+27e8||Entering a neutral area.\nIs this OK?
+27e9||Retreating from this area.\nIs this OK?
+27ea||Select the\nfront row.
+27eb||Select the\nmiddle row.
+27ec||Select the\nback row.
+27ed||Select the unit\nto switch to.
+27ee||Select the unit\nto merge with.
+27ef||Select the unit\nto attack.
+27f0||Select the target\nof the counter.
+27f1||Set the target\nto bombard.
+27f2||Ending the setup phase.\nIs this OK?
+27f3||This unit will be scrapped.\nYou recover no resources.\nIs this OK?
+27f4||Some units could not be\ngiven a move, because the\nterrain does not suit them.
+27f5||This uses the escape system of the weapon.\nThe current weapon is scrapped, and an\nescape weapon appears in its place.\nIs this OK?
+27f6||This casts off the optional equipment and\ntransforms the weapon into a mobile suit.\nThe equipment is replaced automatically\nwhen it returns to its carrier.\nIs this OK?
+27f7||The riots were put down.\n\n- Special plans available
+27f8||News Control carried out.\n\n- Alignment up
+27f9||Extra funds collected.\n\n- Funds up\n- Alignment down
+27fa||Extra resources collected.\n\n- Resources up\n- Alignment down
+27fb||Funds plundered.\n\n- Funds up\n- Alignment down
+27fc||Resources plundered.\n\n- Resources up\n- Alignment down
+27fd||An enemy engineer was bribed.\n\n- Enemy Tech LV up\n- Alignment down
+27fe||The weapon was modified.
+27ff||Resources sold.

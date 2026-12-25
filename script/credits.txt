@@ -1,0 +1,379 @@
+# the staff roll, one line per Japanese line and at the same height: left|right; =text is centred; an empty side stays empty
+=Cast
+Gihren Zabi|Banjo Ginga
+Dozle Zabi|Daisuke Gori
+Kycilia Zabi|Mami Koyama
+Garma Zabi|Katsuji Mori
+Conscon|Osamu Kato
+Twanning|Masaharu Sato
+Barom|Masaru Ikeda
+Racock|Koji Totani
+M'Quve|Masahiko Tanaka
+Char Aznable|Shuichi Ikeda
+Casval Deikun|Shuichi Ikeda
+Challia Bull|Jun Hazumi
+Ramba Ral|Masashi Hirose
+Gaia|Kan Tokumaru
+Dren|Masaru Ikeda
+Flanagan Boone|Ryuzaburo Otomo
+Gadem|Tetsuo Mizutori
+Clamp|Issei Futamata
+Mash|Masaharu Sato
+Ortega|Issei Futamata
+Simus|Anze Mari
+Marigan|Koji Totani
+Darota|Toshio Furukawa
+Lalah Sune|Keiko Han
+Cozun Graham|Katsuhisa Hoki
+Tokwan|Koji Totani
+Red Nose|Osamu Kato
+Cucuruz Doan|Kan Tokumaru
+Denim|Kenichi Ogata
+Demitry|Toshio Furukawa
+Acous|Kenichi Ogata
+Gene|Norio Wakamoto
+Slender|Toshihiko Nakajima
+Crowley Hamon|Yumi Nakatani
+Dr. Flanagan|Ryuzaburo Otomo
+Cecilia Irene|Kikuko Inoue
+Degwin Zabi|Yuzuru Fujimoto
+Revil|Yasuo Muramatsu
+Gopp|Shigeyuki Hosoi
+Elran|Takashi Nakaki
+Tianem|Yuji Fujishiro
+Paolo|Issei Masamune
+Antonio Karras|Issei Futamata
+Wakkein|Kazuyuki Sogabe
+Woody Malden|Masaaki Okabe
+Matilda Ajan|Keiko Toda
+Reed|Takkou Ishimori
+Bright Noa|Hirotaka Suzuoki
+Sleggar Law|Tessho Genda
+Ryu Jose|Shozo Iizuka
+Job John|Isshin Chiba
+Mirai Yashima|Fuyumi Shiraishi
+Amuro Ray|Toru Furuya
+Sayla Mass|Yo Inoue
+Kai Shiden|Toshio Furukawa
+Hayato Kobayashi|Kiyonobu Suzuki
+Fraw Bow|Rumiko Ukai
+Tem Ray|Motomu Kiyokawa
+Mosk Han|Kan Tokumaru
+Blex Forer|Koji Ishii
+Henken Bekkener|Jurota Kosugi
+Quattro Bajeena|Shuichi Ikeda
+Apolly|Issei Futamata
+Roberto|Kozo Shioya
+Reccoa Londe|Masako Katsuki
+Hayato Kobayashi|Nobuyuki Hiyama
+Manity|Kayoko Fujii
+Mezun Mex|Shinya Otaki
+Kamille Bidan|Nobuo Tobita
+Astonaige Medoz|Shingo Hiromori
+Katz Kobayashi|Daisuke Namikawa
+Fa Yuiry|Yukiko Iwai
+Beltorchika Irma|Maria Kawamura
+Wong Lee|Kazumi Tanaka
+Chairman Melanie|Toshiya Ueda
+Jamitov Hymem|Tomomichi Nishimura
+Paptimus Scirocco|Bin Shimada
+Bask Om|Daisuke Gori
+Jamaican Daninghan|Keaton Yamada
+Gady Kinzey|Naoki Imamura
+Yazan Gable|Hochu Otsuka
+Gates Capa|Kazuki Yao
+Haifan|Masato Hirano
+Jerid Messa|Kazuhiko Inoue
+Kacricon Cacooler|Koji Totani
+Matosh|Ikuya Sawaki
+Mouar Pharaoh|Marika Hayashi
+Dunkel Cooper|Masami Kikuchi
+Ramsus Hasa|Shingo Hiromori
+Emma Sheen|Maya Okamoto
+Adol Zeno|Masami Kikuchi
+Sarah Zabiarov|Kaori Shimamura
+Sidley|Asako Dodo
+Chan Ya|Takuro Kitagawa
+Ted Ayachi|Shigeru Ushiyama
+Buran Blutarch|Hidetoshi Nakamura
+Ben Wooder|Tadahisa Saizen
+Lila Milla Rira|Shoko Tsuda
+Franklin Bidan|Ikuya Sawaki
+Four Murasame|Yukana
+Rosamia Badam|Yu Asakawa
+Haman Karn|Yoshiko Sakakibara
+Mineva Lao Zabi|Amu Hiramoto
+Metcher Mucha|Shigeru Ushiyama
+Emary Ounce|Kayoko Fujii
+Millie Childer|Yuko Mizutani
+Roux Louka|Naoko Matsui
+Judau Ashta|Kazuki Yao
+Beecha Oleg|Shingo Hiromori
+Elle Vianno|Eriko Hara
+Mondo Agake|Kozo Shioya
+Iino Abbav|Masami Kikuchi
+Rakan Dahkaran|Ryusuke Obayashi
+Mashymre Cello|Kenyu Horiuchi
+Chara Soon|Ayaka Yamashita
+Auguste Gidan|Jiro Saito
+Illia Pazom|Shoko Tsuda
+Captain Sato|Kozo Shioya
+Dell|Junichi Sugawara
+Arius Moma|Shinya Otaki
+Lance Gealen|Kosuke Meguro
+Nie Gealen|Bin Shimada
+Gottn Goh|Tadahisa Saizen
+Danny|Naoki Tatsuta
+Dune|Minoru Inaba
+Dana Kirai|Junichi Sugawara
+Glemy Toto|Tsutomu Kashiwakura
+Amasa Pola|Kyoko Tongu
+Pampa Lida|Fumihiko Tachiki
+Bian|Kozo Shioya
+Waim|Masami Kikuchi
+Elpeo Ple|Chieko Honda
+Ple Two|Chieko Honda
+Desert Rommel|Tessho Genda
+Callahan|Takkou Ishimori
+Niki|Bin Shimada
+Gadeb Yassin|Masaru Ikeda
+Dido Cartha|Kenichi Ogata
+Ero Meroe|Junichi Sugawara
+Lyle|Jiro Saito
+Nanai Miguel|Yoshiko Sakakibara
+Rezin Schnyder|Kazue Ikura
+Gyunei Guss|Koichi Yamadera
+Quess Paraya|Maria Kawamura
+Kayra Su|Shinobu Adachi
+Chan Agi|Fumiko Orikasa
+Hathaway Noa|Nozomu Sasaki
+Monique Cadillac|Miki Nagasawa
+Demeziere Sonnen|Masuo Amada
+Jean-Luc Duval|Takaya Hashi
+Oliver May|Hideo Ishikawa
+Werner Holbein|Kenyu Horiuchi
+Herbert von Kuspen|Ikuya Sawaki
+Federico Czariano|Joji Nakata
+Ginias Sahalin|Sho Hayami
+Yuri Kellerne|Kyonosuke Kami
+Norris Packard|Osamu Ichikawa
+Bone Abust|Kenyu Horiuchi
+Masado|Hiroshi Naka
+Topp|Yoshiko Sakakibara
+Barry|Yukimasa Kishino
+Dell|Toshihiko Nakajima
+Ath|Hideyuki Umezu
+Lunen|Isshin Chiba
+Aina Sahalin|Kikuko Inoue
+Ethan Ryer|Ichiro Nagai
+Kojima|Yuzuru Fujimoto
+Jidan Nickard|Ichiro Nagai
+Shiro Amada|Nobuyuki Hiyama
+Karen Joshua|Mami Koyama
+Terry Sanders Jr.|Tessho Genda
+Eledore Massis|Keiji Fujiwara
+Michel Ninorich|Hiro Yuki
+Von Helsing|Masato Hirano
+Killing|Koji Totani
+Hardy Steiner|Yosuke Akimoto
+Mikhail Kaminsky|Yu Shimaka
+Andy Strauss|Mitsuaki Hoshino
+Garcia|Bin Shimada
+Bernard Wiseman|Koji Tsujitani
+Christina Mackenzie|Megumi Hayashibara
+Aiguille Delaz|Kiyoshi Kobayashi
+Neuen Bitter|Masaru Ikeda
+Cima Garahau|Mari Mashiba
+Dreize|Takashi Nakaki
+Anavel Gato|Akio Otsuka
+Kelley Layzner|Tessho Genda
+Billy Gradle|Minoru Inaba
+Wolfgang Wahl|Kazuhiko Kishino
+Detrof Cossel|Hirohiko Kakegawa
+Kurt|Minoru Inaba
+Gary|Takashi Taguchi
+Adamski|Aruno Tahara
+Karius|Nobuo Tobita
+Yuri Hasler|Shin Aomori
+Green Wyatt|Hideyuki Tanaka
+Jean Colliny|Kazuhiko Kishino
+John Kowen|Takeshi Watabe
+Eiphar Synapse|Chikao Otsuka
+Nakahha Nakato|Shinya Otaki
+South Burning|Masashi Sugawara
+Bernard Monsha|Chafurin
+Alpha A. Bate|Koji Totani
+Dick Allen|Jun Hazumi
+Chap Adel|Yuji Mikimoto
+Raban Kirks|Toshiyuki Morikawa
+Kou Uraki|Ryo Horikawa
+Chuck Keith|Yoshiharu Yamada
+Mafty Navue Erin|Nozomu Sasaki
+Gigi Andalucia|Tomoko Kawakami
+Kenneth Sleg|Fumihiko Tachiki
+Lane Aim|Takahiro Mizushima
+Kusko Al|Yoshiko Sakakibara
+Johnny Ridden|Kazuhiko Inoue
+Shin Matsunaga|Hidetoshi Nakamura
+Jack Bayard|Jun Fukushima
+Adam Stingray|Katsuhisa Hoki
+Nimbus Schterzen|Sho Hayami
+Marion Welch|Megumi Hayashibara
+Chroust Moses|Motomu Kiyokawa
+Philip Hughes|Norio Wakamoto
+Samana Fyuris|Tomokazu Seki
+Alph Kamra|Hochu Otsuka
+Visch Donahue|Hiroaki Hirata
+Master P. Rayer|Koichi Yamadera
+Leung Reefei|Yuji Mikimoto
+Maximilian Berger|Mitsuru Miyamoto
+Ken Bederstadt|Taiten Kusunoki
+Matt Healy|Koji Tsujitani
+Proto Zero|Hikaru Midorikawa
+Layla Raymond|Miki Ito
+Zeon General|Chafurin
+Zeon Officer A|Hiroaki Hirata
+Zeon Officer B|Masaharu Sato
+Federation General|Minoru Inaba
+Federation Secretary|Nobuo Tobita
+Federation Officer A|Masashi Sugawara
+Federation Officer B|Yuji Mikimoto
+Federation Soldier|Issei Futamata
+A.E.U.G. General|Eiji Yanagisawa
+A.E.U.G. Secretary|Noriaki Sugiyama
+A.E.U.G. Officer A|Ken Uo
+A.E.U.G. Officer B|Jiro Saito
+Titans General|Eiji Yanagisawa
+Titans Secretary|Koichi Kuriyama
+Titans Officer A|Masahiro Yamanaka
+Titans Officer B|Shigeru Ushiyama
+Axis General|Koichi Kuriyama
+Axis Secretary|Asako Dodo
+Axis Officer A|Masahiro Yamanaka
+Axis Officer B|Ken Uo
+General A|Junichi Sugawara
+General B|Jiro Saito
+General C|Eiji Yanagisawa
+General D|Shigeru Ushiyama
+Federation Gov't Official|Shiro Saito
+War Industry Executive A|Takashi Nakaki
+War Industry Executive B|Issei Futamata
+Narration|Jurota Kosugi
+=Staff
+Director|Shinji Namikawa
+Game Design|
+Program Chief|Katsumasa Kimura
+Graphics Chief|Tatsushi Hashimoto
+Planner|Shinji Namikawa
+|Yoshiaki Shimizu
+Programming|Katsumasa Kimura
+|Satoshi Kazuma
+|Tatsunori Hagishima
+Graphics|Tatsushi Hashimoto
+|Masakazu Yanagida
+|Takashi Araki
+|Koji Kitatani
+|Kazuki Baba
+Sound Staff|
+Music|Takanori Arima
+Sound Engineer|Takanori Arima
+Mastering Engineer|Masato Morisaki
+|(Saidera Mastering)
+Sound Effects|Naoto Oba
+Voice Editor|Tatsuyuki Toyoda
+Sound Support|Koji Yamada
+Debugging|BEC Quality Control
+=Animation Part
+Direction, Storyboard|Susumu Nishizawa
+|Jet Inoue
+|Shunsuke Machitani
+Animation Director|Tsukasa Dokite
+|Atsushi Shigeta
+Key Animation|Todoroki Denkosekka
+|Kenta Kashiwazaki
+|Eri Ogawa
+|Masakazu Yamagishi
+|Keizo Ichikawa
+|Tomoshige Inayoshi
+|Shinji Abe
+|Tomoaki Chishima
+|Takehiro Hamatsu
+|Toshiaki Iino
+|Kiyoaki Maeda
+|Shiro Tamaki
+|Nobuhiro Tamba
+|Asami Shimizu
+|Masako Kawai
+|Naoko Igarashi
+First Key Animation|Kei Hyodo
+Second Key Animation|Yuko Azuma
+|Studio Gimlet
+In-between Animation|Noriyo Yasumoto
+|Mayumi Kakubari
+|Asuka Nomura
+|Midori Yamamoto
+|Yuko Azuma
+|Studio Kuma
+|Studio Barcelona
+|Wish
+In-between Check|Kenta Kashiwazaki
+Color Design|Akiko Shibata
+Finishing|Wish
+|Yoshiki Ito
+|Atsuko Ito
+|Emiko Okui
+|Miyuki Sato
+|Kazuko Kikuchi
+|Akemi Tejima
+|Toru Kawamura
+|Daiki Egusa
+|Yosuke Amamoto
+Backgrounds|Atelier Musa
+|Masaki Kato
+|Miki Omori
+|Chiharu Kono
+|Yuko Doi
+|Eri Mekada
+|Shohei Kato
+|Yasuhisa Moriyasu
+Photography Director|Kenichi Suzuki
+Photography, Effects|Kenichi Suzuki
+|Yoshinori Uchiura
+|Koichiro Sato
+Promotion|Akihiro Morita
+|Koji Nakajima
+Production Assistant|Takashi Sugiyama
+Setting Production|Asuka Ogawa
+Production Office|Chie Ishige
+Producer|Hiroyuki Sato
+Production|Sunrise Inc.
+Sound Production|Audio Planning U
+Recording Directors|Yasuo Urakami (Issei Kori)
+|Motoi Izawa
+Recording Studio|APU Meguro Studio
+Mixers|Nobutaka Taguchi
+|Hisashi Yamamoto
+Animation Visual|Design Studio OMEGA
+      Production|
+Art Director|Harutaka Ota
+Package Illustration|Akiman
+Special Thanks|Takeshi Tamura
+|Homare Muto
+|Takeshi Mukai
+|Yusuke Inui
+|Naofumi Masuyama
+|Tomoaki Imanishi
+|Kei Hirono
+|Ryoko Seki
+|Hiroshi Fujii
+|Masatada Yagi
+|Hideyuki Yamazaki
+|Masaaki Nakagawa
+Producers|Norihiko Ushimura
+|Takeo Isogai (BEC)
+Chief|Yoshitaka Goto
+      Producer|
+Executive|
+      Producer|Ryuichi Osada
+=Developed by BEC Co., Ltd.
+=Produced by NAMCO BANDAI Games Inc.

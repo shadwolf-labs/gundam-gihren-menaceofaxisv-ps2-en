@@ -1,0 +1,63 @@
+# name captions painted into the character plates (files 265c-26e4), left to right. "a b" = both files hold the same names
+265c 265d|Hathaway Noa
+265e 265f|Chan Agi|Kayra Su
+2660 2661|Jerid Messa|Mouar Pharaoh|Kacricon Cacooler
+2662 2663 2698 2699|Paptimus Scirocco|Sarah Zabiarov|Sidley
+2664 2665|Sarah Zabiarov|Sidley
+2666|Amuro Ray
+2667|Emma Sheen|Kamille Bidan
+2668 2669|Quess Paraya
+266a 266b 26b7 26b8|Nanai Miguel|Gyunei Guss|Lyle
+266c 266d 26d1 26d2|Ple Clone 1|Ple Clone 2
+266e 266f 26d3 26d4|Ple Clone 3|Ple Clone 4|Ple Clone 5
+2670 2671|Kou Uraki|Chuck Keith
+2672 2673|Christina Mackenzie
+2674 2675|Master P. Rayer|Maximilian Berger|Leung Reefei
+2676 2677|Jean Colliny|Nakahha Nakato
+2678 2679 2686 2687|Proto Zero
+267a 267b|Shin Matsunaga|Cucuruz Doan
+267c 267d|John Kowen
+267e 267f|Yuu Kajima|Philip Hughes|Samana Fyuris
+2680 2681|Jack Bayard|Adam Stingray
+2682 2683|Reed
+2684 2685|Gopp|Antonio Karras
+2688 2689|Shin Matsunaga
+268a 268b|Oliver May|Monique Cadillac
+268c 268d|Rosamia Badam|Gates Capa
+268e 268f|Elran
+2690 2691|Yazan Gable|Dunkel Cooper|Ramsus Hasa
+2692 2693|Amuro Ray
+2694 2695|Sayla Mass|Mirai Yashima
+2696 2697 269e 269f|Cima Garahau|Detrof Cossel|Kurt
+269a 269b|Amuro Ray|Bright Noa
+269c 269d|Kai Shiden|Hayato Kobayashi
+26a0 26a1|Kycilia Zabi|M'Quve
+26a2 26a3 26af 26b0|Haman Karn|Mashymre Cello|Chara Soon
+26a4 26a5|Quess Paraya|Nanai Miguel|Gyunei Guss
+26a6|Amuro Ray|Sayla Mass|Mirai Yashima
+26a7|Sleggar Law|Kai Shiden|Hayato Kobayashi
+26a8|Ryu Jose|Bright Noa
+26a9 26aa 26b1 26b2 26cf 26d0|Hathaway Noa
+26ab 26ac 26b3 26b4|Chan Agi|Kayra Su
+26ad 26ae|Dell|Danny|Dune
+26b5 26b6|Metcher Mucha|Millie Childer|Emary Ounce
+26b9 26ba|Quess Paraya
+26bb|Judau Ashta|Elle Vianno|Iino Abbav
+26bc|Amuro Ray|Kamille Bidan|Fa Yuiry
+26bd 26be|Roux Louka
+26bf 26c0|Beecha Oleg|Mondo Agake
+26c1 26c2|Chara Soon|Nie Gealen|Lance Gealen
+26c3 26c4|Mashymre Cello|Illia Pazom
+26c5 26c6|Haman Karn
+26c7 26c8|Mashymre Cello|Chara Soon|Gottn Goh
+26c9 26ca|Gadeb Yassin|Dido Cartha|Ero Meroe
+26cb 26cc|Glemy Toto|Rakan Dahkaran|Elpeo Ple
+26cd 26ce|Sayla Mass
+26d5|Kenneth Sleg|Lane Aim
+26d6 26d7|Mafty Navue Erin|Gigi Andalucia
+26d8 26d9 26da|Amuro Ray
+26db 26dc|Kamille Bidan
+26dd 26de|Judau Ashta
+26df 26e0|Beecha Oleg|Elle Vianno|Iino Abbav
+26e1 26e2|Cyber NT-002|Cyber NT-003|Cyber NT-004
+26e3 26e4|Ple Clones 1-5

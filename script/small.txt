@@ -1,0 +1,101 @@
+# Small-font names (text, not pictures). kana=English;...  ! is the "II" sign, " is "III", $ is "IV". tools/smallnames.py builds the combinations.
+[machines]
+ｼﾞﾑ=GM;ｼﾞﾑD#=GM D Cold;ｼﾞﾑｺﾏﾝﾄﾞG=GM Cmd. G;ｼﾞﾑｺﾏﾝﾄﾞGS=GM Cmd. GS;ｼﾞﾑ"=GM Kai;ﾊﾟﾜｰﾄﾞ･ｼﾞﾑ=Powered GM;ｼﾞﾑ･ｶｽﾀﾑ=GM Custom;ｼﾞﾑｸｩｴﾙ=GM Quel;ｼﾞﾑ!=GM !;ﾈﾓ=Nemo;ｼﾞﾑ･Lｱｰﾏｰ=GM L.Armor;ｼﾞﾑ･Sｶｽﾀﾑ=GM Sniper C.
+ｼﾞﾑｽﾅｲﾊﾟｰ!=GM Sniper !;ｼﾞﾑｷｬﾉﾝ=GM Cannon;ｼﾞﾑｷｬﾉﾝ!=GM Cannon !;ｱｸｱｼﾞﾑ=Aqua GM;ｽｲﾁｭｳ#G=G Diver;ｶﾞﾝﾀﾝｸ=Guntank;ｶﾞﾝﾀﾝｸ[ﾘ]=Guntank [MP];ｶﾞﾝﾀﾝｸ!=Guntank !;ｶﾞﾝｷｬﾉﾝ･A=Guncannon A;ｶﾞﾝｷｬﾉﾝ･B=Guncannon B;ｶﾞﾝｷｬﾉﾝ-3=Guncannon-3
+ｶﾞﾝｷｬﾉﾝ!=Guncannon !;ｶﾞﾝｷｬﾉﾝ-D=Guncannon-D;ﾌﾟﾛﾄｶﾞﾝﾀﾞﾑ=Proto Gundam;ｶﾞﾝﾀﾞﾑ･A=Gundam A;ｶﾞﾝﾀﾞﾑ･B=Gundam B;G-3ｶﾞﾝﾀﾞﾑ=G-3 Gundam;T-ｶﾞﾝﾀﾞﾑ=T-Gundam;ｶﾞﾝﾀﾞﾑ/CA=Gundam/CA;Gｱﾚｯｸｽ=G Alex;FAｱﾚｯｸｽ=FA Alex;FAｶﾞﾝﾀﾞﾑ=FA Gundam
+ﾍﾋﾞｰｶﾞﾝﾀﾞﾑ=Heavy Gundam;ﾊﾞｽﾄﾗｲﾅｰ=Bust Liner;ﾘｸｾﾝGM･A=Ground GM A;ﾘｸｾﾝGM･B=Ground GM B;Gﾘｸｾﾝ#･A=Ground G A;Gﾘｸｾﾝ#･B=Ground G B;Gﾘｸｾﾝ#･C=Ground G C;ｶﾞﾝﾀﾞﾑﾋﾟｸｼｰ=Gundam Pixie;Gｾﾞﾌｨﾗﾝｻｽ=G Zephyran.;Gﾌﾙﾊﾞｰﾆｱﾝ=G Full Burn.
+Gｻｲｻﾘｽ=G Physalis;Gﾃﾞﾝﾄﾞﾛﾋﾞｳﾑ=G Dendrobium;Gｽﾃｲﾒﾝ=G Stamen;Gｶﾞｰﾍﾞﾗ=G Gerbera;ｶﾞｰﾍﾞﾗﾃﾄﾗ=Gerbera T.;ｶﾞｰﾍﾞﾗﾃﾄﾗ"=Gerbera T.K.;Rﾃﾞｨｱｽ=Rick Dias;Rﾃﾞｨｱｽ/QV=Rick Dias/QV;100ｼｷ=Hyaku Shiki;Zｶﾞﾝﾀﾞﾑ=Zeta Gundam;ｳｪｲﾌﾞﾗｲﾀﾞｰ=Waverider
+ｻｲｺｶﾞﾝﾀﾞﾑ=Psycho G.;ｻｲｺG･MA=Psycho G. MA;ｱｯｼﾏｰ=Asshimar;ｱｯｼﾏｰ･MA=Asshimar MA;ｷﾞｬﾌﾟﾗﾝ=Gaplant;ｷﾞｬﾌﾟﾗﾝ･MA=Gaplant MA;ﾊﾞｳﾝﾄﾞﾄﾞｯｸﾞ=Baund Doc;Bﾄﾞｯｸﾞ･MA=Baund Doc MA;ｶﾞﾌﾞｽﾚｲ=Gabthley;ｶﾞﾌﾞｽﾚｲ･MA=Gabthley MA;ﾊﾝﾌﾞﾗﾋﾞ=Hambrabi
+ﾊﾝﾌﾞﾗﾋﾞ･MA=Hambrabi MA;ﾒｯｻｰﾗ=Messala;ﾒｯｻｰﾗ･MA=Messala MA;ｼﾞ･O=The O;ｻﾞｸI･A=Zaku I A;ｻﾞｸI･B=Zaku I B;ｻﾞｸI/RR=Zaku I/RR;ｻﾞｸI/3S=Zaku I/3S;ｻﾞｸ!-C#･A=Zaku !C A;ｻﾞｸ!-C#･B=Zaku !C B;ｻﾞｸ!-C#･C=Zaku !C C;ｻﾞｸ!C/CA=Zaku !C/CA
+ｻﾞｸ!-F#･A=Zaku !F A;ｻﾞｸ!-F#･B=Zaku !F B;ｻﾞｸ!-F#･C=Zaku !F C;ｻﾞｸ!F/SM=Zaku !F/SM;ｻﾞｸ!F/JR=Zaku !F/JR;ｻﾞｸ!-J#･A=Zaku !J A;ｻﾞｸ!-J#･B=Zaku !J B;ｻﾞｸ!-J#･C=Zaku !J C;ｻﾞｸ!-S#･A=Zaku !S A;ｻﾞｸ!-S#･B=Zaku !S B;ｻﾞｸ!S/CA=Zaku !S/CA;ｻﾞｸ!S/DZ=Zaku !S/DZ
+ｻﾞｸ!FS/GZ=Zaku !FS/GZ;ｻﾞｸ!F2=Zaku !F2;ｻﾞｸ"=Zaku Kai;ﾊｲｻﾞｯｸ･A=Hizack A;ﾊｲｻﾞｯｸ･B=Hizack B;ﾊｲｻﾞｯｸC=Hizack C;ﾏﾗｻｲ=Marasai;ﾃﾞｻﾞｰﾄｻﾞｸ=Desert Zaku;ｻﾞｸｷｬﾉﾝ=Zaku Cannon;ｻﾞｸﾏﾘﾝﾀｲﾌﾟ=Zaku Marine;ｻﾞｸﾃｲｻﾂ#=Zaku Recon;ｻﾞｸﾀﾝｸ=Zaku Tank;ｻﾞｸ-R1･A=Zaku-R1 A
+ｻﾞｸ-R1･B=Zaku-R1 B;ｻﾞｸ-R1/SM=Zaku-R1/SM;ｻﾞｸR1A･A=Zaku R1A A;ｻﾞｸR1A･B=Zaku R1A B;ｻﾞｸR1A/3S=Zaku R1A/3S;ｻﾞｸ-R2･A=Zaku-R2 A;ｻﾞｸ-R2･B=Zaku-R2 B;ｻﾞｸ-R2/JR=Zaku-R2/JR;ｻﾞｸ!-RD4=Zaku !-RD4;ｻﾞｸ!-Z#=Zaku !-Z;ｻﾞｸ-MSN01=Zaku-MSN01
+ｸﾞﾌ-A#=Gouf-A;ｸﾞﾌ-B#･A=Gouf-B A;ｸﾞﾌ-B#･B=Gouf-B B;ｸﾞﾌ/MQ=Gouf/MQ;ｸﾞﾌ･ｶｽﾀﾑ=Gouf Custom;ｸﾞﾌ-C#=Gouf-C;ｸﾞﾌ-H#=Gouf-H;ｲﾌﾘｰﾄ=Efreet;ｲﾌﾘｰﾄ"=Efreet Kai;ﾄﾞﾑ=Dom;ﾄﾞﾑ/3S=Dom/3S;ﾄﾞﾑ/RR=Dom/RR;ﾄﾞﾑ･ﾄﾛｰﾍﾟﾝ=Dom Tropen;ﾄﾞﾜｯｼﾞ=Dowadge
+ﾄﾞﾜｯｼﾞ"=Dowadge Kai;ﾘｯｸﾄﾞﾑ=Rick Dom;ﾘｯｸﾄﾞﾑ/CA=Rick Dom/CA;ﾘｯｸﾄﾞﾑ!=Rick Dom !;ﾍﾟｽﾞﾝ･ﾄﾞﾜｯｼﾞ=P. Dowadge;ｱｸﾄ･ｻﾞｸ=Act Zaku;ｷﾞｶﾞﾝ=Gigan;ｶﾞｯｼｬ=Gassha;ｹﾞﾙｸﾞｸﾞ-S#=Gelgoog-S;ｹﾞﾙｸﾞｸﾞ/CA=Gelgoog/CA;ｹﾞﾙｸﾞｸﾞ/AG=Gelgoog/AG;ｹﾞﾙｸﾞｸﾞ/RR=Gelgoog/RR
+ｹﾞﾙｸﾞｸﾞ-A#=Gelgoog-A;ｹﾞﾙｸﾞｸﾞ-B#=Gelgoog-B;ｹﾞﾙｸﾞｸﾞB/JR=Gelgoog B/JR;ｹﾞﾙｸﾞｸﾞB/SM=Gelgoog B/SM;ｹﾞﾙｸﾞｸﾞB/3S=Gelgoog B/3S;ｹﾞﾙｸﾞｸﾞｷｬﾉﾝ=Gelgoog Can.;ｹﾞﾙｸﾞｸﾞM=Gelgoog M;ｹﾞﾙｸﾞｸﾞM-FS=Gelgoog M-FS;ｹﾞﾙｸﾞｸﾞM/SG=Gelgoog M/SG;ｹﾞﾙｸﾞｸﾞJ=Gelgoog J
+ﾘｹﾞﾙｸﾞ=Re-GelGu;ｷﾞｬﾝ･Pﾀｲﾌﾟ=Gyan Proto.;ｷﾞｬﾝ/CA=Gyan/CA;ｷﾞｬﾝ/AG=Gyan/AG;ｷﾞｬﾝ/RR=Gyan/RR;ｷﾞｬﾝ-A#=Gyan-A;ｷﾞｬﾝ-B#=Gyan-B;ｷﾞｬﾝB#/JR=Gyan B/JR;ｷﾞｬﾝB#/SM=Gyan B/SM;ｷﾞｬﾝB#/3S=Gyan B/3S;ｷﾞｬﾝｷｬﾉﾝ=Gyan Cannon;ｻﾞﾒﾙ=Xamel
+GBｱﾙﾌｧ=Galbaldy A;GBﾍﾞｰﾀ=Galbaldy B;ｹﾝﾌﾟﾌｧｰ=Kampfer;ﾄﾞﾗｯﾂｪ=Dra-C;ｼﾞｵﾝｸﾞ=Zeong;Pｼﾞｵﾝｸﾞ=P. Zeong;ｼﾞｵﾝｸﾞ･ﾍｯﾄﾞ=Zeong Head;ﾉｲｴ･ｼﾞｰﾙ=Neue Ziel;ﾉｲｴ･ｼﾞｰﾙ!=Neue Ziel !;ｶﾞｻﾞC=Gaza-C;ｶﾞｻﾞC･MA=Gaza-C MA;ｷｭﾍﾞﾚｲ=Qubeley;ｺﾞｯｸﾞ=Gogg
+ﾊｲｺﾞｯｸﾞ=Hygogg;ｱｯｶﾞｲ=Acguy;ｱｯｸﾞｶﾞｲ=Agguguy;ｼﾞｭｱｯｸﾞ=Juaggu;ｱｯｸﾞ=Agg;ｽﾞｺﾞｯｸ=Z'Gok;ｽﾞｺﾞｯｸ-S#=Z'Gok-S;ｽﾞｺﾞｯｸ/CA=Z'Gok/CA;ｽﾞｺﾞｯｸE=Z'Gok-E;ｿﾞｺﾞｯｸ=Zogok;ｿﾞｯｸ=Zock;ｱｯｻﾞﾑ=Adzam;ｻﾞｸﾚﾛ=Zakrello;ﾋﾞｸﾞﾛ=Bigro;ｳﾞｧﾙ･ｳﾞｧﾛ=Val Varo
+ｸﾞﾗﾌﾞﾛ=Grabro;ﾋﾞｸﾞ･ｻﾞﾑ=Big Zam;ﾋﾞｸﾞ･ｻﾞﾑ/ZV=Big Zam/ZV;ﾌﾞﾗｳ･ﾌﾞﾛ=Braw Bro;ｴﾙﾒｽ=Elmeth;ｱﾌﾟｻﾗｽ=Apsalus;ｱﾌﾟｻﾗｽ!=Apsalus !;ｱﾌﾟｻﾗｽ"=Apsalus ";ｱﾌﾟｻﾗｽ$=Apsalus ";ﾗｲﾉｻﾗｽ=Rhinosaurus;ﾎﾞｰﾙ･Pﾀｲﾌﾟ=Ball Proto.;ﾎﾞｰﾙ=Ball;61ｼｷｾﾝｼｬ=Type 61 Tank
+ﾎﾊﾞｰﾄﾗｯｸ=Hover Truck;ﾋﾞｯｸﾄﾚｰ=Big Tray;ﾏｾﾞﾗｱﾀｯｸ=Magella Atk.;ﾏｾﾞﾗﾍﾞｰｽ=Magella Base;ﾏｾﾞﾗﾄｯﾌﾟ=Magella Top;ｷﾞｬﾛｯﾌﾟ=Gallop;ﾀﾞﾌﾞﾃﾞ=Dabude;ｺｱﾌｧｲﾀｰ=Core Fighter;ｺｱﾌｧｲﾀｰ!=Core Fgtr. !;ｺｱﾌﾞｰｽﾀｰ=Core Booster;Gｱｰﾏｰ=G-Armor;Gﾌｧｲﾀｰ=G-Fighter;Gｽｶｲ=G-Sky
+Gﾌﾞﾙ=G-Bull;ｶﾞﾝﾀﾞﾑ･MA=Gundam MA;Gﾃﾞｨﾌｪﾝｻｰ=G Defenser;ﾌｧﾝﾌｧﾝ=Fanfan;ﾄﾘｱｰｴｽﾞ=Toriaez;TINｺｯﾄﾞ=TIN Cod;Sﾌｨｯｼｭ=Saberfish;ｾｲﾊﾞｰﾌｨｯｼｭ=Saberfish;ﾌﾗｲﾏﾝﾀ=Fly Manta;ﾃﾞﾌﾟﾛｯｸﾞ=Deprogg;ﾄﾞﾝ･ｴｽｶﾙｺﾞ=Don Escargot;ﾃﾞｯｼｭ=Dish;ﾊﾟﾌﾞﾘｸ=Public;ﾐﾃﾞｱ=Medea
+ﾐﾃﾞｱ"=Medea Kai;ﾄﾞｯﾌﾟ=Dopp;ﾄﾞｯﾌﾟ/GZ=Dopp/GZ;ﾄﾞﾀﾞｲ=Dodai;ﾄﾞﾀﾞｲ+ｻﾞｸJ#=Dodai+Zaku J;ﾄﾞﾀﾞｲ+ｸﾞﾌB#=Dodai+Gouf B;ﾙｯｸﾞﾝ=Luggun;ｶﾞﾄﾙ=Gattle;ｼﾞｯｺ=Jicco;ｶﾞｳ=Gaw;ﾌｧｯﾄｱﾝｸﾙ=Fat Uncle;ｺﾑｻｲ=Komusai;ｺﾑｻｲ!=Komusai !;ｺﾑｻｲS=Komusai S;ｺﾛﾝﾌﾞｽ=Columbus;ｺﾛﾝﾌﾞｽ"=Columbus Kai
+ｻﾗﾐｽ=Salamis;ｻﾗﾐｽK=Salamis L;ｻﾗﾐｽ"=Salamis Kai;ﾏｾﾞﾗﾝ=Magellan;ﾏｾﾞﾗﾝK=Magellan L;ﾏｾﾞﾗﾝ"=Magellan Kai;ﾍﾟｶﾞｻｽ=Pegasus;ﾎﾜｲﾄﾍﾞｰｽ=White Base;ｸﾞﾚｲﾌｧﾝﾄﾑ=Gray Phantom;ｱﾙﾋﾞｵﾝ=Albion;ﾊﾞｰﾐﾝｶﾞﾑ=Birmingham;ﾊﾟﾌﾟﾜ=Papua;ﾑｻｲ=Musai;ﾑｻｲ[ｺ]=Musai [K];ﾑｻｲ[-]=Musai [-]
+ﾌｧﾙﾒﾙ=Falmel;ﾌｧﾙﾒﾙ[ｺ]=Falmel [K];ﾌｧﾙﾒﾙ[-]=Falmel [-];ﾑｻｲK[ｺ]=Musai L[K];ﾑｻｲK[-]=Musai L[-];ﾑｻｲS[ｺ]=Musai F[K];ﾑｻｲS[-]=Musai F[-];ﾁﾍﾞ=Chivvay;ﾃｨﾍﾞ=Tivvay;ｻﾞﾝｼﾞﾊﾞﾙ=Zanzibar;ｻﾞﾝｼﾞﾊﾞﾙ"=Zanzibar Kai;ｸﾞﾜｼﾞﾝ=Gwazine;ｸﾞﾜﾝｻﾞﾝ=Gwanzan
+ﾄﾞﾛｽ=Dolos;U#ｾﾝｽｲｶﾝ=U-Type Sub;M#ｾﾝｽｲｶﾝ=M-Type Sub;ﾕｰｺﾝ=Jukon;ﾏｯﾄﾞｱﾝｸﾞﾗｰ=Mad Angler;100ｼｷ･ML=H. Shiki ML;PﾀｲﾌﾟMK-!=Proto. Mk-!;ﾌﾞﾙｰ-1=Blue-1;ﾌﾞﾙｰ-2=Blue-2;ﾌﾞﾙｰ-3=Blue-3;MK-!･A=Mk-! A;MK-!･B=Mk-! B
+[long]
+ｷﾞｬﾝ=Gyan;ｹﾞﾙｸﾞｸﾞ=Gelgoog;ｸﾞﾌ=Gouf;/ｴｰｽ･ｶｽﾀﾑ=/Ace Custom;/Pｶｽﾀﾑ[CG]=/P.Custom[CG];ｶﾞﾝﾀﾝｸ! =Guntank !
+ﾌﾟﾛﾄﾀｲﾌﾟ･ｶﾞﾝﾀﾞﾑMK-!=Proto Gundam Mk-!;ﾃｨﾍﾞ[ﾁﾍﾞ"]=Tivvay [Chivvay Kai];ﾑｻｲ･ｻｲｼｭｳ#=Musai Final Type;ﾑｻｲ･ｺｳｷ#=Musai Late Type;ﾏｾﾞﾗﾝ[ｺｳｷｾｲｻﾝ#]=Magellan [Late];ｻﾗﾐｽ[ｺｳｷｾｲｻﾝ#]=Salamis [Late];ｺﾑｻｲ[ﾑｻｲ･ｻｲｼｭｳ#ﾀｲﾌﾟ]=Komusai [Final Musai];ｺﾑｻｲ![ﾑｻｲ･ｺｳｷ#ﾀｲﾌﾟ]=Komusai ! [Late Musai]
+ｺﾑｻｲ[ﾑｻｲ･ｼｮｷ#ﾀｲﾌﾟ]=Komusai [Early Musai];ﾄﾞﾀﾞｲ[ｸﾞﾌ-B#･ﾄｳｻｲ]=Dodai [w/ Gouf B];ﾄﾞﾀﾞｲ[ｻﾞｸ!-J#･ﾄｳｻｲ]=Dodai [w/ Zaku !J];ﾄﾞｯﾌﾟ[G.Z]=Dopp [G.Z];ｶﾞﾝﾀﾞﾑMAﾓｰﾄﾞ=Gundam MA Mode;ｺｱﾌｧｲﾀｰ![ｳﾁｭｳ･ｼﾖｳ]=Core Fighter ! [Space];ｺｱﾌｧｲﾀｰ!=Core Fighter !
+ﾏｾﾞﾗｱﾀｯｸ=Magella Attack;ｾﾝｺｳﾘｮｳｻﾝ#･ﾎﾞｰﾙ=Ball [Early Prod.];ﾋﾞｸﾞ･ｻﾞﾑ[ｻﾞﾋﾞ･ｶｽﾀﾑ]=Big Zam [Zabi Custom];ｽﾞｺﾞｯｸE[ｴｸｽﾍﾟﾘﾒﾝﾄ]=Z'Gok-E [Experiment];ﾉｲｴ･ｼﾞｰﾙ![C.A]=Neue Ziel ! [C.A];ｼﾞｵﾝｸﾞ[ﾍｯﾄﾞﾊﾟｰﾂ]=Zeong [Head];ｼﾞｵﾝｸﾞ[ｶﾝｾｲｷ]=Zeong [Completed]
+ｶﾞﾙﾊﾞﾙﾃﾞｨ･ﾍﾞｰﾀ=Galbaldy Beta;ｶﾞﾙﾊﾞﾙﾃﾞｨ･ｱﾙﾌｧ=Galbaldy Alpha;ｻﾞﾒﾙ[ﾒﾙｻﾞ･ｳﾝ･ｶﾉｰﾈ]=Xamel [Melsa Kanone];ｷﾞｬﾝ･ｺｳｷﾄﾞｳ#=H.M. Gyan;ｷﾞｬﾝ･ﾘｮｳｻﾝ#=Gyan [Mass Prod.];ｷﾞｬﾝ[ｼｻｸ#]=Gyan [Prototype];ﾘｹﾞﾙｸﾞ[ﾘﾌｧｨﾝ･ｹﾞﾙｸﾞｸﾞ]=Re-GelGu [Refined];ｹﾞﾙｸﾞｸﾞJ[ｲｪｰｶﾞｰ]=Gelgoog J [Jager]
+ｹﾞﾙｸﾞｸﾞ･M=Gelgoog M;ｹﾞﾙｸﾞｸﾞｷｬﾉﾝ=Gelgoog Cannon;ｹﾞﾙｸﾞｸﾞ･ｺｳｷﾄﾞｳ#=H.M. Gelgoog;ｹﾞﾙｸﾞｸﾞ･ﾘｮｳｻﾝ#=Gelgoog [Mass Prod.];ｹﾞﾙｸﾞｸﾞ[ｼｮｷｾｲｻﾝ#]=Gelgoog [Initial];ﾍﾟｽﾞﾝ･ﾄﾞﾜｯｼﾞ=Pezun Dowadge;ﾘｯｸ･ﾄﾞﾑ![ﾂｳﾞｧｲ]=Rick Dom ! [Zwei];ﾘｯｸ･ﾄﾞﾑ=Rick Dom
+ｸﾞﾌ･ﾋｺｳｼｹﾝ#=Gouf Flight Test;ｸﾞﾌ･ｼﾞｭｳｿｳ#=Gouf Heavy Type;ｸﾞﾌ･ｶｲﾘｮｳ#=Gouf Custom;ｸﾞﾌ[ﾋｰﾄｿｰﾄﾞ･ｿｳﾋﾞ]=Gouf [Heat Sword];ｸﾞﾌ[ﾋｮｳｼﾞｭﾝ･ｿｳﾋﾞ]=Gouf [Standard];ｸﾞﾌ･ｾﾝｺｳﾘｮｳｻﾝ#=Gouf [Early Prod.];ｻｲｺﾐｭ-ｺｳｷﾄﾞｳ･ｻﾞｸ=Psycommu H.M. Zaku
+ｻｲｺﾐｭ-ｼｹﾝﾖｳ･ｻﾞｸ=Psycommu Test Zaku;ｳﾁｭｳﾖｳ･ｺｳｷﾄﾞｳｼｹﾝ#ｻﾞｸ=H.M. Test Zaku;ｺｳｷﾄﾞｳ#ｻﾞｸR-2=H.M. Zaku R-2;ｺｳｷﾄﾞｳ#ｻﾞｸR1A=H.M. Zaku R1A;ｺｳｷﾄﾞｳ#ｻﾞｸ=H.M. Zaku;ｻﾞｸ･ｷｮｳｺｳﾃｲｻﾂ#=Zaku Recon Type;ｻﾞｸ･ﾏﾘﾝﾀｲﾌﾟ=Zaku Marine Type;ｻﾞｸ･ｷｬﾉﾝ=Zaku Cannon
+ｻﾞｸ･ﾃﾞｻﾞｰﾄﾀｲﾌﾟ=Zaku Desert Type;ﾊｲｻﾞｯｸ･ｶｽﾀﾑ=Hizack Custom;ﾊｲｻﾞｯｸ=Hizack;ｻﾞｸ"[ｻｲｼｭｳｾｲｻﾝ#]=Zaku Kai [Final];ｻﾞｸ!-F2[ｺｳｷｾｲｻﾝ#]=Zaku !-F2 [Late];ｻﾞｸ!-FS#=Zaku !-FS;ｻﾞｸ!･ｼｷｶﾝﾖｳ=Zaku ! Cmdr.;ｻﾞｸ!･ﾘｸｾﾝ#=Zaku ! Ground;ｻﾞｸ!=Zaku !;ｻﾞｸ!･ｼｮｷ#=Zaku ! Early;ｻﾞｸI=Zaku I
+ﾊﾞｳﾝﾄﾞ･ﾄﾞｯｸﾞ=Baund Doc;ｻｲｺｶﾞﾝﾀﾞﾑ=Psycho Gundam;ﾘｯｸ･ﾃﾞｨｱｽ=Rick Dias;MK-!ﾃﾞｨﾌｪﾝｻｰ=Mk-! Defenser;ｶﾞﾝﾀﾞﾑMK-!=Gundam Mk-!;ｶﾞｰﾍﾞﾗ･ﾃﾄﾗ"=Gerbera Tetra Kai;ｶﾞｰﾍﾞﾗ･ﾃﾄﾗ=Gerbera Tetra;Gｼｻｸ4ｺﾞｳｷ･ｶﾞｰﾍﾞﾗ=G Proto. 4 Gerbera;Gｼｻｸ3ｺﾞｳｷ･ｽﾃｲﾒﾝ=G Proto. 3 Stamen
+Gｼｻｸ3ｺﾞｳｷ･ﾃﾞﾝﾄﾞﾛﾋﾞｳﾑ=G Proto. 3 Dendrobium;Gｼｻｸ2ｺﾞｳｷ･ｻｲｻﾘｽ=G Proto. 2 Physalis;Gｼｻｸ1ｺﾞｳｷ･ﾌﾙﾊﾞｰﾆｱﾝ=G Proto. 1 Full Burnern;Gｼｻｸ1ｺﾞｳｷ･ｾﾞﾌｨﾗﾝｻｽ=G Proto. 1 Zephyranthes;ﾌﾞﾙｰﾃﾞｨｽﾃｨﾆｰ･3ｺﾞｳｷ=Blue Destiny Unit 3;BD･2ｺﾞｳｷ[N.S]=BD Unit 2 [N.S]
+ﾌﾞﾙｰﾃﾞｨｽﾃｨﾆｰ･2ｺﾞｳｷ=Blue Destiny Unit 2;ﾌﾞﾙｰﾃﾞｨｽﾃｨﾆｰ･1ｺﾞｳｷ=Blue Destiny Unit 1;ｶﾞﾝﾀﾞﾑ･ﾋﾟｸｼｰ=Gundam Pixie;ｶﾞﾝﾀﾞﾑEz-8=Gundam Ez-8;ﾘｸｾﾝ#ｶﾞﾝﾀﾞﾑ=Ground Gundam;ﾘｸｾﾝ#ｼﾞﾑ=Ground GM;ﾌﾙｱｰﾏｰｶﾞﾝﾀﾞﾑ=Full Armor Gundam;ｶﾞﾝﾀﾞﾑNT1･FA=Gundam NT1 FA
+ｶﾞﾝﾀﾞﾑNT1･ｱﾚｯｸｽ=Gundam NT1 Alex;ｶﾞﾝﾀﾞﾑ=Gundam;ﾌﾟﾛﾄﾀｲﾌﾟｶﾞﾝﾀﾞﾑ=Prototype Gundam;ｶﾞﾝｷｬﾉﾝ･ﾘｮｳｻﾝ#=Guncannon [Mass Prod.];ｶﾞﾝｷｬﾉﾝ･ｼﾞｭｳｿｳ#=Guncannon Heavy;ｶﾞﾝｷｬﾉﾝ=Guncannon;ﾘｮｳｻﾝ#･ｶﾞﾝﾀﾝｸ=Guntank [Mass Prod.];ｽｲﾁｭｳ#･ｶﾞﾝﾀﾞﾑ=Gundam Diver
+ｼﾞﾑｽﾅｲﾊﾟｰｶｽﾀﾑ=GM Sniper Custom;ｼﾞﾑﾗｲﾄｱｰﾏｰ=GM Light Armor;ｼﾞﾑ"[ｼﾞﾑｶｲﾘｮｳ#]=GM Kai [Improved];ｼﾞﾑ･ｺﾏﾝﾄﾞ=GM Command;ｼﾞﾑD#[ｶﾝﾚｲﾁ･ｼﾖｳ]=GM D [Cold Climate];100ｼｷ[ﾒｶﾞﾊﾞｽﾞｰｶﾗﾝﾁｬｰ]=Hyaku Shiki [Mega L.]
+[tags]
+ｺﾑｻｲﾌﾞﾝﾘ=No Komusai;ｼｷｶﾝﾖｳ=Cmdr.;ﾏﾘｰﾈ=Marine;ﾊﾞｽﾞｰｶ=Bazooka;ﾏｼﾝｶﾞﾝ=M.Gun;ﾋﾞｰﾑﾗｲﾌﾙ=B.Rifle;Mﾄｯﾌﾟﾎｳ=M.Top Gun;ｶｸﾊﾞｽﾞｰｶ=Nuke Bzk.;ｽｷｳﾚ=Skiure;Hﾊﾞｽﾞｰｶ=H.Bazooka;Bﾗｲﾌﾙ=B.Rifle;ﾛﾝｸﾞﾗｲﾌﾙ=L.Rifle;Rﾗﾝﾁｬｰ=R.Lnchr.;ﾊｲﾊﾟｰﾊﾞｽﾞｰｶ=H.Bazooka
+Sﾐｻｲﾙﾗﾝﾁｬｰ=Spray M.;ｷｬﾉﾝﾎｳ=Cannons;ﾃｨﾀｰﾝｽﾞ･ｼﾖｳ=Titans;ﾃｨﾀｰﾝｽﾞ=Titans;ｴｩｰｺﾞ=AEUG;ﾃﾞﾗｰｽﾞﾌﾘｰﾄ=Delaz;ｼﾝｾｲｼﾞｵﾝ=Newborn;ｾｲﾄｳｼﾞｵﾝ=Legitimate Zeon/Legit.Zeon;ｾﾞﾛ･ﾑﾗｻﾒ=Zero Murasame;ｼﾞｵﾝ=Zeon;ﾚｲﾗ･ﾚｲﾓﾝﾄﾞ=Leila Raymond;ｳﾁｭｳ･ｼﾖｳ=Space;ｺﾛﾆｰ･ｼﾖｳ=Colony
+ﾚｲﾗ=Leila;ﾃ=T;ｴ=A;ﾃﾞ=D;ｾ=T.Z;ｼ=N.Z;ｼﾞ=Z;ｱｯｼﾏｰ=Asshimar;ｸﾞﾌ=Gouf;ﾄﾞﾑ=Dom;ｹﾞﾙｸﾞｸﾞ/ｷﾞｬﾝ=Gelgoog/Gyan;ｻｲｺｶﾞﾝﾀﾞﾑ=Psycho G.;ｸﾞﾗﾌﾞﾛ=Grabro;ｶﾞﾝﾀﾞﾑ=Gundam;ﾋﾞｸﾞ･ｻﾞﾑ=Big Zam;ｼﾞｵﾝｸﾞ=Zeong;ﾉｲｴ･ｼﾞｰﾙ=N.Ziel;ｿﾛﾓﾝ=Solomon;ﾐﾊﾙ=Miharu
+WIN=WIN;EXAM=EXAM;RANK･A=RANK A;MS-05=MS-05
+[people]
+NT-001=NT-001;ﾚﾋﾞﾙ=Revil;ﾃｨｱﾝﾑ=Tianem;ｴﾙﾗﾝ=Elran;ｺﾞｯﾌﾟ=Gopp;ｼﾞﾀﾝ･ﾆｯｶｰﾄﾞ=Jidan Nickard/J. Nickard;ﾊﾟｵﾛ=Paolo;ﾊﾟｵﾛ･ｶｼｱｽ=Paolo Cassius;ﾜｯｹｲﾝ=Wakkein;ﾘｰﾄﾞ=Reed;ﾌﾞﾗｲﾄ･ﾉｱ=Bright Noa;ﾘｭｳ･ﾎｾｲ=Ryu Jose;ｱﾑﾛ･ﾚｲ=Amuro Ray;ｶｲ･ｼﾃﾞﾝ=Kai Shiden
+ﾊﾔﾄ･ｺﾊﾞﾔｼ=Hayato Kobayashi/H. Kobayashi;ｾｲﾗ･ﾏｽ=Sayla Mass;ﾐﾗｲ･ﾔｼﾏ=Mirai Yashima/M. Yashima;ﾌﾗｳ･ﾎﾞｩ=Fraw Bow;ｽﾚｯｶﾞｰ･ﾛｳ=Sleggar Law;ﾏﾁﾙﾀﾞ･ｱｼﾞｬﾝ=Matilda Ajan;ｳｯﾃﾞｨ･ﾏﾙﾃﾞﾝ=Woody Malden;ｼﾞｬﾐﾄﾌ=Jamitov;ｼﾞｬﾐﾄﾌ･ﾊｲﾏﾝ=Jamitov Hymem;ﾊﾞｽｸ･ｵﾑ=Bask Om
+ｼﾞｬﾏｲｶﾝ=Jamaican;ｼﾞｬﾏｲｶﾝ･ﾀﾞﾆﾝｶﾞﾝ=Jamaican Daninghan;ﾌﾞﾚｯｸｽ=Blex;ﾌﾞﾚｯｸｽ･ﾌｫｰﾗ=Blex Forer;ｸﾘｽ=Chris/Chr;ｸﾘｽﾁｰﾅ･ﾏｯｹﾝｼﾞｰ=Christina Mackenzie;ﾜｲｱｯﾄ=Wyatt;ｸﾞﾘｰﾝ･ﾜｲｱｯﾄ=Green Wyatt;ｼﾞｮﾝ･ｺｰｳｪﾝ=John Kowen;ｴｲﾊﾟｰ･ｼﾅﾌﾟｽ=Eiphar Synapse/E. Synapse
+ｻｳｽ･ﾊﾞﾆﾝｸﾞ=South Burning/S. Burning;ﾓﾝｼｱ=Monsha;ﾍﾞﾙﾅﾙﾄﾞ･ﾓﾝｼｱ=Bernard Monsha;ﾍﾞｲﾄ=Bate;ｱﾙﾌｧ･A･ﾍﾞｲﾄ=Alpha A. Bate;ｱﾃﾞﾙ=Adel;ﾁｬｯﾌﾟ･ｱﾃﾞﾙ=Chap Adel;ｺｳ･ｳﾗｷ=Kou Uraki;ｼﾛｰ･ｱﾏﾀﾞ=Shiro Amada;ﾃﾘｰ･ｻﾝﾀﾞｰｽ=Terry Sanders/T. Sanders;ﾃﾘｰ･ｻﾝﾀﾞｰｽJR.=Terry Sanders Jr.
+ｶﾚﾝ･ｼﾞｮｼｭｱ=Karen Joshua;ﾕｳ･ｶｼﾞﾏ=Yuu Kajima;ﾌｨﾘｯﾌﾟ=Philip;ﾌｨﾘｯﾌﾟ･ﾌｭｰｽﾞ=Philip Hughes;ｻﾏﾅ･ﾌｭﾘｽ=Samana Fyuris/S. Fyuris;ﾌﾟﾛﾄ･ｾﾞﾛ=Proto Zero;ｷﾞﾚﾝ･ｻﾞﾋﾞ=Gihren Zabi;ﾄﾞｽﾞﾙ･ｻﾞﾋﾞ=Dozle Zabi;ｷｼﾘｱ･ｻﾞﾋﾞ=Kycilia Zabi;ｶﾞﾙﾏ･ｻﾞﾋﾞ=Garma Zabi;ｺﾝｽｺﾝ=Conscon
+ﾄﾜﾆﾝｸﾞ=Twanning;ﾊﾞﾛﾑ=Barom;ﾏ･ｸﾍﾞ=M'Quve;ｼｬｱ=Char/Chr;ｼｬｱ･ｱｽﾞﾅﾌﾞﾙ=Char Aznable;ﾗﾗｧ･ｽﾝ=Lalah Sune;ｼｬﾘｱ･ﾌﾞﾙ=Challia Bull;ﾄﾞﾚﾝ=Dren;ﾃﾞﾆﾑ=Denim;ｼﾞｰﾝ=Gene;ｽﾚﾝﾀﾞｰ=Slender;ﾗﾝﾊﾞ･ﾗﾙ=Ramba Ral;ｸﾗｳﾚ･ﾊﾓﾝ=Crowley Hamon/C. Hamon;ｸﾗﾝﾌﾟ=Clamp
+ｱｺｰｽ=Acous;ｺｽﾞﾝ=Cozun;ｺｽﾞﾝ･ｸﾞﾗﾊﾑ=Cozun Graham;ｶﾞｲｱ=Gaia;ｵﾙﾃｶﾞ=Ortega;ﾏｯｼｭ=Mash;ｶﾞﾃﾞﾑ=Gadem;ﾌﾞｰﾝ=Boone;ﾌﾗﾅｶﾞﾝ･ﾌﾞｰﾝ=Flanagan Boone;ﾄｸﾜﾝ=Tokwan;ﾃﾞﾐﾄﾘｰ=Demitry;ｼﾑｽ=Simus/Sim;ｼﾑｽ･ｱﾙ･ﾊﾞﾊﾞﾛﾌ=Simus Al Bakharov;ｱｶﾊﾅ=Red Nose;ｸｸﾙｽ･ﾄﾞｱﾝ=Cucuruz Doan
+ﾃﾞｻﾞｰﾄ･ﾛﾝﾒﾙ=Desert Rommel/D. Rommel;ｼｭﾀｲﾅｰ=Steiner;ｼｭﾀｲﾅｰ･ﾊｰﾃﾞｨｰ=Steiner Hardy;ﾊﾞｰﾆｨ=Bernie;ﾊﾞｰﾅｰﾄﾞ･ﾜｲｽﾞﾏﾝ=Bernard Wiseman;ﾐｰｼｬ=Misha;ﾐﾊｲﾙ･ｶﾐﾝｽｷｰ=Mikhail Kaminsky;ﾉｲｴﾝ･ﾋﾞｯﾀｰ=Neuen Bitter/N. Bitter;ｴｷﾞｰﾕ･ﾃﾞﾗｰｽﾞ=Aiguille Delaz/A. Delaz
+ｼｰﾏ･ｶﾞﾗﾊｳ=Cima Garahau/C. Garahau;ｱﾅﾍﾞﾙ･ｶﾞﾄｰ=Anavel Gato;ｹﾘｨ･ﾚｽﾞﾅｰ=Kelley Layzner/K. Layzner;ｼﾞｮﾆｰ･ﾗｲﾃﾞﾝ=Johnny Ridden/J. Ridden;ｼﾝ･ﾏﾂﾅｶﾞ=Shin Matsunaga/S. Matsunaga;ｷﾞﾆｱｽ･ｻﾊﾘﾝ=Ginias Sahalin/G. Sahalin;ｱｲﾅ･ｻﾊﾘﾝ=Aina Sahalin;ﾉﾘｽ･ﾊﾟｯｶｰﾄﾞ=Norris Packard/N. Packard
+ﾆﾑﾊﾞｽ=Nimbus;ﾆﾑﾊﾞｽ･ｼｭﾀｰｾﾞﾝ=Nimbus Schterzen;ﾏﾘｵﾝ･ｳｪﾙﾁ=Marion Welch;ｸｽｺ･ｱﾙ=Kusko Al;ｷｬｽﾊﾞﾙ=Casval;ｷｬｽﾊﾞﾙ･ﾚﾑ･ﾀﾞｲｸﾝ=Casval Rem Deikun;ｶﾞﾙｼｱ=Garcia;ｶﾞﾌﾞﾘｴﾙ･ﾗﾐﾚｽ･ｶﾞﾙｼｱ=Gabriel R. Garcia;ﾁｬｯｸ･ｷｰｽ=Chuck Keith;ｶﾘｳｽ=Karius;ﾋﾞﾘｨ･ｸﾞﾗｰﾄﾞﾙ=Billy Gradle
+ﾄﾞﾗｲｾﾞ=Dreize;ﾕｰﾘ･ﾊｽﾗｰ=Yuri Hasler;ｼﾛｯｺ=Scirocco/Sciroc.;ﾊﾟﾌﾟﾃﾏｽ･ｼﾛｯｺ=Paptimus Scirocco;ﾔｻﾞﾝ･ｹﾞｰﾌﾞﾙ=Yazan Gable;ｼﾞｪﾘﾄﾞ･ﾒｻ=Jerid Messa;ｶｸﾘｺﾝ=Kacricon/Kacric.;ｶｸﾘｺﾝ･ｶｸｰﾗ=Kacricon Cacooler;ﾏｳｱｰ･ﾌｧﾗｵ=Mouar Pharaoh/M. Pharaoh;ﾌｫｳ･ﾑﾗｻﾒ=Four Murasame/Four M.
+ﾛｻﾞﾐｱ･ﾊﾞﾀﾞﾑ=Rosamia Badam/R. Badam;ﾌﾞﾗﾝ･ﾌﾞﾙﾀｰｸ=Buran Blutarch/B. Blutarch;ﾗｲﾗ=Lila/Lil;ﾗｲﾗ･ﾐﾗ･ﾗｲﾗ=Lila Milla Rira;ｴﾏ･ｼｰﾝ=Emma Sheen;ｸﾜﾄﾛ･ﾊﾞｼﾞｰﾅ=Quattro Bajeena/Q. Bajeena;ｱﾎﾟﾘｰ=Apolly;ﾛﾍﾞﾙﾄ=Roberto;ﾍﾝｹﾝ=Henken;ﾍﾝｹﾝ･ﾍﾞｯｹﾅｰ=Henken Bekkener
+ﾚｺｱ･ﾛﾝﾄﾞ=Reccoa Londe/Reccoa L.;ｶﾐｰﾕ･ﾋﾞﾀﾞﾝ=Kamille Bidan/K. Bidan;ﾌｧ･ﾕｲﾘｨ=Fa Yuiry;ﾊﾏｰﾝ･ｶｰﾝ=Haman Karn;ﾏｼｭﾏｰ･ｾﾛ=Mashymre Cello/M. Cello;ｷｬﾗ･ｽｰﾝ=Chara Soon;ｸﾞﾚﾐｰ･ﾄﾄ=Glemy Toto;ﾗｶﾝ･ﾀﾞｶﾗﾝ=Rakan Dahkaran/R. Dahkaran;ﾚｲﾔｰ=Rayer
+ﾏｽﾀｰ･P･ﾚｲﾔｰ=Master P. Rayer/M.P. Rayer;ﾚｵﾝ=Leon/Leo;ﾚｵﾝ･ﾘｰﾌｪｲ=Leung Reefei;ﾏｲｸ=Mike/Mik;ﾏｸｼﾐﾘｱﾝ･ﾊﾞｰｶﾞｰ=Maximilian Berger;ｳﾞｨｯｼｭ=Visch;ｳﾞｨｯｼｭ･ﾄﾞﾅﾋｭｰ=Visch Donahue/V. Donahue;ﾚｲﾗ=Leila;NT-002=NT-002;NT-003=NT-003;NT-004=NT-004
+[short]
+ﾗｲﾃﾞﾝ=Ridden;Jﾗｲﾃﾞﾝ=J.Ridden;Sﾏﾂﾅｶﾞ=Matsunaga;ﾛｻﾞﾐｱ=Rosamia;ﾊﾏｰﾝ=Haman;ﾄﾞｽﾞﾙ=Dozle;ﾃﾞﾗｰｽ=Delaz;ﾃﾞﾗｰｽﾞ=Delaz;ｷﾞﾚﾝ=Gihren;ｷｼﾘｱ=Kycilia;ｶﾞﾙﾏ=Garma;ﾚｺｱ=Reccoa;ﾌｧ=Fa;ｶｲ=Kai;ｶﾐｰﾕ=Kamille;ｾﾞﾛ=Zero;ﾕｳ=Yuu;ﾗﾙ=Ral;ｾｲﾗ=Sayla;ﾊﾓﾝ=Hamon;ﾗﾗｧ=Lalah;ﾌｫｳ=Four
+ｸﾜﾄﾛ=Quattro;ﾏﾘｵﾝ=Marion;ｼｬﾘｱ=Challia;ｻﾏﾅ=Samana;ﾔｻﾞﾝ=Yazan;ｼﾞｪﾘﾄﾞ=Jerid;ﾐﾗｲ=Mirai;ｽﾚｯｶﾞｰ=Sleggar;ﾏﾁﾙﾀﾞ=Matilda;ｳｯﾃﾞｨｰ=Woody;ﾌﾞﾗｲﾄ=Bright;ﾌﾞﾗﾝ=Buran;ﾘｭｳ=Ryu;ﾊﾔﾄ=Hayato;ﾌﾗｳ=Fraw;ﾏｼｭﾏｰ=Mashymre;ｸﾞﾚﾐｰ=Glemy;ｷｬﾗ=Chara;ﾊﾞﾆﾝｸﾞ=Burning;ﾊﾞｽｸ=Bask;ｶﾞﾄｰ=Gato
+3ﾚﾝｾｲ=Tri-Stars;ｱﾑﾛ=Amuro;ﾏｳｱｰ=Mouar;ｼﾛｰ=Shiro;ｱｲﾅ=Aina;ｻﾝﾀﾞｰｽ=Sanders;ｶﾚﾝ=Karen;ｺｳ=Kou;ｷｰｽ=Keith;ｴﾏ=Emma;ｷﾞﾆｱｽ=Ginias;ﾉﾘｽ=Norris;ｼｰﾏ=Cima;ｹﾘｨ=Kelley;NT=NT;ﾌﾞﾗｲﾄ･ｶﾝｾﾝ=Bright Watch;ﾗﾙﾀｲ･ｼｭｳｹﾂ=Ral Team;ｻｲｸﾛﾌﾟｽ･ｼｭｳｹﾂ=Cyclops Team;3ﾚﾝｾｲ･ｼｭｳｹﾂ=Tri-Stars Met
+ｼﾞｪｯﾄｽﾄﾘｰﾑｱﾀｯｸ=Jet Stream Atk.
+[areas]
+ｸﾞﾘｰﾝﾗﾝﾄﾞ=Greenland;ｱﾗｽｶ=Alaska;ｶﾅﾀﾞ=Canada;ｷｬﾘﾌｫﾙﾆｱ=California;ﾆｭｰﾔｰｸ=New York;ｱﾒﾘｶ=America;ﾒｷｼｺ=Mexico;ｼﾞｬﾌﾞﾛｰ=Jaburo;ﾅﾝﾍﾞｲ=S. America;ﾊﾜｲ=Hawaii;ﾀｲﾍｲﾖｳ=S. Pacific;ﾆﾎﾝ=Japan;ｲﾝﾄﾞﾈｼｱ=Indonesia;ｲﾝﾄﾞﾖｳ=Indian Oc.;ﾀｲｾｲﾖｳ=Atlantic;ﾄﾘﾝﾄﾝ=Torrington
+ｵｰｽﾄﾗﾘｱ=Australia;ｶﾑﾁｬｯｶ=Kamchatka;ﾛｼｱ=Russia;ｶｻﾞﾌｽﾀﾝ=Kazakhstan;ﾍﾟｷﾝ=Beijing;ﾁｭｳｺﾞｸ=China;ｲﾝﾄﾞｼﾅ=Indochina;ｲﾝﾄﾞ=India;ﾏﾄﾞﾗｽ=Madras;ｱﾗﾋﾞｱ=Arabia;ｵﾃﾞｯｻ=Odessa;ﾖｰﾛｯﾊﾟ=Europe;ｽｶﾝｼﾞﾅﾋﾞｱ=Scandinavia;ﾍﾞﾙﾌｧｽﾄ=Belfast;ｱﾌﾘｶ=Africa
+ｷﾘﾏﾝｼﾞｬﾛ=Kilimanjaro;ﾙﾅﾂｰ=Luna II;ｿﾛﾓﾝ=Solomon;ｱ･ﾊﾞｵｱ･ｸｰ=A Baoa Qu;ｸﾞﾗﾅﾀﾞ=Granada;ﾌｫﾝﾌﾞﾗｳﾝ=Von Braun;ﾌｫﾝ･ﾌﾞﾗｳﾝ=Von Braun;ｳﾁｭｳ=Space;ｻｲﾄﾞ=Side;ｱｸｼｽﾞ=Axis;ｸﾞﾘﾌﾟｽ=Gryps;ﾗﾋﾞｱﾝﾛｰｽﾞ=Vie en Rose;ｲﾊﾞﾗﾉｿﾉ=Thorns;ｸﾞﾘﾌﾟｽ!=Gryps !;ﾙﾅ=L.
+[misc]
+ﾀﾞｯｼｭﾂｷｺｳ･ｿｳﾋﾞ=Escape Pod;ｻｲｺﾐｭ･ﾄｳｻｲ=Psycommu;EXAM･ﾄｳｻｲ=EXAM System;ﾏｸﾞﾈｯﾄｺｰﾃｨﾝｸﾞ･ｷｮｳｶ=Magnetic Coating;RX78-2ﾃﾞｰﾀ･ｲｼｮｸ=RX78-2 Data;Iﾌｨｰﾙﾄﾞ･ｿｳﾋﾞ=I-Field;ｼｰﾙﾄﾞ･ｿｳﾋﾞ=Has Shield;ﾎｷｭｳ･ｶﾉｳ=Can Refill;ﾎｳｹﾞｷ･ｶﾉｳ=Can Bombard;ﾍﾝｹｲ･ｶﾉｳ=Transforms
+ｶﾞｯﾀｲ･ｶﾉｳ=Can Combine;ﾌﾞﾝﾘ･ｶﾉｳ=Can Split;ｶｸﾗﾝﾏｸ･ｶﾉｳ=Can Disrupt;ﾌﾞｿｳﾍﾝｺｳ･ｶﾉｳ=Can Change Arms;ｺｳｲｷｻﾝﾌﾟ･ｶﾉｳ=Wide Scatter;ｻﾝﾌﾟ･ｶﾉｳ=Can Scatter;ﾄﾂﾆｭｳ･ｶﾉｳ=Re-entry;ｳﾁｱｹﾞ･ｶﾉｳ=Can Launch;ｾｲｱﾂ･ｶﾉｳ=Can Capture;ﾃﾞﾗｰｽﾞ･ﾌﾘｰﾄ=Delaz Fleet;ｴｩｰｺﾞ=A.E.U.G./AEUG
+ﾈｵ･ｼﾞｵﾝ=Neo Zeon/NeoZeon;ｼﾝｾｲｼﾞｵﾝ=Zeon Reborn/ZeonReborn;ｾｲﾄｳｼﾞｵﾝ=Legitimate Zeon/Legit.Zeon;ﾃｨﾀｰﾝｽﾞ=Titans;ﾃｨﾀｰﾝｽﾞ2=Titans 2;ｼﾞｵﾝ=Zeon;ﾚﾝﾎﾟｳ=Fed.;ﾐｾｯﾃｲ=Not Set;[ﾀｲｼｮｳ ]=[General];[ﾁｭｳｼﾞｮｳ]=[Lt.Gen.];[ｼｮｳｼｮｳ]=[Maj.Gen.];[ﾀｲｻ   ]=[Colonel];[ﾁｭｳｻ  ]=[Lt.Col.]
+[ｼｮｳｻ  ]=[Major];[ﾀｲｲ   ]=[Captain];[ﾁｭｳｲ  ]=[1st Lt.];[ｼｮｳｲ  ]=[2nd Lt.];[ｿｳﾁｮｳ ]=[Sgt.Maj.];[ｸﾞﾝｿｳ  ]=[Sergeant];[ｺﾞﾁｮｳ  ]=[Corporal];[ｲｯﾊﾟﾝ  ]=[Private];PPﾐﾊｲｿﾞｸ=PPReserve;ﾌｼｮｳﾁｭｳ=Wounded;ﾆﾝﾑﾁｭｳ=On Duty;ｷﾝｼﾝﾁｭｳ=Confined/Penalty
+ﾕｸｴﾌﾒｲ=Missing;ｼﾎﾞｳ=Dead;33ｼﾝﾆｭｳ･ﾌﾉｳ=No Entry;ｼﾝﾆｭｳ･ﾌﾉｳ=No Entry;ｸｳﾁｭｳ=Air;ｳﾐ=Sea;ﾐｽﾞｳﾐ=Lake;ｶﾜ=River/Riv;ﾂｷ=Moon/Mn;ﾁｷｭｳ=Earth;ｼﾞｭｳﾖｳﾌﾞ=Key Spot;ｳﾁｭｳ[ｻﾞﾝｶﾞｲ]=Space [Debris];ｳﾁｭｳ[ｲﾝｾｷ]=Asteroids;ｷﾁ=Base/Bas;ｾﾂｻﾞﾝ=Snow Mt/Snowy;ｾﾂｹﾞﾝ=Snow;ｻﾝｶﾞｸ=Mountains/Mountn.
+ﾐﾂﾘﾝ=Jungle;ｼﾝﾘﾝ=Forest;ｻﾊﾞｸ=Desert;ｺｳﾔ=Wilds/Wld;ﾍｲﾁ=Plain;EVﾃﾞﾗｰｽﾞ･ﾌﾘｰﾄ=Delaz Fleet;ﾙﾅ2=Luna 2/Ln2
+[weapons]
+ﾋﾞｰﾑｽﾌﾟﾚｰｶﾞﾝ=Beam Spray Gun;ﾏｼﾝｶﾞﾝ=Machine Gun;ﾋﾞｰﾑｶﾞﾝ=Beam Gun;ﾊｲﾊﾟｰﾊﾞｽﾞｰｶ=Hyper Bazooka;ｼﾞﾑ･ﾗｲﾌﾙ=GM Rifle;ﾋﾞｰﾑﾗｲﾌﾙ=Beam Rifle;ｿｹﾞｷﾖｳ･ﾗｲﾌﾙ=Sniper Rifle;240ﾐﾘ ｷｬﾉﾝ=240mm Cannon;ﾋﾞｰﾑｷｬﾉﾝ=Beam Cannon;Mﾗﾝﾁｬｰｶﾞﾝ=M.Launcher Gun;120ﾐﾘ ｷｬﾉﾝ=120mm Cannon
+ﾛｹｯﾄﾗﾝﾁｬｰ=Rocket Lnchr.;Sﾐｻｲﾙﾗﾝﾁｬｰ=Spray Missiles;ﾀﾞﾌﾞﾙﾋﾞｰﾑｷｬﾉﾝ=Twin B.Cannon;ﾊﾞｽﾄﾗｲﾅｰﾎｳ=Bust Liner;Sﾏｼﾝｶﾞﾝ=S.Machine Gun;ﾛﾝｸﾞﾗｲﾌﾙ=Long Rifle;ｱﾄﾐｯｸﾊﾞｽﾞｰｶ=Atomic Bazooka;ﾒｶﾞﾋﾞｰﾑﾎｳ=Mega Beam Gun;ﾛﾝｸﾞﾋﾞｰﾑﾗｲﾌﾙ=Long B.Rifle;ﾋﾞｰﾑﾏｼﾝｶﾞﾝ=Beam M.Gun
+ｸﾚｲﾊﾞｽﾞｰｶ=Clay Bazooka;ﾒｶﾞﾘｭｳｼﾎｳ=Mega P.Cannon;Lﾋﾞｰﾑﾗｲﾌﾙ=L.Beam Rifle;ﾌｪﾀﾞｰｲﾝﾗｲﾌﾙ=Fedayeen Rfl.;ｻﾞｸﾏｼﾝｶﾞﾝ=Zaku M.Gun;ｻﾞｸﾊﾞｽﾞｰｶ=Zaku Bazooka;ｶｸﾊﾞｽﾞｰｶ=Nuke Bazooka;ｽｷｳﾚﾎｳ=Skiure Cannon;ﾏｾﾞﾗﾄｯﾌﾟﾎｳ=Magella Gun;ｻﾞｸﾏｼﾝｶﾞﾝ･ｶｲ=Zaku M.Gun Kai
+ﾋﾞｰﾑﾗﾝﾁｬｰ=Beam Launcher;180ﾐﾘ ｷｬﾉﾝ=180mm Cannon;ｻﾌﾞﾛｯｸｶﾞﾝ=Sub-Rock Gun;ｶﾞﾝｶﾒﾗ=Gun Camera;ｼﾞｬｲｱﾝﾄ･ﾊﾞｽﾞ=Giant Baz;Hﾒｶﾞﾘｭｳｼﾎｳ=H.M.P. Cannon;ﾊﾝﾄﾞﾏｼﾝｶﾞﾝ=Hand M.Gun;ｶﾞﾄﾘﾝｸﾞﾎｳ=Gatling Gun;ｾﾝﾖｳｼｮｯﾄｶﾞﾝ=Custom Shotg.;Hﾛｹｯﾄﾗﾝﾁｬｰ=H.Rocket Lchr
+ﾗｹｰﾃﾝﾊﾞｽﾞ=Raketen Baz;ﾋﾞｰﾑｶﾉﾝ=Beam Cannon;ﾋﾞｰﾑﾊﾞｽﾞｰｶ=Beam Bazooka;180ﾐﾘ ﾎｳ=180mm Gun;ﾐｻｲﾙﾗﾝﾁｬｰ=Missile Lchr.;ｼｰﾙﾄﾞﾐｻｲﾙ=Shield Missile;ｿｸｼｬﾎｳ=Rapid Gun;68ｾﾝﾁ ｶﾉﾝ=680mm Cannon;ｾﾝﾖｳ･ﾊﾞｽﾞｰｶ=Own Bazooka;40ﾐﾘ ﾏｼﾝｶﾞﾝ=40mm M.Gun;Mﾒｶﾞﾘｭｳｼﾎｳ=M.M.P. Cannon
+ﾃﾞｭｱﾙﾋﾞｰﾑｶﾞﾝ=Dual Beam Gun;ﾅｯｸﾙﾊﾞｽﾀｰ=Knuckle Buster;ﾊﾝﾄﾞﾋﾞｰﾑｶﾉﾝ=Hand B.Cannon;ﾊﾝﾄﾞﾊﾞﾙｶﾝ=Hand Vulcan;ﾊﾞﾙｶﾝ=Vulcan;ﾚｰｻﾞｰﾄｰﾁ=Laser Torch;ｸﾛｰﾊﾞｲｽ･ﾋﾞｰﾑ=Clawvice Beam;ﾜｲﾄﾞｶｯﾀｰ=Wide Cutter;ﾋﾞｰﾑﾎｳ=Beam Gun;ｷﾞｮﾗｲ=Torpedo;ｶｸｻﾝﾋﾞｰﾑ=Scatter Beam
+BGﾒｶﾞﾘｭｳｼﾎｳ=Big M.P.Cannon;ﾁｮｳｷｮﾘﾎｳ=Long-Range Gun;150ﾐﾘ ｷｬﾉﾝ=150mm Cannon;20ﾐﾘ ﾊﾞﾙｶﾝ=20mm Vulcan;ｼｭﾎｳ=Main Gun;3ﾚﾝ ﾊﾞﾙｶﾝ=Triple Vulcan;30ﾐﾘ ﾊﾞﾙｶﾝ=30mm Vulcan;ﾐｻｲﾙ=Missile;ﾊﾞｸﾀﾞﾝ=Bomb;ﾀｲｾﾝｷﾞｮﾗｲ=ASW Torpedo;ｷｶﾝﾎｳ=Autocannon;ﾀｲﾁﾐｻｲﾙ=Ground Missile
+ｶﾞﾄﾞﾘﾝｸﾞﾎｳ=Gatling Gun;ﾒｶﾞﾗﾝﾁｬｰ=Mega Launcher;ｼｻｸﾋﾞｰﾑﾗｲﾌﾙ=Proto B.Rifle;ﾋﾞｰﾑｻｰﾍﾞﾙ=Beam Saber;BSﾕﾆｯﾄ=BS Unit;ﾋﾞｰﾑﾋﾟｯｸ=Beam Pick;ﾋﾞｰﾑﾀﾞｶﾞｰ=Beam Dagger;ｶｸﾄｳ=Melee;ﾋｰﾄﾎｰｸ=Heat Hawk;ﾋｰﾄｻｰﾍﾞﾙ=Heat Saber;ﾋｰﾄｿｰﾄﾞ=Heat Sword;ｸﾛｰ=Claw;ﾋﾞｰﾑﾅｷﾞﾅﾀ=Beam Naginata
+ﾋﾞｰﾑﾗﾝｽ=Beam Lance;ﾋﾞｰﾑｿｰﾄﾞ=Beam Sword;ﾌﾚｷｼﾌﾞﾙｱｰﾑ=Flexible Arm;ﾋｰﾄﾛｯﾄﾞ=Heat Rod;ｵｵｶﾞﾀ ﾄﾞﾘﾙ=Large Drill;ｼｯｸﾙｱｰﾑ=Sickle Arm;ｼｻｸﾋﾞｰﾑｻｰﾍﾞﾙ=Proto B.Saber;ｼｰﾙﾄﾞｺｳｹﾞｷ=Shield Bash;ｱｰﾑｸﾛｰ=Arm Claw;ｱｰﾑ ｸﾛｰ=Arm Claw;ﾀｯｸﾙ=Tackle;ｸﾛｰｱｰﾑ=Claw Arm
+ﾄｯｼﾝ ｸﾛｰ=Rush Claw;ﾊｰﾌﾟﾝｶﾞﾝ=Harpoon Gun;ﾎﾞｯﾌﾞﾐｻｲﾙ=Bop Missile;ｶﾞﾝﾗﾝﾁｬｰ=Gun Launcher;ﾗｲﾌﾙ ﾎｳ=Rifle Cannon;Fﾊﾞｽﾞｰｶ=F.Bazooka;ﾋﾞｰﾑﾋﾟｽﾄﾙ=Beam Pistol;ｸﾞﾚﾈｰﾄﾞﾗﾝﾁｬｰ=Grenade Lchr.;ﾐｻｲﾙﾎﾟｯﾄﾞ=Missile Pod;ｼｭﾂﾙﾑﾌｧｳｽﾄ=Sturm Faust;ｸﾞﾚﾈｰﾄﾞ=Grenade
+120ﾐﾘ ﾎｳ=120mm Gun;ﾊﾝﾏｰｶﾞﾝ=Hammer Gun;ｼｮｯﾄｶﾞﾝ=Shotgun;Hﾛｹｯﾄﾀﾞﾝﾎﾟｯﾄﾞ=H.Rocket Pod;ﾛｹｯﾄﾀﾞﾝ=Rocket;ｱｰﾑﾏｼﾝｶﾞﾝ=Arm M.Gun;90ﾐﾘ ｶﾞﾄﾘﾝｸﾞ=90mm Gatling;ｸﾗｯｶｰ=Cracker;ﾋﾞｯｸﾞｶﾞﾝ=Big Gun;Hﾐｻｲﾙﾗﾝﾁｬｰ=H.Missile Lchr;ﾊﾟﾝﾂｧｰﾌｧｳｽﾄ=Panzerfaust;ﾌｧﾝﾈﾙ=Funnel
+ﾌｫﾉﾝﾒｰｻﾞｰ=Phonon Maser;ﾌﾟﾗｽﾞﾏﾘｰﾀﾞｰ=Plasma Leader;ﾕｳｾﾝ ﾋﾞｰﾑﾎｳ=Wired Beam;Hﾊﾞﾙｶﾝ=H.Vulcan;Cﾊﾞﾙｶﾝ=C.Vulcan;ｷｼﾞｭｳ=Mach. Gun;Cﾐｻｲﾙ=C.Missile;ﾊﾞﾙｶﾝﾎﾟｯﾄﾞ=Vulcan Pod;ﾊﾞﾙｶﾝﾌｧﾗﾝｸｽ=Vulcan Phalnx;ｽﾌﾟﾚｯﾄﾞﾋﾞｰﾑ=Spread Beam;ｱｯｻﾞﾑﾘｰﾀﾞｰ=Adzam Leader
+ﾌﾞｰﾒﾗﾝﾐｻｲﾙ=Boomerang Msl.;ﾋﾞｯﾄ=Bit;ﾌｸﾎｳ=Sub Gun;ﾚｰｻﾞｰﾎｳ=Laser Cannon
+[plan names]
+ﾀｲﾖｳｻｲﾖｳMA=AntiFort MA;ﾁｮｳｷｮﾘｼｴﾝﾖｳMA=Long-Range MA;61ｼｷｾﾝｼｬ=Type 61 Tank;MSｼｴﾝﾄﾗｯｸ=MS Support Car;ﾘｸｼﾞｮｳｾﾝｶﾝ=Land Warship;ｾﾝﾄｳｼｬﾘｮｳ=Combat Vehicle;ﾘｸｾﾝﾃｲ=Land Craft;ｵｵｶﾞﾀﾘｸｾﾝﾃｲ=Big Land Craft;ｺｱﾌﾞﾛｯｸｼｽﾃﾑ=Core Block;ｺｱﾌｧｲﾀｰ=Core Fighter;Gﾊﾟｰﾂ=G-Parts
+RX-178ｷｮｳｶﾊﾟｰﾂ=RX-178 Parts;ﾐｻｲﾙﾎﾊﾞｰｸﾗﾌﾄ=Missile Hover;ｺｶﾞﾀｾﾝﾄｳｷ=Light Fighter;ｾﾝﾄｳｷ=Fighter;ﾊﾝﾖｳｾﾝﾄｳｷ=Multirole Ftr;ﾊﾞｸｹﾞｷｷ=Bomber;ｼﾞｭｳﾊﾞｸｹﾞｷｷ=Heavy Bomber;ﾀｲｾﾝｼｮｳｶｲｷ=ASW Patrol;ｺｳｿｸﾚﾝﾗｸｷ=Fast Liaison;ﾄﾂｹﾞｷﾃｲ=Assault Boat;ﾕｿｳｷ=Transport;ﾐﾃﾞｱ=Medea
+ﾄﾞｯﾌﾟ=Dopp;ﾃｲｻﾂｷ=Recon Plane;ｳﾁｭｳｾﾝﾄｳｷ=Space Fighter;ｺｳｹﾞｷｸｳﾎﾞ=Attack Carrier;ﾕｿｳｶﾝ=Transport Ship;ｺﾛﾝﾌﾞｽ=Columbus;ｼﾞｭﾝﾖｳｶﾝ=Cruiser;ｻﾗﾐｽ=Salamis;ｾﾝｶﾝ=Battleship;ﾏｾﾞﾗﾝ=Magellan;MSﾎﾞｶﾝ=MS Mothership;ﾍﾟｶﾞｻｽ=Pegasus;ｼﾝｶﾞﾀｾﾝｶﾝ=New Battleship
+ﾎｷｭｳｶﾝ=Supply Ship;ｹｲｼﾞｭﾝﾖｳｶﾝ=Light Cruiser;ﾑｻｲ=Musai;ｷﾄﾞｳｼﾞｭﾝﾖｳｶﾝ=Mobile Cruiser;ｻﾞﾝｼﾞﾊﾞﾙ=Zanzibar;ｼﾞｭｳｼﾞｭﾝﾖｳｶﾝ=Heavy Cruiser;ﾃｨﾍﾞ=Tivvay;ｵｵｶﾞﾀｾﾝｶﾝ=Big Battleship;ｸﾞﾜｼﾞﾝ=Gwazine;ｵｵｶﾞﾀｸｳﾎﾞ=Big Carrier;ｾﾝｽｲｶﾝ=Submarine;ｾﾝｽｲﾎﾞｶﾝ=Sub Tender;ﾄﾂﾆｭｳｶﾌﾟｾﾙ=Entry Capsule
+RX-78NT1･FA=RX-78NT1-FA
+[plan kinds]
+ｶｲﾊﾂ=Develop;ｶﾝﾚｲﾁ･ﾀｲｵｳ=Cold Climate;ｺｳｾｲﾉｳｶ=High Perf.;ｳﾁｭｳ･ﾀｲｵｳ=Space Use;ｶｲﾘｮｳ#･ｶｲﾊﾂ=Improved;ｶｲﾘｮｳ=Upgrade;ｷｮｳｶｼﾞｯｹﾝ=Power Test;ｳﾝﾄﾞｳｾｲ･ｷｮｳｶ=Mobility Up;ｿｹﾞｷ#･ｶｲﾊﾂ=Sniper Type;ｿｹﾞｷ#･ｶｲﾘｮｳ=Sniper Upgr.;ｼｴﾝ#･ｶｲﾊﾂ=Support Type
+ｽｲﾁｭｳ#･ｶｲﾊﾂ=Aquatic Type;ﾘｮｳｻﾝｶ=Mass Prod.;ﾌﾞｿｳ･ｶｲﾊﾂ=Weapon Dev.;ﾌﾞｿｳ･ｶｲﾊﾂ1=Weapon Dev.1;ﾌﾞｿｳ･ｶｲﾊﾂ2=Weapon Dev.2;ｿｳｺｳ･ｷｮｳｶ=Armor Up;ｼｻｸ･ｶｲﾊﾂ=Prototype;ｼｻｸ#･ｶｲﾊﾂ=Prototype;NTﾀｲｵｳ=NT Use;ｿﾞｳｶｿｳｺｳ=Add Armor;ｲﾄﾞｳﾎｳｻﾞ･ｶｲﾊﾂ=Mobile Fort;EXAMﾄｳｻｲ=EXAM Fitted
+ｴｰｽ･ｶｽﾀﾑ=Ace Custom;ﾘｸｾﾝ･ｷｮｳｶ=Land Use;ｻﾊﾞｸｾﾝ･ｷｮｳｶ=Desert Use;ﾃｲｻﾂ#･ｶｲﾊﾂ=Recon Type;ｻｲｾｲ#･ｶｲﾊﾂ=Recycled;ｺｳｷﾄﾞｳ･ｼﾞｯｹﾝ=Mobility Test;ｻｲｺﾐｭﾄｳｻｲ=Psycommu;ｻｲｺﾐｭ･ﾄｳｻｲ=Psycommu;ﾋｺｳ#･ｶｲﾊﾂ=Flight Type;ｷｮｳｶ#･ｶｲﾊﾂ=Enhanced;ｳﾁｭｳｾﾝ･ｷｮｳｶ=Space Combat
+ｺｳｷﾄﾞｳ#･ｶｲﾊﾂ=High Mobility;ｷｮｳｼｭｳ#･ｶｲﾊﾂ=Assault Type;NTﾖｳ･MSｶｲﾊﾂ=MS for NTs;ｶﾝｾｲ#･ｶｲﾊﾂ=Completed;ｻﾞﾋﾞ･ｶｽﾀﾑ=Zabi Custom;ﾌﾞｰｽﾀｰ･ｶｲﾊﾂ=Booster;ﾄｳｻｲﾘｮｸ･ｷｮｳｶ=More Capacity;MSﾄｳｻｲ#･ｶｲﾊﾂ=MS Carrier;Pｶｽﾀﾑ=P.Custom

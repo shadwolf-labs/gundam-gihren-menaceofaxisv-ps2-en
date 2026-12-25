@@ -1,0 +1,189 @@
+# database names in file order; @hex = file of the next one; ; between names. The label pictures are file - 0x361. "Name [note]": the note is drawn smaller
+@09f4 General Revil;Tianem;Elran;Elran;Gopp
+@09f9 Jidan Nickard;Paolo Cassius;Wakkein;Reed;Bright Noa
+@09fe Bright Noa;Ryu Jose;Ryu Jose;Amuro Ray;Amuro Ray
+@0a03 Kai Shiden;Kai Shiden;Hayato Kobayashi;Hayato Kobayashi;Sayla Mass
+@0a08 Sayla Mass;Mirai Yashima;Fraw Bow;Sleggar Law;Sleggar Law
+@0a0d Matilda Ajan;Woody Malden;Jamitov Hymem;Jamitov Hymem;Bask Om
+@0a12 Bask Om;Jamaican Daninghan;Jamaican Daninghan;Blex Forer;Blex Forer
+@0a17 Christina Mackenzie;Green Wyatt;John Kowen;Eiphar Synapse;South Burning
+@0a1c Bernard Monsha;Bernard Monsha;Alpha A. Bate;Alpha A. Bate;Chap Adel
+@0a21 Chap Adel;Kou Uraki;Shiro Amada;Terry Sanders Jr.;Karen Joshua
+@0a26 Yuu Kajima;Philip Hughes;Samana Fyuris;Proto Zero (Zero Murasame);Gihren Zabi
+@0a2b Dozle Zabi;Kycilia Zabi;Kycilia Zabi;Garma Zabi;Garma Zabi
+@0a30 Conscon;Twanning;Barom;M'Quve;Char Aznable
+@0a35 Lalah Sune;Challia Bull;Dren;Denim;Gene
+@0a3a Slender;Ramba Ral;Crowley Hamon;Clamp;Acous
+@0a3f Cozun Graham;Gaia;Ortega;Mash;Gadem
+@0a44 Flanagan Boone;Tokwan;Demitry;Simus;Red Nose
+@0a49 Cucuruz Doan;Desert Rommel;Steiner Hardy;Bernard Wiseman;Mikhail Kaminsky
+@0a4e Neuen Bitter;Aiguille Delaz;Cima Garahau;Anavel Gato;Anavel Gato
+@0a53 Kelley Layzner;Kelley Layzner;Johnny Ridden;Shin Matsunaga;Ginias Sahalin
+@0a58 Aina Sahalin;Norris Packard;Nimbus Schterzen;Marion Welch;Kusko Al
+@0a5d Casval Deikun;Gabriel Ramirez Garcia;Chuck Keith;Karius;Billy Gradle
+@0a62 Dreize;Yuri Hasler;Paptimus Scirocco;Paptimus Scirocco;Yazan Gable
+@0a67 Yazan Gable;Jerid Messa;Jerid Messa;Kacricon Cacooler;Kacricon Cacooler
+@0a6c Mouar Pharaoh;Mouar Pharaoh;Four Murasame;Four Murasame;Rosamia Badam
+@0a71 Rosamia Badam;Buran Blutarch;Lila Milla Rira;Emma Sheen;Emma Sheen
+@0a76 Emma Sheen;Quattro Bajeena;Apolly;Apolly;Roberto
+@0a7b Roberto;Henken Bekkener;Henken Bekkener;Reccoa Londe;Reccoa Londe
+@0a80 Kamille Bidan;Fa Yuiry;Haman Karn;Mashymre Cello;Chara Soon
+@0a85 Glemy Toto;Rakan Dahkaran;Master P. Rayer;Leung Reefei;Maximilian Berger
+@0a8a Visch Donahue;Layla Raymond (Cyber NT-001);Cyber Newtype-002;Cyber Newtype-003;Cyber Newtype-004
+@0a8f Antonio Karras;Job John;Ethan Ryer;Kojima;Eledore Massis
+@0a94 Michel Ninorich;Jean Colliny;Nakahha Nakato;Racock;Marigan
+@0a99 Yuri Kellerne;Killing;Andy Strauss;Adamski;Detrof Cossel
+@0a9e Kurt;Jack Bayard;Adam Stingray;Dick Allen;Raban Kirks
+@0aa3 Darota;Masado;Topp;Dell;Ath
+@0aa8 Bone Abust;Barry;Lunen;Von Helsing;Wolfgang Wahl
+@0aad Gary;Haman Karn;Lila Milla Rira;Federico Czariano;Oliver May
+@0ab2 Monique Cadillac;Werner Holbein;Demeziere Sonnen;Jean-Luc Duval;Matt Healy
+@0ab7 Ken Bederstadt;Gady Kinzey;Gates Capa;Dunkel Cooper;Ramsus Hasa
+@0abc Adol Zeno;Haifan;Sarah Zabiarov;Sidley;Ben Wooder
+@0ac1 Chan Ya;Ted Ayachi;Franklin Bidan;Matosh;Katz Kobayashi
+@0ac6 Manity;Beltorchika Irma;Astonaige Medoz;Mezun Mex;Wong Lee
+@0acb Judau Ashta;Roux Louka;Beecha Oleg;Elle Vianno;Iino Abbav
+@0ad0 Mondo Agake;Emary Ounce;Metcher Mucha;Millie Childer;Mashymre Cello
+@0ad5 Chara Soon;Glemy Toto;Gottn Goh;Illia Pazom;Pampa Lida
+@0ada Bian;Waim;Lance Gealen;Nie Gealen;Arius Moma
+@0adf Dana Kirai;Dell;Danny;Dune;Captain Sato
+@0ae4 Auguste Gidan;Elpeo Ple;Ple Two;Amasa Pola;Callahan
+@0ae9 Niki;Gadeb Yassin;Dido Cartha;Ero Meroe;Chan Agi
+@0aee Kayra Su;Hathaway Noa;Quess Paraya;Gyunei Guss;Nanai Miguel
+@0af3 Rezin Schnyder;Lyle;Char Aznable;Ple Clone 1;Ple Clone 2
+@0af8 Ple Clone 3;Ple Clone 4;Ple Clone 5;;
+@0afd ;;;;Herbert von Kuspen
+@0b02 Mafty Navue Erin;Gigi Andalucia;Kenneth Sleg;Lane Aim;Tem Ray
+@0b07 Amuro Ray;GM;GM Cold Climate Type;GM Command [Ground];GM Command [Space]
+@0b0c GM Kai;Powered GM;GM Custom;GM Quel;GM II
+@0b11 GM II [Titans];Nemo;GM Light Armor;GM Sniper Custom;GM Sniper II
+@0b16 GM Cannon;GM Cannon II;Aqua GM;Gundam Diver;Guntank
+@0b1b Guntank (Mass Prod.);Guntank II;Guncannon [Cannons];Guncannon [Spray Missiles];Guncannon Heavy Type
+@0b20 Guncannon II;Guncannon (Mass Prod.);Prototype Gundam;Gundam [Beam Rifle];Gundam [Hyper Bazooka]
+@0b25 G-3 Gundam;Gundam [Titans];Gundam [Casval's];Gundam NT-1 "Alex";Gundam NT-1 "Alex" [Full Armor]
+@0b2a Full Armor Gundam;Heavy Gundam;Bust Liner;GM Ground Type [Machine Gun];GM Ground Type [Missile Launcher]
+@0b2f Gundam Ground Type [Machine Gun];Gundam Ground Type [Missile Launcher];Gundam Ground Type [Long Rifle];Gundam Ez-8;Gundam Pixie
+@0b34 Blue Destiny Unit 1;Blue Destiny Unit 2;Blue Destiny Unit 2 [Nimbus's];Blue Destiny Unit 3;Gundam GP01 "Zephyranthes"
+@0b39 Gundam GP01 "Full Burnern";Gundam GP02 "Physalis";Gundam GP03 "Dendrobium";Gundam GP03 "Stamen";Gundam GP04 "Gerbera"
+@0b3e Gerbera Tetra;Gerbera Tetra Kai;Gundam Mk-II [Beam Rifle];Gundam Mk-II [Hyper Bazooka];Mk-II Defenser [Titans]
+@0b43 Gundam Mk-II [Beam Rifle/A.E.U.G.];Gundam Mk-II [Hyper Bazooka/A.E.U.G.];Mk-II Defenser;Rick Dias;Rick Dias [Quattro's]
+@0b48 Hyaku Shiki;Zeta Gundam;Zeta Gundam [Waverider];Psycho Gundam;Psycho Gundam [MA]
+@0b4d Asshimar;Asshimar [MA];Gaplant;Gaplant [MA];Baund Doc
+@0b52 Baund Doc [MA];Gabthley;Gabthley [MA];Hambrabi;Hambrabi [MA]
+@0b57 Messala;Messala [MA];The O;Zaku I [Machine Gun];Zaku I [Bazooka]
+@0b5c Zaku I [Ramba Ral's];Zaku I [Black Tri-Stars];Zaku II Early Type [Machine Gun];Zaku II Early Type [Bazooka];Zaku II Early Type [Nuclear Bazooka]
+@0b61 Zaku II Early Type [Char's];Zaku II [Machine Gun];Zaku II [Bazooka];Zaku II [Skiure];Zaku II [S. Matsunaga's]
+@0b66 Zaku II [J. Ridden's];Zaku II Ground Type [Machine Gun];Zaku II Ground Type [Bazooka];Zaku II Ground Type [Magella Top Gun];Zaku II Commander Type [Machine Gun]
+@0b6b Zaku II Commander Type [Bazooka];Zaku II Commander Type [Char's];Zaku II Commander Type [Dozle's];Zaku II Commander Type [Garma's];Zaku II [Late Type]
+@0b70 Zaku Kai;Hizack [Machine Gun];Hizack [Beam Rifle];Hizack [Machine Gun/Federation];Hizack [Beam Rifle/Federation]
+@0b75 Hizack Custom;Hizack Custom [Federation];Marasai;Zaku Desert Type;Zaku Cannon
+@0b7a Zaku Marine Type;Zaku Recon Type;Zaku Tank;High Mobility Zaku [Machine Gun];High Mobility Zaku [Bazooka]
+@0b7f High Mobility Zaku [S. Matsunaga's];High Mobility Zaku Kai [Machine Gun];High Mobility Zaku Kai [Bazooka];High Mobility Zaku [Black Tri-Stars];High Mobility Zaku Late Type [Machine Gun]
+@0b84 High Mobility Zaku Late Type [Bazooka];High Mobility Zaku [J. Ridden's];High Mobility Space Test Zaku;Psycommu Test Zaku;Psycommu High Mobility Test Zaku
+@0b89 Gouf (Early Prod.);Gouf;Gouf [Heat Sword];Gouf [M'Quve's];Gouf Custom
+@0b8e Gouf Heavy Type;Gouf Flight Test Type;Efreet;Efreet Kai;Dom
+@0b93 Dom [Black Tri-Stars];Dom [Ramba Ral's];Dom Tropen;Dowadge;Dowadge Kai
+@0b98 Rick Dom;Rick Dom [Char's];Rick Dom II (Zwei);Pezun Dowadge;Act Zaku
+@0b9d Gigan;Gassha;Gelgoog Early Type;Gelgoog Early Type [Char's];Gelgoog Early Type [Anavel Gato's]
+@0ba2 Gelgoog Early Type [Ramba Ral's];Gelgoog (Mass Prod.);High Mobility Gelgoog;High Mobility Gelgoog [J. Ridden's];High Mobility Gelgoog [S. Matsunaga's]
+@0ba7 High Mobility Gelgoog [Black Tri-Stars];Gelgoog Cannon;Gelgoog Marine;Gelgoog Marine [Commander];Gelgoog Marine [Cima's]
+@0bac Gelgoog J (Jager);Re-GelGu;Gyan;Gyan [Char's];Gyan [Anavel Gato's]
+@0bb1 Gyan [Ramba Ral's];Gyan [Mass Prod.];High Mobility Gyan;High Mobility Gyan [J. Ridden's];High Mobility Gyan [S. Matsunaga's]
+@0bb6 High Mobility Gyan [Black Tri-Stars];Gyan Cannon;Xamel (Melsa Kanone);Galbaldy Alpha;Galbaldy Beta
+@0bbb Kampfer;Dra-C;Zeong;Zeong [Completed];Zeong [Head Part]
+@0bc0 Neue Ziel;Neue Ziel II;Gaza-C;Gaza-C [MA];Qubeley
+@0bc5 Gogg;Hygogg;Acguy;Agguguy;Juaggu
+@0bca Agg;Z'Gok;Z'Gok [Commander];Z'Gok [Char's];Z'Gok-E (Experiment)
+@0bcf Zogok;Zock;Adzam;Zakrello;Bigro
+@0bd4 Val Varo;Grabro;Big Zam;Big Zam [Zabi Family];Braw Bro
+@0bd9 Elmeth;Apsalus;Apsalus II;Apsalus III;Rhinosaurus
+@0bde Ball (Early Prod.);Ball;Type 61 Tank;Hover Truck;Big Tray
+@0be3 Magella Attack;Magella Base;Magella Top;Gallop;Dabude
+@0be8 Core Fighter;Core Fighter II;Core Fighter II [Space];Core Booster;G-Armor
+@0bed G-Fighter;G-Sky;G-Bull;Gundam MA Mode;G Defenser
+@0bf2 Fanfan;Toriaez;TIN Cod;Saberfish;Fly Manta
+@0bf7 Deprogg;Don Escargot;Dish;Public;Medea
+@0bfc Medea Kai;Dopp;Dopp [Garma's];Dodai;Zaku II Ground Type [Machine Gun/Dodai]
+@0c01 Gouf [Dodai];Luggun;Gattle;Jicco;Gaw
+@0c06 Fat Uncle;Komusai;Komusai II;Komusai [Musai Final Type];Columbus
+@0c0b Columbus Kai;Salamis;Salamis [Late Type];Salamis Kai;Magellan
+@0c10 Magellan [Late Type];Magellan Kai;Pegasus;White Base;Gray Phantom
+@0c15 Albion;Birmingham;Papua;Musai;Musai [Komusai Detached]
+@0c1a Falmel;Falmel [Komusai Detached];Musai Late Type;Musai Late Type [Komusai Detached];Musai Final Type
+@0c1f Musai Final Type [Komusai Detached];Zanzibar;Zanzibar Kai;Chivvay;Tivvay
+@0c24 Gwazine;Gwanzan;Dolos;U-Type Submarine;M-Type Submarine
+@0c29 Jukon;Mad Angler;HLV;Hyaku Shiki [Mega Bazooka Launcher];Prototype Gundam Mk-II
+@0c2e Ground Combat GM;Desert GM;GM Striker;Core Booster II;Gouf Flight Test Type [Flying]
+@0c33 Prototype Dom;Dom Tropical Test Type;Zaku Flipper;Prototype Gouf;Dom Cannon
+@0c38 Hildolfr;Hildolfr [Mobile Form];Zudah [Machine Gun];Zudah [Bazooka];Zudah Commander Type [Machine Gun]
+@0c3d Zudah Commander Type [Bazooka];Ze'Gok [Type III/Folded];Ze'Gok [Type III/Unfolded];Oggo [Machine Gun];Oggo [Bazooka]
+@0c42 Big Rang;Byarlant;Byarlant [Flying];Palace Athene;Psycho Gundam Mk-II
+@0c47 Psycho Gundam Mk-II [MA];Barzam;Bolinoak Sammahn;Zeta Gundam [Hyper Mega Launcher];Zeta Gundam [Waverider/Hyper Mega Launcher]
+@0c4c Methuss;Methuss [MA];Dijeh;ZZ Gundam;Core Fighter
+@0c51 G-Fortress;Core Top [No Core Fighter];Core Base [With Core Fighter];Full Armor ZZ Gundam;GM III
+@0c56 GM III [Missiles];Gaza-C [Haman's];Gaza-C [Haman's/MA];Gaza-C [Glemy Forces];Gaza-C [MA/Glemy Forces]
+@0c5b Gaza-D;Gaza-D [MA];Gaza-D [Glemy Forces];Gaza-D [MA/Glemy Forces];Schuzrum Dias
+@0c60 Schuzrum Dias [Glemy Forces];Ga-Zowmn;Ga-Zowmn [MA];Ga-Zowmn [Glemy Forces];Ga-Zowmn [MA/Glemy Forces]
+@0c65 Zssa [Melee Type];Zssa [Booster Type];Zssa [Melee Type/Glemy Forces];Zssa [Booster Type/Glemy Forces];Galluss-J
+@0c6a Galluss-J [Glemy Forces];Zaku III;Zaku III Kai;Dreissen;Dreissen [Glemy Forces]
+@0c6f R-Jarja;R-Jarja [Glemy Forces];Bawoo;Bawoo Attacker & Nutter;Bawoo (Mass Prod.)
+@0c74 Bawoo (Mass Prod.) Attacker & Nutter;Bawoo (Mass Prod.) [Glemy Forces];Bawoo (M.P.) Attacker & Nutter [Glemy Forces];Qubeley Mk-II [Elpeo Ple's];Qubeley Mk-II [Ple Two's]
+@0c79 Qubeley (Mass Prod.);Hamma Hamma;Hamma Hamma [Glemy Forces];Doven Wolf;Geymalk
+@0c7e Queen Mansa;Queen Mansa [Head Part];Gaz-R;Gaz-L;Capule
+@0c83 Jamru Fin;Jamru Fin [MA];Zaku Mariner;Eye-Zack [Blue Team];Eye-Zack
+@0c88 Gelgoog [Blue Team];Desert Zaku [Blue Team];Jegan;Re-GZ;Re-GZ [Back Weapon System]
+@0c8d Nu Gundam [Beam Rifle];Nu Gundam [Hyper Bazooka];Nu Gundam [Beam Rifle/Fin Funnels];Nu Gundam [Hyper Bazooka/Fin Funnels];Jagd Doga [Gyunei's]
+@0c92 Jagd Doga;Geara Doga;Geara Doga Commander Type;Geara Doga Commander Type [Rezin's];Sazabi
+@0c97 Alpha Azieru;Jotunheim;Alexandria;Dogosse Giar;Garuda
+@0c9c Jupitris;Argama;Irish (Radish);Nahel Argama;Gwadan
+@0ca1 Endra;Sadalahn;Ra Cailum;Rewloola;Corvette Booster
+@0ca6 Mega Rider;Barzam [Base Jabber];Bolinoak Sammahn [Base Jabber];Dijeh [Dodai Kai];Palace Athene [Base Jabber]
+@0cab GM III [Dodai Kai];GM III [Missiles/Dodai Kai];Schuzrum Dias [Base Jabber];Schuzrum Dias [Glemy Forces/Base Jabber];Galluss-J [Base Jabber]
+@0cb0 Galluss-J [Glemy Forces/Base Jabber];Zaku III [Base Jabber];Zaku III Kai [Base Jabber];Dreissen [Base Jabber];Dreissen [Glemy Forces/Base Jabber]
+@0cb5 R-Jarja [Base Jabber];R-Jarja [Glemy Forces/Base Jabber];Qubeley Mk-II [Ple's/Base Jabber];Qubeley Mk-II [Ple Two's/Base Jabber];Qubeley (Mass Prod.) [Base Jabber]
+@0cba Hamma Hamma [Base Jabber];Hamma Hamma [Glemy Forces/Base Jabber];Gaz-R [Base Jabber];Gaz-L [Base Jabber];Eye-Zack [Blue Team/Base Jabber]
+@0cbf Eye-Zack [Base Jabber];Gelgoog [Blue Team/Base Jabber];Desert Zaku [Blue Team/Base Jabber];Jegan [Base Jabber];Nu Gundam [Beam Rifle/Base Jabber]
+@0cc4 Nu Gundam [Hyper Bazooka/Base Jabber];Nu Gundam [Beam Rifle/Fin Funnels/Base Jabber];Nu Gundam [Bazooka/Fin Funnels/Base Jabber];Jagd Doga [Gyunei's/Dodai Kai];Jagd Doga [Dodai Kai]
+@0cc9 Geara Doga [Dodai Kai];Geara Doga Commander Type [Dodai Kai];Geara Doga Commander [Rezin's/Dodai Kai];Sazabi [Dodai Kai];Gundam [Full Equipment]
+@0cce GM II [Dodai Kai];GM II [Titans/Dodai Kai];Nemo [Dodai Kai];Gundam Mk-II [Beam Rifle/Base Jabber];Gundam Mk-II [Bazooka/Base Jabber]
+@0cd3 Gundam Mk-II [Titans/Mega Rider];Gundam Mk-II [A.E.U.G./Beam Rifle/Dodai Kai];Gundam Mk-II [A.E.U.G./Bazooka/Dodai Kai];Gundam Mk-II [A.E.U.G./Mega Rider];Rick Dias [Dodai Kai]
+@0cd8 Rick Dias [Quattro's/Dodai Kai];Hyaku Shiki [Dodai Kai];The O [Base Jabber];Hizack [Machine Gun/Base Jabber];Hizack [Beam Rifle/Base Jabber]
+@0cdd Hizack [Fed./Machine Gun/Base Jabber];Hizack [Fed./Beam Rifle/Base Jabber];Hizack Custom [Base Jabber];Hizack Custom [Federation/Base Jabber];Galbaldy Beta [Base Jabber]
+@0ce2 Marasai [Base Jabber];Qubeley [Base Jabber];Desert Zaku [Machine Gun];Desert Zaku [Rocket Launcher];Desert Zaku [Machine Gun/Base Jabber]
+@0ce7 Desert Zaku [Rocket Launcher/Base Jabber];Gyan Marine;Gyan Marine [Commander];Gyan Marine [Cima's];Gyan Krieger
+@0cec Zaku II Ground Type [Bazooka/Dodai];Zaku II Ground Type [Magella Top Gun/Dodai];Gouf [Heat Sword/Dodai];Gouf [M'Quve's/Dodai];GM Commander Type
+@0cf1 Rick Dias [Late Type];Rick Dias [Late Type/Dodai Kai];Hi-Nu Gundam;Hi-Nu Gundam [Base Jabber];Nightingale
+@0cf6 Nightingale [Dodai Kai];S Gundam;S Gundam [Boosters];Ex-S Gundam;G-Cruiser Mode
+@0cfb G-Attacker;G-Bomber;G-Core;Zeta Plus A1;Zeta Plus A1 [Waverider]
+@0d00 Zeta Plus A2;Zeta Plus A2 [Waverider];Zeta Plus C1;Zeta Plus C1 [Waverider];Zeta Plus A1 Amuro Colors
+@0d05 Zeta Plus A1 Amuro Colors [Waverider];FAZZ;Gundam Mk-V;Gundam Mk-V [Base Jabber];Gundam Mk-V [Augusta Institute]
+@0d0a Gundam Mk-V [Augusta Institute/Base Jabber];Nero;Nero [Base Jabber];Nero Trainer Type;Nero Trainer Type [Base Jabber]
+@0d0f EWAC Nero;EWAC Nero [Base Jabber];Gaza-E;Gaza-E [MA];Xeku Eins [Type 1 Arms]
+@0d14 Xeku Eins [Type 1 Arms/Base Jabber];Xeku Eins Arms B [Type 3 Arms];Xeku Eins Arms B [Type 3 Arms/Base Jabber];Xeku Eins Arms C [Type 2 Arms];Xeku Eins Arms C [Type 2 Arms/Base Jabber]
+@0d19 Xeku Eins Commander;Xeku Eins Commander [Base Jabber];Xeku Eins Commander B [Type 3 Arms];Xeku Eins Commander B [Type 3 Arms/Base Jabber];Xeku Eins Commander C [Type 2 Arms]
+@0d1e Xeku Eins Commander C [Type 2 Arms/Base Jabber];Xeku Zwei;Zodi-Ack;Zoan;Zeta II
+@0d23 Zeta II [Waverider];Full Armor Gundam Mk-II;Gundam Mk-III;Gundam Mk-III [Dodai Kai];Full Armor Gundam Mk-III
+@0d28 Hyaku Shiki Kai;Hyaku Shiki Kai [Dodai Kai];Ground Hyaku Shiki Kai;Ground Hyaku Shiki Kai [Dodai Kai];Delta Gundam
+@0d2d Delta Gundam [MA];Methuss Kai;Methuss Kai [MA];Rick Dias Kai;Rick Dias Kai [Dodai Kai]
+@0d32 Guncannon Detector;Guncannon Detector [Dodai Kai];Nemo II;Nemo II [Dodai Kai];Nemo III
+@0d37 Nemo III [Dodai Kai];Dijeh SE-R;Dijeh SE-R [Dodai Kai];Fisheye (Underwater Ball);Gundam TR-1 (Hazel) [Light Form]
+@0d3c Gundam TR-1 (Hazel) [Armored Form];Gundam TR-1 (Hazel) [Assault Form/2 Shield Boosters];Gundam TR-1 (Hazel) [Final Form/3 Shield Boosters];GM Kai High Mobility Type;GM Sniper III
+@0d41 Rick Dom (Stutzer);Gelgoog (Stutzer);Gustav Karl;Gustav Karl [Base Jabber];Messer
+@0d46 Messer [Dodai Kai];Penelope;Penelope [Flying];Xi Gundam;Xi Gundam [Flying]
+# area names
+@0d4c Greenland;Alaska;Canada 1 (West);Canada 2 (East);California
+@0d51 New York City;America (Central);Mexico (Central);Jaburo;South America 1 (North)
+@0d56 South America 2 (South);Hawaii (North Pacific);Pacific (South);Seas off Japan;Indonesia
+@0d5b Indian Ocean;Atlantic 1 (North);Atlantic 2 (South);Torrington;Australia 1 (East)
+@0d60 Australia 2 (West);Kamchatka;Russia 1 (East);Russia 2 (Central);Russia 3 (West)
+@0d65 Kazakhstan;Beijing;China;Indochina;India
+@0d6a Madras;Arabia;Odessa;Europe 1 (North);Europe 2 (South)
+@0d6f Europe 3 (West);Scandinavia;Belfast;Africa 1 (East);Africa 2 (West)
+@0d74 Africa 3 (South);Kilimanjaro;Luna II;Solomon;A Baoa Qu
+@0d79 Granada;Von Braun;Side 1 (Zahn);Side 2 (Hatte);Side 3 (Munzo)
+@0d7e Side 4 (Moore);Side 5 (Loum);Side 6 (Riah);Side 7 (Noa);Over Beijing
+@0d83 Over Odessa;Over Africa;Over Australia;Over India;Over America
+@0d88 Over Jaburo;Space (1);Space (2);Space (3);Space (4)
+@0d8d Space (5);Space (6);Space (7);Space (8);Space (9)
+@0d92 Space (10);Space (11);Space (12);Space (13);Axis
+@0d97 Gryps 2;La Vie en Rose;Garden of Thorns

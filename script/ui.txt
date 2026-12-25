@@ -1,0 +1,584 @@
+# interface pictures: [file], then place|English. / = new line. Options before the text: <=left aligned. The picture's own size, shading and outline are kept.
+[044b]
+b44|Info
+de0|Military
+104c|Develop
+12f0|System
+15a8|Special
+1850|End
+1a58|Units
+1d10|People
+1f40|Weapons
+21d0|Areas
+23f8|Move
+26ac|Launch
+2888|Descend
+2aa4|Build
+2cf4|Refill
+2fa0|Scrap
+3264|Personnel
+3734|Load
+39d8|Deploy
+3c78|Arms
+3f28|Transform
+41b0|Combine
+4428|Separate
+46a4|Merge
+4908|Stats
+4b54|Wait
+4e08|Capture
+50b4|Enter
+52e0|Retreat
+557c|Attack
+5810|Search
+5abc|Formation
+5d44|Switch
+6004|Special
+62bc|Scatter
+655c|Disrupt
+6824|Bombard
+6ae8|Resupply
+6db4|Assign
+707c|Dismiss
+7328|Promote
+7a14|Vehicles
+7c94|Aircraft
+7f18|Space
+81a4|Ships
+8470|OK
+86dc|Cancel
+8d54|Counter
+8fe8|Defend
+92a0|Modify
+9518|Take Off
+97b8|Land
+9a4c|Withdraw
+9cf4|Escape
+9f8c|Base
+a224|Delegate
+ab5c|View Info
+b0ec|Fund Intelligence
+b7fc|Fund Basic Research
+c0a4|Fund MS Research
+c900|Fund MA Research
+d148|New Weapons
+d708|Area Map
+db8c|World Map
+e054|Unit List
+e4e0|Options
+e8d4|Suspend Game
+ed0c|End Phase
+f1a4|Voice Output
+f610|Message Speed
+fb24|Battle Events
+1003c|Battle Animation
+10490|Hex Lines
+10a40|System Save
+11ef4|Arms Type A
+12450|Arms Type B
+129d0|Special Arms
+12ec8|Options
+132dc|Save
+13508|Return to Title
+13aa8|SE Setting
+14050|BGM Setting
+14580|Delegate All
+14ae4|Unit Positions
+14fa0|Base Positions
+156a0|Pilot Fit
+15c50|Ground Use
+160a8|Space Use
+16538|Desert Use
+16a10|Water Use
+16e74|Melee Use
+17360|Shooting Use
+17848|More Mobility
+17dfc|High Power
+182d8|More Armor
+187a0|Add Flight Unit
+18d4c|Drop Flight Unit
+19310|Multi-Purpose
+19898|Special Arms
+19f8c|Setup Events
+1a49c|Full
+1a708|Simple
+1ac30|Sound
+1af64|Map Zoom
+1b8f0|Stereo
+1bc40|Mono
+[0439]
+1be78|@89,0,291,23:turns until development is done
+1c708|@10,0,121,23:Cuts the time to@200,0,200,23:turns
+1e08c|@10,0,224,23:Destination set.@247,0,90,23:Arrives in
+15bf4|@11,0,41,23:Funds@193,0,40,23:Res.@376,0,121,23:for the refill
+16c84|@11,0,47,23:Res.@206,0,151,23:will be recovered
+2c6f0|@8,0,39,23:Funds@187,0,40,23:Res.@368,0,131,23:to modify the unit
+1b8|<Select a command [START: HELP]
+e50|<Select an army with L1/R1
+1808|<Select a unit
+1eb0|<Select a character
+261c|<Select a weapon
+2c8c|<Select an area
+3300|<Circle button: search for an area
+3b5c|<Raises the ability of Intelligence
+44f4|<Select the amount of funds
+4df8|<Invest these funds?
+548c|<X button: go back
+5a24|<Select the target area
+6204|<(L1/R1: your own areas)
+6b68|<Select the carrier
+72c8|<Select the armament
+7950|<Select the unit to combine with
+806c|<Select the unit to merge with
+8784|<Select the destination area
+9018|<Launch the [operation to take it] to enter this special enemy area!
+a034|<An [operation to take it] is needed!
+a958|<Launch the [operation to take it] to enter this neutral area!
+b8b8|<Better relations are needed!
+c174|<Select units (more than one possible)
+d890|<Makes this area the destination
+e28c|<Are you sure?
+e73c|<Makes the enemy-held area the destination
+f250|<Makes the neutral area the destination
+fc74|<Makes the contested area the destination
+106dc|<Launches into this area
+10ef8|<Launches the selected units into space
+119d4|<Descends to this area
+12204|<Sends the selected units down to Earth
+12ccc|<Select the type of weapon
+1357c|<Build this weapon?
+13cf4|<Not enough funds
+14374|<Not enough resources
+14a08|<There is no free dock
+1515c|<You can have up to 250 units
+16434|<Refill the machines?
+173cc|<Scrap this unit?
+17bc0|<Select the unit to assign to
+18314|<Assign to this unit?
+18afc|<Dismiss this character?
+193b8|<Promote this character?
+19d34|<Researches basic technology
+1a5d8|<Researches MS technology
+1ae38|<Researches MA technology
+1b698|<Select a development plan
+1d0e4|<Select whom to deal with
+1d8cc|<Select how to deal with them
+1eae0|<The enemy has offered terms
+1f4e8|<Accept the terms?
+1fc14|<Select the area to have attacked
+2063c|<They want something for their aid
+2107c|<Accept their demand?
+217c4|<They have offered cooperation
+22004|<Accept their cooperation?
+22740|<They have offered a trade
+22f74|<Accept this trade?
+23658|<Select a special plan
+23e3c|<Carry out this special plan?
+24738|<Changes the speaker output
+24ea4|<Changes the voice output
+25608|<Changes the message speed *Only when voice is OFF
+26420|<Changes the lines shown in battle
+26df4|<Changes how battles are shown
+276c8|<Changes how hex lines are shown
+27f68|<Delegates the actions of all units (setup phase)
+28cbc|<Saves the system settings
+295a8|<Checking the Memory Stick Duo
+29fe4|<Saving the system data
+2a7a8|<Do not remove the Memory Stick Duo
+2b264|<Ends the strategy phase
+2b96c|<Starts the battle (Circle: manual / Triangle: auto)
+2cfc0|<Select the voice volume
+2d8d8|<Select the sound effect volume
+2e19c|<Select the BGM volume
+2eb48|<Sets the talk events of the setup phase
+2f748|<Select what to modify
+2ff2c|<Withdraws the unit
+304c8|<Ends the game and returns to the title
+30db0|<Select the sound output
+317f8|<Select the map zoom
+31f9c|<Checking the memory card (PS2) in slot 1
+32bf4|<Do not remove the memory card (PS2) in slot 1
+338c0|<Checking the memory card (PS2) in slot 2
+34544|<Do not remove the memory card (PS2) in slot 2
+[044e]
+344c|@0,0,38,19:Search@0,23,38,21:Dura.@0,47,38,21:Mobility@0,71,38,21:Move@0,95,38,21:Supply@0,119,38,20:Use
+45a0|@0,0,20,19:+Lnd@21,0,20,19:+Dst@42,0,20,19:+Mtn@63,0,20,19:+Frs@84,0,20,19:+Cld@105,0,20,19:+Wtr@126,0,20,19:+Air@147,0,21,19:+Spc
+d644|@0,0,138,25:Intel Gathering
+10c20|@15,0,17,16:+ +@64,0,14,16:
+11798|@17,0,30,16:OK
+6d24|Pvt
+6d88|@0,0,19,19:
+6e58|Cpl
+6f28|<M
+6ff8|Sgt
+70c8|@0,0,19,19:+2
+7190|@0,0,19,19:+1
+7254|<Lt
+7308|Cpt
+73b8|Maj
+7488|Col
+7554|Gen
+19f8|<Unit List
+1e04|<People List
+2160|<Build Data
+24bc|<Weapon List
+2860|<Area List
+2e28|Limit
+4418|Terrain
+4b18|Load
+4ca4|Move
+5a40|Rank
+5df4|EXP
+5f80|Charm
+60f4|Melee
+6280|Lead
+6408|Shoot
+6594|Endur.
+670c|React
+78dc|Dura.
+7a60|Supply
+7bf8|Fatigue
+7d88|Morale
+7edc|Income
+8044|Output
+81bc|Units
+842c|In Battle
+8650|<Build Data
+9c84|<Battle Scene
+a1ac|Normal
+a490|Fast
+a8dc|<R&D Ability
+ad9c|Basic Tech LV
+b16c|MS Tech LV
+b50c|MA Tech LV
+b89c|Enemy Tech LV
+c140|<Development Plans
+c6bc|Funds In
+d11c|<Intelligence
+dc74|<Enemy Moves
+e0dc|<Enemy Technology
+e6dc|<Enemy Plans
+f7f0|Weapon
+fa58|No.
+fc40|Funds
+fe08|Res.
+ffdc|Time
+1057c|Promotions
+10d5c|The above have been promoted.
+[0daa]
+25e8|~EXAM
+2868|~MC Tech
+2b94|~NT Research
+2e5c|~RX Series Recovery
+338c|~V
+345c|~Z
+3524|~A Baoa Qu
+38f0|~Axis
+3b9c|~Astaroth
+3ee4|~Apsalus
+4214|~Garden of Thorns
+44b8|~A.E.U.G.
+46d4|~Speech
+48bc|~Augusta
+4bec|~Odessa
+4e84|~Devel. Plan
+520c|~California
+567c|~Garma's State Funeral
+5b00|~Naval Review
+5dac|~Gundam
+6090|~Founding
+6410|~Gyan
+6610|~Upgrade Plan
+6980|~Cyber Newtype
+6cbc|~Kilimanjaro
+7100|~Granada
+73b8|~Gryps 2
+771c|~Plan
+7900|~Gelgoog
+7bfc|~Research
+7dd0|~Lab Founding
+8208|~Assault
+8578|~Side 3
+880c|~Adoption
+89c8|~Operation
+8ba8|~Support Plan
+8f28|~GM
+90a4|~Jaburo
+9390|~Capture
+96fc|~Infiltration
+9a50|~Solar Ray
+9d2c|~Solar System
+a144|~On Superior Human Survival
+a7ec|~Titans
+ab44|~Test Pilot
+afd4|~Integration
+b350|~Torrington
+b644|~New York
+b8e4|~Hawaii
+bac4|~Vinson
+bd4c|~Flanagan
+c068|~Operation British
+c5fc|~Beijing
+c7ec|~Pezun
+c9e4|~Belfast
+cd50|~Star One
+cf5c|~Madras
+d1f4|~Murasame
+d498|~La Vie en Rose
+d894|~Production Plan
+dcd4|~Emergency Draft
+e054|~Luna II
+e28c|~Rubicon
+e504|~Cyber NT
+e808|~Assault MS Devel.
+edd8|~Drop
+f128|~New Gundam Theft
+f734|~Stardust
+f9dc|~First
+fc2c|~Second
+fea4|~Third
+1011c|~Side 1
+1037c|~Side 2
+105fc|~Side 4
+10870|~Side 5
+10af8|~Side 6
+10d80|~Solomon
+10ffc|~N. America
+111bc|~Europe
+11494|~Earth
+11660|~Ireland:
+11a4c|~Destroy A Baoa Qu
+11fd8|~Space Invasion
+12330|~Space Offensive
+12680|~Colony Drop
+12c1c|~Colony Laser
+12fa4|~New Gundam
+1341c|~ZZ Gundam
+137e8|~Nu Gundam
+13b24|~Gundam Theft
+13f7c|~Murasame Institute
+14474|~Augusta Institute
+149fc|~Cyber NT Research
+14ec0|~Colony Volunteers
+154e8|~Newtype Research
+15958|~End Alliance
+15cdc|~Suppress Riots
+16058|~News Control
+163e8|~Extra Funds
+16768|~Extra Resources
+16ae8|~Plunder Funds
+16e64|~Plunder Resources
+171e4|~Reuse Nuclear Weapons
+17948|~Bribe Enemy Engineer
+17fc8|~Collection
+181ac|~Firing
+1852c|~Liberation
+188a8|~Suppression
+18c20|~Sell Resources
+22c|<Special Plans
+[044c]
+5084|Funds
+5210|Res.
+c5b8|<Federation
+cab4|<Zeon
+cea4|<Titans
+d1e4|<Legitimate Zeon
+d5d4|<Zeon Reborn
+d9ac|<Neo Zeon
+dd4c|<A.E.U.G.
+df40|<Axis
+e1ec|<Delaz Fleet
+e604|<Glemy Forces
+e930|<Tem Ray's Army
+ec90|Income
+edfc|Output
+ef78|Special Areas
+f32c|Held Areas
+f6c0|Units
+fa8c|Vehicle
+fc18|Space
+ff20|Air
+100b8|Ships
+[0d4b]
+2254|@11,33,189,22:Units@11,60,189,22:Officers
+4c28|@50,0,91,22:OK@50,30,91,24:Back@50,61,91,24:Switch View
+549c|Unit Positions
+5a00|Base Positions
+68b0|Federation
+7034|Zeon
+769c|Titans
+7bfc|Titans
+815c|Legitimate Zeon
+87b0|Zeon Reborn
+8e08|Neo Zeon
+945c|A.E.U.G.
+97c0|Axis
+9c84|Delaz Fleet
+a1e0|A.E.U.G.
+a548|Glemy Forces
+aac8|Neo Zeon
+b104|Tem Ray's Army
+b688|Federation
+bb28|Zeon
+bf4c|Titans
+c2cc|Titans
+c64c|Legitimate Zeon
+ca70|Zeon Reborn
+ce8c|Neo Zeon
+d210|A.E.U.G.
+d470|Axis
+d780|Delaz Fleet
+daec|A.E.U.G.
+dd50|Glemy Forces
+e0d8|Neo Zeon
+e45c|Tem Ray's Army
+e7e8|Delegated units
+[26f6]
+959c|=44c:b1e4
+2a8|Enemy Turn
+19bc|Federation
+206c|Zeon
+2710|Titans
+2b74|Legitimate Zeon
+30c8|Zeon Reborn
+3618|Neo Zeon
+3aec|A.E.U.G.
+3dec|Axis
+4154|Delaz Fleet
+46b8|Glemy Forces
+4ae0|Tem Ray's Army
+[26e5]
+482fc|Please select a slot
+48b20|Slot 1
+48de4|Slot 2
+[0d9a]
+de4|Gihren Zabi
+17cc|Revil
+21b4|Blex Forer
+2b9c|Quattro Bajeena
+3584|Jamitov Hymem
+3f6c|Paptimus Scirocco
+4954|Haman Karn
+533c|Glemy Toto
+5d24|Kycilia Zabi
+670c|Garma Zabi
+70f4|Casval Deikun
+7adc|Aiguille Delaz
+84c4|Char Aznable
+8eac|Tem Ray
+fac8|Select your forces
+[0082]
+4aa78|%Difficulty/Turn/Play Time
+4d148|%Difficulty/Turn/Play Time
+4f818|%Difficulty/Turn/Play Time
+51ee8|%Difficulty/Turn/Play Time
+545b8|%Difficulty/Turn/Play Time
+56c88|%Difficulty/Turn/Play Time
+59358|%Difficulty/Turn/Play Time
+5ba28|%Difficulty/Turn/Play Time
+5e0f8|%Difficulty/Turn/Play Time
+9ac84|Zeon
+9b1e8|Federation
+9b74c|A.E.U.G.
+9bcb0|A.E.U.G./Quattro
+9c214|Titans
+9c778|Titans/Scirocco
+9ccdc|Axis
+9d240|Axis/Glemy
+9d7a4|Zeon Reborn
+9dd08|Legitimate Zeon
+9e26c|Neo Zeon/Casval
+9e7d0|Delaz Fleet
+9ed34|Neo Zeon
+9f298|Tem Ray's Army
+a3b00|Select the data to save.
+a471c|Select the data to load.
+[09ea]
+3afc|(C)SOTSU, SUNRISE
+[044a]
+480|Checking the/memory card (PS2)/in slot 1.//Do not remove the/memory card (PS2).
+1e9c|Checking the/memory card (PS2)/in slot 2.//Do not remove the/memory card (PS2).
+382c|There is no/memory card (PS2)/in slot 1.
+4660|There is no/memory card (PS2)/in slot 2.
+54ac|The memory card (PS2)/in slot 1 is/not formatted.
+6548|The memory card (PS2)/in slot 2 is/not formatted.
+7600|Format the/memory card (PS2)/in slot 1?
+8518|Format the/memory card (PS2)/in slot 2?
+944c|Formatting the/memory card (PS2)/in slot 1.//Do not remove the/memory card (PS2).
+af60|Formatting the/memory card (PS2)/in slot 2.//Do not remove the/memory card (PS2).
+ca90|Formatting cancelled.
+d0ec|Formatting failed.
+d810|The memory card (PS2)/in slot 1 is/not formatted.//Please use a/memory card (PS2)/with saved game data.
+fbfc|The memory card (PS2)/in slot 1 has/been changed.
+10c14|Not enough free space on/the memory card (PS2).
+11a94|To save your progress,/a memory card (PS2) with/at least 70KB free is needed.//Continue like this?
+138fc|Insert a memory card (PS2)/with at least 70KB free/into slot 1 or slot 2.
+152c4|The system data/plays an important/part in this game.//Be sure to create it.
+16a84|Continue without/creating system data?
+1787c|Create system data/on the memory card (PS2)/in slot 1?//(At least 20KB of/free space is needed)
+195d0|Creating system data.//Do not remove the/memory card (PS2)/in slot 1.
+1aedc|System data created.//From now on, the system/data on the memory card/(PS2) in slot 1 will be/loaded automatically.
+1d000|Insert a memory card (PS2)/into slot 1.
+1ddf8|Loading the system/data failed.//The system data/may be corrupted.
+1f6e4|System data loaded.
+1fef0|Not enough free space on/the memory card (PS2)/in slot 1.//Saving system data needs/at least 20KB of/free space.
+223bc|Saving the system/data failed.
+22ef0|Save the system data to/the memory card (PS2)/in slot 1?//(The existing system data/will be overwritten)
+24d68|Saving the system data.//Do not remove the memory/card (PS2) in slot 1.
+264bc|System data saved.
+26d2c|Load the suspend data?
+27570|No suspend data found.//Insert the memory card (PS2)/with the suspend data/into slot 1.
+2925c|Loading the suspend data.//Do not remove the/memory card (PS2)/in slot 1.
+2ac20|Loading the suspend data failed.//The suspend data/may be corrupted.
+2c270|Save the suspend data to/the memory card (PS2)/in slot 1?//(At least 50KB of/free space is needed)
+2e368|Not enough free space on/the memory card (PS2)/in slot 1.//Saving suspend data needs/at least 50KB of free space.
+3056c|Suspend data already exists.//Overwrite the/suspend data?
+31aa4|Saving suspend data to/the memory card (PS2)/in slot 1.//Do not remove the/memory card (PS2).
+33ae8|Saving the suspend/data failed.
+344e0|There is no save data on/the memory card (PS2)/in slot 1.//Please use a/memory card (PS2)/with saved game data.
+369c8|Loading the game/data failed.//The game data/may be corrupted.
+38158|The data will be overwritten.//The old data will be lost./Are you sure?
+396e0|Saving game data to/the memory card (PS2)/in slot 1.//Do not remove the/memory card (PS2).
+3b624|Saving game data to/the memory card (PS2)/in slot 2.//Do not remove the/memory card (PS2).
+3d678|Not enough free space on/the memory card (PS2)/in slot 1.//Saving game data needs/at least 70KB of free space.
+3fa1c|Saving the data failed.
+40208|Loading the data.//Do not remove the/memory card (PS2)/in slot 1.
+418c0|Loading the data.//Do not remove the/memory card (PS2)/in slot 2.
+42f94|There is no/memory card (PS2)/in slot 1 or slot 2.
+4411c|There is no system data/on the memory card (PS2)/in slot 1.
+45304|Not enough free space on/the memory card (PS2)/in slot 2.//Saving game data needs/at least 70KB of free space.
+476ec|The memory card (PS2)/in slot 2 has/been changed.
+48764|The memory card (PS2)/in slot 2 is/not formatted.//Please use a/memory card (PS2)/with saved game data.
+4abd4|There is no save data on/the memory card (PS2)/in slot 2.//Please use a/memory card (PS2)/with saved game data.
+4e548|@19,0,37,21:Yes
+4e75c|@19,0,57,19:No
+4e9e0|@19,0,38,20:Back
+4ec18|@19,0,36,21:More
+4ee5c|@26,0,134,16:About System Data
+4f1c4|@19,0,36,21:End
+4f40c|@19,0,37,21:Next
+4d080|Return to the title screen/without saving the/clear data?
+[0692]
+c8|@21,0,130,26:Invest funds@21,29,130,25:Close
+758|@21,0,130,26:Add funds@21,29,130,25:Close
+dcc|@21,0,130,26:Show next@21,29,130,26:Close
+[280a]
+167f4|@8,17,240,26:+Showing Minovsky density
+181ac|@8,17,240,26:+Showing command range
+
+[27e1]
+48|@10,33,264,17:Commands for everything to do with@10,50,264,17:information, such as checking data and@10,67,264,17:funding the Intelligence bureau.
+
+# army names in the battle scenes
+[2905]
+2a9c|Federation
+3348|Zeon
+3a28|Titans
+3f58|Legitimate Zeon
+4650|Zeon Reborn
+4d28|Neo Zeon
+5360|A.E.U.G.
+56f4|Axis
+5be4|Delaz Fleet
+61a0|Glemy Forces
+6720|Tem Ray's Army

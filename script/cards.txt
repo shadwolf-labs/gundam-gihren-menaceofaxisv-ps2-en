@@ -1,0 +1,16 @@
+# the campaign cards of Force Select (0d9b-0da9)
+0d9b=Unconfirmed
+0d9c=Principality of Zeon
+0d9d=Earth Federation
+0d9e=A.E.U.G.
+0d9f=A.E.U.G. - Quattro
+0da0=Titans
+0da1=Titans - Scirocco
+0da2=Axis
+0da3=Axis - Glemy
+0da4=Legitimate Zeon
+0da5=Zeon Reborn
+0da6=Neo Zeon - Casval
+0da7=Delaz Fleet
+0da8=Neo Zeon - Char
+0da9=Tem Ray's Army
