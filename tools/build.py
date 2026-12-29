@@ -57,7 +57,7 @@ def elf():
     P.append((0x2C89F8, b''.join(x.to_bytes(4, 'little') for p in [(PVT, NONE), (CPL, NONE), (SGT, NONE), (SGT, M), (TWO, LT), (ONE, LT), (CPT, NONE), (MAJ, NONE), (LT, COL), (COL, NONE), (M, GEN), (LT, GEN), (GEN, NONE)] for x in p)))
     d = raw_elf()
     for i in (0, 4, 7, 65): a = 0x25AAD0 + 12 * i; x = d[a - 0xFF000:a - 0xFF000 + 12]; assert x[7] == 34; P += [(a + 4, x[7:8]), (a + 7, x[4:5])]      # plan names in two words: Operation + V / Odessa / Star One / Stardust
-    import banner, phase, saves; return P + banner.elf(raw) + saves.elf(d) + phase.patch(d)
+    import banner, phase, saves, wipe; return P + banner.elf(raw) + saves.elf(d) + phase.patch(d) + wipe.patch(d)
 def blocks(a, b, gap=64):
     """changed stretches [(file offset, bytes)]"""
     x = [i for i in range(0, len(a), 64) if a[i:i + 64] != b[i:i + 64]]; out = []

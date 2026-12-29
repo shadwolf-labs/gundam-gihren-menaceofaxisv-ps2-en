@@ -1,4 +1,4 @@
-"""Apply a release patch with the real Delta Patcher program to a temporary copy of the original image and compare with test_j.iso (after Gatchaman PS2's deltapatcher_test.ps1)"""
+"""Apply a release patch with the real Delta Patcher program to a temporary copy of the original image and compare with test_j.iso (after Gatchaman PS2's deltapatcher_test.ps1).   dp_test.py v1.1"""
 import ctypes, glob, hashlib, os, shutil, subprocess, sys, time
 from ctypes import wintypes as W
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -17,7 +17,7 @@ def tops(pid):
 def kids(h):
     o = []; u.EnumChildWindows(h, CB(lambda c, l: (o.append(c), True)[1]), 0); return o
 work = os.path.join(paths.ROOT, "work", "dp"); os.makedirs(work, exist_ok=True)
-copy = os.path.join(work, "copy.iso"); shutil.copyfile(paths.ORIGINAL, copy); patch = glob.glob(glob.escape(os.path.join(paths.ROOT, "release")) + "/*.v*.xdelta")[0]
+copy = os.path.join(work, "copy.iso"); shutil.copyfile(paths.ORIGINAL, copy); patch = glob.glob(glob.escape(os.path.join(paths.ROOT, "release")) + "/*.%s.xdelta" % sys.argv[1])[0]
 p = subprocess.Popen([r"D:\Claude\Delta Patcher\DeltaPatcher.exe"], cwd=work)
 try:
     for _ in range(40):

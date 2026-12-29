@@ -47,6 +47,9 @@ First survey 2026-12-25 (from the Claude app, scripts in tools/survey/).
 - Files 09ED-0D4A database (name 511x44 drawn, voice actor, series, article 220 wide, side, model number); 0D4C-0DAA area names; 0DAC-2357 dialogue; 24FA-2630 pictures; 26F7-27FF MESSAGE boxes
   (469 wide), 2800-280A small ones; 2943-294D endings (lines cut up and overlapping in one picture); 0025/0026 PS1 menu sets.
 - Dialogue (tools/dialog.py): MRG of 6 {id: u16 speaker, TX strip 330 wide in reading order, palette, line list {lines, cells per line}, lip-sync, VAG voice}. Mostly 20 cells a line, up to 26.
+- Dialogue reveal: 0x18A7C8 counts, 0x18AB20 draws the blocks shown so far (ours: tools/wipe.py, also the next block, partly). Variables from 0x13AECB0: +4 frames per block, +6 blocks, +30 time, +36 shown, +3A state
+  (1 running, 2 waits for the button, 3 done), +48 window kind (3 = event scenes, all at once). Frames per block = 2 x lip-sync length // blocks with voice; by text speed 0 / 5 / 10 without (0x14040FA voice, 0x14040FD speed). At most 226 blocks a message.
+  Recording tools: work/wipefind.py, wiperec.py, wipemodes.py, wipecold.py; work/speed.py compares the timing of all dialogues with the original.
 
 ## Test recipe
 - captures/pcsx2/cards_keep = card with system data. tools/run.py, PINE 28152, desktop gihren_axis_capture. State 1 = opening movie, state 2 = prologue (Revil, Normal).

@@ -25,3 +25,6 @@ unattended go here, each with how to reverse it.
 - **正統ジオン = Legitimate Zeon, 新生ジオン = Zeon Reborn** (user), everywhere. The game's own English banners LEGITIMACY ZEON / NEW ZEON (map screen, enemy turn) are changed to match, put together from the game's own letters (Claude's choice). Reverse: banner.apply and banner.elf in tools/build.py. Short forms where there is no room: Legit.Zeon, ZeonReborn (narrow lists, save titles).
 - **Kelley Layzner** (user: look it up): the spelling of the official Gundam site, en.gundam-official.com. Reverse: search in script/.
 - **Name of the public repo** (user): github.com/shadwolf-labs/gundam-gihren-menaceofaxisv-ps2-en. v1.0 released 2026-12-25 at the user's word.
+
+## 2026-12-29 (the user)
+- **Dialogue text slides in smoothly** instead of block by block (user chose this over cutting between letters or letter by letter). Reverse: take wipe.patch out of tools/build.py.
