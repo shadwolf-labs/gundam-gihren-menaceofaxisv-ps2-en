@@ -35,6 +35,7 @@ def font(b):
 FREE = 0x11B018                                         # 384 bytes: a routine the game never calls (checked: no call, jump or pointer to it)
 HELP = 0x114288                                         # 88 bytes, never called
 STUB = 0x11B4E8                                         # 104 bytes, also never called
+STRCPY = 0x230A5C                                       # the game's own library routine
 REF = 0x1D                                              # a name that starts with this code: the next two bytes say where in the big name pool it stands
 NAMES = (0x1DAF00, 0x1DDE68)                            # (file offsets) all names of people and machines, in alphabetical order
 def ref(i): return bytes([REF, 0x80 | i >> 7, 0x80 | i & 127])
@@ -82,6 +83,14 @@ def code(d):
     # the one sentence that gets a name through %s: hand over the name itself instead of the reference
     n = asm(HELP, '\n'.join(['sll v1,a0,6', 'lui v0,0x13f', 'addiu v0,v0,0x39de', 'addu v0,v0,v1', 'lbu a0,2(v0)', 'addiu v1,zero,%d' % REF, 'bne a0,v1,end', 'lbu v1,3(v0)', 'lbu a0,4(v0)', 'sll v1,v1,7', 'addu a0,a0,v1', 'lui v0,%d' % h2, 'addu v0,v0,a0', 'addiu v0,v0,%d' % (l2 - 2), 'end:', 'jr ra', 'nop']))
     assert len(n) <= 88; P.append((HELP, n)); assert d[0x160014 - B:0x160018 - B] == bytes.fromhex('2c6e040c'); P.append((0x160014, struct.pack('<I', 3 << 26 | HELP >> 2)))
+    # the promotions list puts a mark in front of the name (strcpy + strcat): hand over the name itself there too
+    o = lambda x: struct.unpack_from('<I', d, x - B)[0]; assert o(0x16B240) == 3 << 26 | 0x11B8B0 >> 2; P.append((0x16B240, struct.pack('<I', 3 << 26 | HELP >> 2)))
+    # lists that write a machine's name into a buffer (32 bytes) and add the marks +F, -F, + behind it: copy the name, not the reference, or the marks are lost
+    COPY = STUB + len(asm(STUB, '\n'.join(src))); END = FREE + 352; assert not any(o(q) == 3 << 26 | x >> 2 for q in range(0x100000, 0x245C00, 4) if not FREE <= q < FREE + 384 for x in (0x11B018, 0x11B148, 0x11B4E8, HELP)); P.append((END, asm(END, 'raw %08x\nnop' % (2 << 26 | STRCPY >> 2))))
+    n = asm(COPY, '\n'.join(['lbu v0,0(a1)', 'addiu v1,zero,%d' % REF, 'raw %08x' % (5 << 26 | REG['v0'] << 21 | REG['v1'] << 16 | ((END - COPY - 12) >> 2 & 0xFFFF)), 'lbu v0,1(a1)', 'lbu v1,2(a1)', 'sll v0,v0,7', 'addu v0,v0,v1', 'lui a1,%d' % h2, 'addu a1,a1,v0', 'raw %08x' % (2 << 26 | STRCPY >> 2), 'addiu a1,a1,%d' % l2]))
+    assert COPY + len(n) <= STUB + 104, len(n); P.append((COPY, n)); assert max(len(enc(machine(k))) for k in range(579)) + 3 <= 32
+    for q in (0x145B9C, 0x15982C, 0x159A58, 0x166330, 0x1666AC, 0x166CB8): assert o(q) == 3 << 26 | STRCPY >> 2; P.append((q, struct.pack('<I', 3 << 26 | COPY >> 2)))
+    assert o(0x15C454) == 3 << 26 | 0x2319C8 >> 2 and o(0x15C458) == 0x24460034; P.append((0x15C454, struct.pack('<2I', 3 << 26 | COPY >> 2, 0x24450034)))      # sprintf("%s", name)
     a = 0x11B1E8 - B; assert d[a:a + 8] == bytes.fromhex('2500023ce8c55324'); P.append((0x11B1E8, asm(0x11B1E8, 'lui v0,%d\naddiu s3,v0,%d' % (hi, lo))))
     a = 0x11B208 - B; o = lambda x: '%08x' % struct.unpack_from('<I', d, x - B)[0]; keep = [o(x) for x in range(0x11B23C, 0x11B248, 4)]; body = [o(x) for x in range(0x11B24C, 0x11B290, 4)]
     T = '\n'.join(['addu v0,a0,s3', 'lbu s0,0(v0)', 'addiu v1,zero,16', 'addu a1,s0,s3', 'sltiu v0,s0,160', 'beql v0,zero,narrow', 'lbu v1,96(a1)', 'narrow:', 'sw v1,8(sp)', 'addiu a1,zero,255', 'beq s0,a1,next', 'nop']

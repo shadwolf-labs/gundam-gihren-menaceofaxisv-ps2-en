@@ -75,7 +75,7 @@ First survey 2026-12-25 (from the Claude app, scripts in tools/survey/).
 ## Pictures with words that are not in the obvious places
 - 0082 save cards (Difficulty / Turn / Play Time under the emblem), 09ea title picture (tile map, 8 bit), 26e6-26f5 help pages, 0d9b-0da9 campaign cards, 27e1 small MESSAGE box.
 - 265c-26e4 = 137 character plates (450x249) with the name under each portrait: script/plates.txt, tools/plates.py. The palette ("PL") stands behind the picture inside the PSET.
-- Full sweep (work/sweep.py): lists every picture the build leaves untouched (36,466). All 16-colour ones and all large full-colour ones outside the battle graphics were looked at, of the small full-colour ones one per shape and file group (portraits, machines, effects): nothing Japanese left. NOT looked at: the full-colour battle graphics 0104-0436 (machine sprites).
+- Full sweep (work/sweep.py): lists every picture the build leaves untouched (36,466). All 16-colour ones and all large full-colour ones outside the battle graphics were looked at, of the small full-colour ones one per shape and file group (portraits, machines, effects): nothing Japanese left. The battle graphics 0104-0436 were looked at on 2026-12-30: nothing Japanese.
 
 - Pictures inside the program: SD0 block at 0x245F90 (file offset 0x146F90, 0x661C packed, 0xD080 unpacked, loaded to 0x13CC300) = the four phase titles, small English copies, 7 emblems
   (tools/phase.py). The PTN SETs at 0x264990, 0x268F20, 0x26D3C8 are effects without words.
@@ -95,3 +95,10 @@ First survey 2026-12-25 (from the Claude app, scripts in tools/survey/).
 - Battle: from the world map "Military > Move" into an enemy area, "End"; then Circle = fight by hand, Triangle = automatic. States by program checksum: work/states.py.
 - SD0 packing for the disc: sd0.keep (sd0keep.c) = original codes repeated where the content is unchanged, our own codes only for the changed parts, fallen back into step with the original groups of 8.
   Patch 508 MB -> 25 MB. After every build: tools/checkdisc.py.
+
+## Name references (tools/small.py)
+- A stored name of a person (record 0x13F39DE + 64 x number, +2) or machine (0x24CF70 + 80 x number, +0x34) is {1D, 8x, xx} = place in the name pool. Only the drawing routine 0x11B198 understands it, and only at the start of a text.
+  Code that joins a name with other text must get the name itself: HELP (0x114288, instead of 0x11B8B0) or COPY (behind STUB, instead of strcpy 0x230A5C).
+- The references are also written into saves: pool places must not move, or old saves show wrong names. So a full name must not change its length or alphabetical place without a look at this.
+- Promotions: at the start of a turn, person record +0x14 (merit) >= 100, +0x13 = rank; list of the promoted at 0x1404E08. Units: 0x13EB22C + 0x2AF8 x side + 0x2C x number, +2 machine, +0x1E marks (bit 0 -F/+F, bit 1 +).
+- work/promo.py, marks.py, cold.py: the tests. State 5 = title, 4 = world map (program of 2026-12-30).

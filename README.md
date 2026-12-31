@@ -7,7 +7,7 @@ other armies through the wars of the Universal Century, develop mobile suits, an
 
 Also known as: *Gihren's Greed: The Menace of Axis V*, *Giren no Yabou: Axis no Kyoui V*.
 
-**Current version: 1.1** (29 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.2** (31 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ The patch applies to the Redump image of the game.
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Kidou Senshi Gundam - Gihren no Yabou - Axis no Kyoui V (Japan).iso` | `Gihrens.Ambition.Menace.of.Axis.V.PS2.English.v1.1.xdelta` |
+| `Kidou Senshi Gundam - Gihren no Yabou - Axis no Kyoui V (Japan).iso` | `Gihrens.Ambition.Menace.of.Axis.V.PS2.English.v1.2.xdelta` |
 
 Apply it to the `.iso` with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta patcher.
 Check your image first:
@@ -76,5 +76,7 @@ This is an unofficial fan project, not affiliated with the rights holders. Pleas
 
 ## Version history
 
+- **1.2** (2026-12-31): the Promotions window shows the characters' names instead of garbled text; unit names show their
+  marks (-F, +F, +) again; one misspelled name corrected (Gady Kinzey).
 - **1.1** (2026-12-29): dialogue text now slides in smoothly instead of appearing in jerky steps with cut-off letters.
 - **1.0** (2026-12-25): first release.
