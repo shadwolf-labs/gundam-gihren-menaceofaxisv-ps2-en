@@ -12,19 +12,21 @@ B = 0x100000 - 0x1000
 PUNCT = ' !"&\'()+-./0123456789:,%'                     # codes 01..
 CODE = {c: i + 1 for i, c in enumerate(PUNCT) if i + 1 != 0x25}
 CODE.update({chr(65 + i): 0x80 + i for i in range(26)}); CODE.update({chr(97 + i): 0xE0 + i for i in range(26)}); CODE['['] = 0x1B; CODE[']'] = 0x1C
+LL, LA, QU = '\u01c1\u01c2\u01c3'; JOIN = {LL: 'll', LA: 'La', QU: 'qu'}; CODE.update({LL: 0x9A, LA: 0x9B, QU: 0x9C})   # two letters as one: makes a name one byte shorter (see KEPT)
 FIRST = 160                                             # first new cell (row 5); the drawing routine treats cells from here on as narrow
 CELL = {c: FIRST + i for i, c in enumerate(sorted(CODE)) if c != ' '}
 assert max(CELL.values()) < 0xFE and len(set(CODE.values())) == len(CODE)
 FONT = os.path.join(R, 'tools', 'fonts', 'CabinCondensed-Bold.ttf'); SIZE = 17; BASE = 13
 _f = ImageFont.truetype(FONT, SIZE)
-WIDTH = {c: max(3, int(_f.getlength(c) + .75)) for c in CODE}; WIDTH[' '] = 4
+WIDTH = {c: max(3, int(_f.getlength(c) + .75)) for c in CODE if c not in JOIN}; WIDTH[' '] = 4; WIDTH.update({c: sum(WIDTH[x] for x in t) for c, t in JOIN.items()})
 def enc(t): return bytes(CODE[c] for c in t)
 def width(t): return sum(WIDTH[c] for c in t)
 def font(b):
     o = b.index(b'TX\0\0'); n, w, h = struct.unpack_from('<IHH', b, o + 4); assert (w, h) == (512, 80)
     a = np.frombuffer(b, np.uint8, 512 * 40, o + 12); px = np.zeros((128, 512), np.uint8); px[:80] = np.stack([a & 15, a >> 4], 1).reshape(80, 512)
     for c, k in CELL.items():
-        I = Image.new('L', (16, 16)); ImageDraw.Draw(I).text((0, BASE), c, font=_f, fill=255, anchor='ls'); assert _f.getbbox(c, anchor='ls')[2] <= 16, c
+        I = Image.new('L', (16, 16)); D = ImageDraw.Draw(I); assert (WIDTH[c] if c in JOIN else _f.getbbox(c, anchor='ls')[2]) <= 16, c
+        for i, x in enumerate(JOIN.get(c, c)): D.text((i * WIDTH[JOIN.get(c, c)[0]], BASE), x, font=_f, fill=255, anchor='ls')
         px[k // 32 * 16:k // 32 * 16 + 16, k % 32 * 16:k % 32 * 16 + 16] = np.minimum(15, (np.asarray(I).astype(int) * 16 + 100) // 255)
     t = b'TX\0\0' + struct.pack('<IHH', 12 + 512 * 64, 512, 128) + (px[:, ::2] | px[:, 1::2] << 4).tobytes()
     # MRG of 2: the picture, its colours
@@ -139,10 +141,15 @@ def put_ref(b, o, room, t, what):
     if any(b[e:o + room]): PROBLEMS.append('%s: other data after "%s"' % (what, text(b, o)))
     b[o:o + room] = ref(PLACE[enc(t)]).ljust(room, b'\0')
 PLACE = {}; EXTRA = ['Can Withdraw', 'Confined']               # words too long for their own place
+# saves hold places in this pool, so a name changed after v1.0 stays where the old one stood: new name -> (old name, letters to store)
+KEPT = {'Akahana': ('Red Nose', 'Akahana'), 'Mulligan': ('Marigan', 'Mu' + LL + 'igan'), 'La Coque': ('Racock', LA + ' Co' + QU + 'e'), 'Antonio Karas': ('Antonio Karras', 'Antonio Karas'),
+    'Gene Coliny': ('Jean Colliny', 'Gene Coliny'), 'Dreyse': ('Dreize', 'Dreyse'), 'Detrow Kossel': ('Detrof Cossel', 'Detrow Kossel')}
 def pool():
     """fills PLACE; -> bytes"""
-    L = sorted({enc(full(k)) for k in range(276) if N.get(0x9f4 + k)} | {enc(machine(k)) for k in range(579)} | {enc(x) for x in EXTRA}); o = bytearray()
-    for x in L: PLACE[x] = len(o); o += x + b'\0'
+    K = {enc(n): (enc(a), enc(b)) for n, (a, b) in KEPT.items()}
+    L = sorted({enc(full(k)) for k in range(276) if N.get(0x9f4 + k)} | {enc(machine(k)) for k in range(579)} | {enc(x) for x in EXTRA}, key=lambda x: K.get(x, (x,))[0]); o = bytearray(); assert set(K) <= set(L)
+    for x in L:
+        a, b = K.get(x, (x, x)); assert len(b) <= len(a), x; PLACE[x] = len(o); o += b.ljust(len(a), b'\0') + b'\0'
     assert len(o) <= NAMES[1] - NAMES[0], len(o); return bytes(o)
 def other(t):
     """everything else: weapons, plans, areas, words; None = nothing to do"""

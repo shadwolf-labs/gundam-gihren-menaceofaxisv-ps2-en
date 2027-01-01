@@ -17,6 +17,10 @@ sister game *Blood of Zeon*) and the tables of `..\..\Mobile Suit Z Gundam PSX\d
 デュバル Duval; ソンネン Sonnen; フェデリコ・ツァリアーノ Federico Czariano; ヴェルナー・ホルバイン Werner Holbein.
 "First-name" forms in dialogue as spoken: ハマーン様 Lady Haman, ミネバ様 Lady Mineva, シャア Char, クワトロ大尉 Lieutenant Quattro.
 
+マリガン Mulligan (2001 dub credits; was Marigan); 赤鼻 / アカハナ Akahana (was Red Nose), both as in the PS2 sister games, changed in v1.3 after a player's report.
+Also changed in v1.3 to the spellings of *War for Zeon Independence* (user's decision): ラコック La Coque; アントニオ・カラス Antonio Karas; ジーン・コリニー Gene Coliny; ドライゼ Dreyse; デトローフ・コッセル Detrow Kossel.
+デミトリー stays Demitry, as in the other games (Dimitry there is another man, テキサン・ディミトリー Texan Dimitry).
+
 ## Machines the other lists lack
 ΖΖガンダム ZZ Gundam; フルアーマーΖΖ Full Armor ZZ Gundam; Ζプラス Zeta Plus; Ｓガンダム S Gundam; νガンダム Nu Gundam; Ｈi－νガンダム Hi-Nu Gundam; リ・ガズィ Re-GZ; ジェガン Jegan; ネロ Nero;
 ゼク・アイン / ゼク・ツヴァイ Xeku Eins / Xeku Zwei; ガザＣ / ガザＤ Gaza-C / Gaza-D; ガ・ゾウム Ga-Zowmn; ガルスＪ Galluss-J; ズサ Zssa; ハンマ・ハンマ Hamma Hamma; Ｒ・ジャジャ R-Jarja; バウ Bawoo;

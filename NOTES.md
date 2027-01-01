@@ -100,5 +100,6 @@ First survey 2026-12-25 (from the Claude app, scripts in tools/survey/).
 - A stored name of a person (record 0x13F39DE + 64 x number, +2) or machine (0x24CF70 + 80 x number, +0x34) is {1D, 8x, xx} = place in the name pool. Only the drawing routine 0x11B198 understands it, and only at the start of a text.
   Code that joins a name with other text must get the name itself: HELP (0x114288, instead of 0x11B8B0) or COPY (behind STUB, instead of strcpy 0x230A5C).
 - The references are also written into saves: pool places must not move, or old saves show wrong names. So a full name must not change its length or alphabetical place without a look at this.
+- Renaming a person after v1.0: small.KEPT keeps the new name at the old name's place (it may not be longer; codes 0x9A-0x9C = "ll", "La", "qu" as one letter save a byte each, small.JOIN). Lists sorted by name go by that place, so Akahana and La Coque stand among the R's, Gene Coliny among the J's.
 - Promotions: at the start of a turn, person record +0x14 (merit) >= 100, +0x13 = rank; list of the promoted at 0x1404E08. Units: 0x13EB22C + 0x2AF8 x side + 0x2C x number, +2 machine, +0x1E marks (bit 0 -F/+F, bit 1 +).
 - work/promo.py, marks.py, cold.py: the tests. State 5 = title, 4 = world map (program of 2026-12-30).

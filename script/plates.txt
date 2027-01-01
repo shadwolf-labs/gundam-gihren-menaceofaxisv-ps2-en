@@ -13,14 +13,14 @@
 2670 2671|Kou Uraki|Chuck Keith
 2672 2673|Christina Mackenzie
 2674 2675|Master P. Rayer|Maximilian Berger|Leung Reefei
-2676 2677|Jean Colliny|Nakahha Nakato
+2676 2677|Gene Coliny|Nakahha Nakato
 2678 2679 2686 2687|Proto Zero
 267a 267b|Shin Matsunaga|Cucuruz Doan
 267c 267d|John Kowen
 267e 267f|Yuu Kajima|Philip Hughes|Samana Fyuris
 2680 2681|Jack Bayard|Adam Stingray
 2682 2683|Reed
-2684 2685|Gopp|Antonio Karras
+2684 2685|Gopp|Antonio Karas
 2688 2689|Shin Matsunaga
 268a 268b|Oliver May|Monique Cadillac
 268c 268d|Rosamia Badam|Gates Capa
@@ -28,7 +28,7 @@
 2690 2691|Yazan Gable|Dunkel Cooper|Ramsus Hasa
 2692 2693|Amuro Ray
 2694 2695|Sayla Mass|Mirai Yashima
-2696 2697 269e 269f|Cima Garahau|Detrof Cossel|Kurt
+2696 2697 269e 269f|Cima Garahau|Detrow Kossel|Kurt
 269a 269b|Amuro Ray|Bright Noa
 269c 269d|Kai Shiden|Hayato Kobayashi
 26a0 26a1|Kycilia Zabi|M'Quve

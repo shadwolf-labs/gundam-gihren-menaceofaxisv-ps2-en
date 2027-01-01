@@ -28,3 +28,8 @@ unattended go here, each with how to reverse it.
 
 ## 2026-12-29 (the user)
 - **Dialogue text slides in smoothly** instead of block by block (user chose this over cutting between letters or letter by letter). Reverse: take wipe.patch out of tools/build.py.
+
+## 2026-12-31 (player's report, passed on by the user)
+- **Marigan -> Mulligan, Red Nose -> Akahana**, as in the PS2 sister games. Reverse: names.txt, credits.txt, small.txt, names_src.txt and small.KEPT.
+- **La Coque, Antonio Karas, Gene Coliny, Dreyse, Detrow Kossel** (user): the spellings of our other games rather than those of the English dub casts (Callas, Dimitri, Dreiser, Detloff Cossel).
+  The user was shown "Dimitry" as the other games' form of Demitry; that was a mistake (Texan Dimitry is someone else), so Demitry was left alone. Reverse: same files plus plates.txt, small2.txt, en/talk6.tsv, en/article1.tsv.

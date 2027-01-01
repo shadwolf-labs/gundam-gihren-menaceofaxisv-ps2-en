@@ -7,7 +7,7 @@ Garma Zabi|Katsuji Mori
 Conscon|Osamu Kato
 Twanning|Masaharu Sato
 Barom|Masaru Ikeda
-Racock|Koji Totani
+La Coque|Koji Totani
 M'Quve|Masahiko Tanaka
 Char Aznable|Shuichi Ikeda
 Casval Deikun|Shuichi Ikeda
@@ -21,12 +21,12 @@ Clamp|Issei Futamata
 Mash|Masaharu Sato
 Ortega|Issei Futamata
 Simus|Anze Mari
-Marigan|Koji Totani
+Mulligan|Koji Totani
 Darota|Toshio Furukawa
 Lalah Sune|Keiko Han
 Cozun Graham|Katsuhisa Hoki
 Tokwan|Koji Totani
-Red Nose|Osamu Kato
+Akahana|Osamu Kato
 Cucuruz Doan|Kan Tokumaru
 Denim|Kenichi Ogata
 Demitry|Toshio Furukawa
@@ -42,7 +42,7 @@ Gopp|Shigeyuki Hosoi
 Elran|Takashi Nakaki
 Tianem|Yuji Fujishiro
 Paolo|Issei Masamune
-Antonio Karras|Issei Futamata
+Antonio Karas|Issei Futamata
 Wakkein|Kazuyuki Sogabe
 Woody Malden|Masaaki Okabe
 Matilda Ajan|Keiko Toda
@@ -184,19 +184,19 @@ Christina Mackenzie|Megumi Hayashibara
 Aiguille Delaz|Kiyoshi Kobayashi
 Neuen Bitter|Masaru Ikeda
 Cima Garahau|Mari Mashiba
-Dreize|Takashi Nakaki
+Dreyse|Takashi Nakaki
 Anavel Gato|Akio Otsuka
 Kelley Layzner|Tessho Genda
 Billy Gradle|Minoru Inaba
 Wolfgang Wahl|Kazuhiko Kishino
-Detrof Cossel|Hirohiko Kakegawa
+Detrow Kossel|Hirohiko Kakegawa
 Kurt|Minoru Inaba
 Gary|Takashi Taguchi
 Adamski|Aruno Tahara
 Karius|Nobuo Tobita
 Yuri Hasler|Shin Aomori
 Green Wyatt|Hideyuki Tanaka
-Jean Colliny|Kazuhiko Kishino
+Gene Coliny|Kazuhiko Kishino
 John Kowen|Takeshi Watabe
 Eiphar Synapse|Chikao Otsuka
 Nakahha Nakato|Shinya Otaki

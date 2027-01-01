@@ -15,13 +15,13 @@
 @0a35 Lalah Sune;Challia Bull;Dren;Denim;Gene
 @0a3a Slender;Ramba Ral;Crowley Hamon;Clamp;Acous
 @0a3f Cozun Graham;Gaia;Ortega;Mash;Gadem
-@0a44 Flanagan Boone;Tokwan;Demitry;Simus;Red Nose
+@0a44 Flanagan Boone;Tokwan;Demitry;Simus;Akahana
 @0a49 Cucuruz Doan;Desert Rommel;Steiner Hardy;Bernard Wiseman;Mikhail Kaminsky
 @0a4e Neuen Bitter;Aiguille Delaz;Cima Garahau;Anavel Gato;Anavel Gato
 @0a53 Kelley Layzner;Kelley Layzner;Johnny Ridden;Shin Matsunaga;Ginias Sahalin
 @0a58 Aina Sahalin;Norris Packard;Nimbus Schterzen;Marion Welch;Kusko Al
 @0a5d Casval Deikun;Gabriel Ramirez Garcia;Chuck Keith;Karius;Billy Gradle
-@0a62 Dreize;Yuri Hasler;Paptimus Scirocco;Paptimus Scirocco;Yazan Gable
+@0a62 Dreyse;Yuri Hasler;Paptimus Scirocco;Paptimus Scirocco;Yazan Gable
 @0a67 Yazan Gable;Jerid Messa;Jerid Messa;Kacricon Cacooler;Kacricon Cacooler
 @0a6c Mouar Pharaoh;Mouar Pharaoh;Four Murasame;Four Murasame;Rosamia Badam
 @0a71 Rosamia Badam;Buran Blutarch;Lila Milla Rira;Emma Sheen;Emma Sheen
@@ -30,9 +30,9 @@
 @0a80 Kamille Bidan;Fa Yuiry;Haman Karn;Mashymre Cello;Chara Soon
 @0a85 Glemy Toto;Rakan Dahkaran;Master P. Rayer;Leung Reefei;Maximilian Berger
 @0a8a Visch Donahue;Layla Raymond (Cyber NT-001);Cyber Newtype-002;Cyber Newtype-003;Cyber Newtype-004
-@0a8f Antonio Karras;Job John;Ethan Ryer;Kojima;Eledore Massis
-@0a94 Michel Ninorich;Jean Colliny;Nakahha Nakato;Racock;Marigan
-@0a99 Yuri Kellerne;Killing;Andy Strauss;Adamski;Detrof Cossel
+@0a8f Antonio Karas;Job John;Ethan Ryer;Kojima;Eledore Massis
+@0a94 Michel Ninorich;Gene Coliny;Nakahha Nakato;La Coque;Mulligan
+@0a99 Yuri Kellerne;Killing;Andy Strauss;Adamski;Detrow Kossel
 @0a9e Kurt;Jack Bayard;Adam Stingray;Dick Allen;Raban Kirks
 @0aa3 Darota;Masado;Topp;Dell;Ath
 @0aa8 Bone Abust;Barry;Lunen;Von Helsing;Wolfgang Wahl

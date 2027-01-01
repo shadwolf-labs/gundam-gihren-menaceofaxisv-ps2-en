@@ -17,7 +17,7 @@
 %sｾﾝﾖｳｷ ｹﾞﾝｶｲ+50=%s's Unit Limit+50;ﾘﾀﾞﾂｶﾉｳ=Can Withdraw;ｸﾞﾚﾐｰｸﾞﾝ=Glemy Forces;ﾃﾑ･ﾚｲｸﾞﾝ=Tem Ray Army;ﾏｸﾞﾈｯﾄ･ｺｰﾃｨﾝｸﾞ･ｷｮｳｶ=Magnetic Coating
 # people with one-word short names (kana -> English), used in the lists and beside units
 [person]
-ﾆｯｶｰﾄﾞ=Nickard;ｳｯﾃﾞｨ=Woody;ｺｰｳｪﾝ=Kowen;ｼﾅﾌﾟｽ=Synapse;ﾄﾞｱﾝ=Doan;ﾛﾝﾒﾙ=Rommel;ｸﾞﾗｰﾄﾞﾙ=Gradle;ﾊｽﾗｰ=Hasler;ﾗｶﾝ=Rakan;ｶﾗｽ=Karras;ﾗｲﾔｰ=Ryer;ｴﾚﾄﾞｱ=Eledore;ﾐｹﾙ=Michel;ｺﾘﾆｰ=Colliny;ﾅｶﾄ=Nakato;ﾕｰﾘ=Yuri;ｱﾝﾃﾞｨ=Andy;ｺｯｾﾙ=Cossel;ｼﾞｬｯｸ=Jack;ｱﾀﾞﾑ=Adam;ｱﾚﾝ=Allen;ｶｰｸｽ=Kirks;ﾍﾙｼﾝｸﾞ=Helsing;ｳﾞｧｰﾙ=Wahl;ﾌｪﾃﾞﾘｺ=Federico;ﾓﾆｸ=Monique;ﾎﾙﾊﾞｲﾝ=Holbein;ｿﾝﾈﾝ=Sonnen;ﾃﾞｭﾊﾞﾙ=Duval;ｹﾝ=Ken;ﾀﾞﾝｹﾙ=Dunkel;ﾗﾑｻｽ=Ramsus;ｻﾗ=Sarah
+ﾆｯｶｰﾄﾞ=Nickard;ｳｯﾃﾞｨ=Woody;ｺｰｳｪﾝ=Kowen;ｼﾅﾌﾟｽ=Synapse;ﾄﾞｱﾝ=Doan;ﾛﾝﾒﾙ=Rommel;ｸﾞﾗｰﾄﾞﾙ=Gradle;ﾊｽﾗｰ=Hasler;ﾗｶﾝ=Rakan;ｶﾗｽ=Karas;ﾗｲﾔｰ=Ryer;ｴﾚﾄﾞｱ=Eledore;ﾐｹﾙ=Michel;ｺﾘﾆｰ=Coliny;ﾅｶﾄ=Nakato;ﾕｰﾘ=Yuri;ｱﾝﾃﾞｨ=Andy;ｺｯｾﾙ=Kossel;ｼﾞｬｯｸ=Jack;ｱﾀﾞﾑ=Adam;ｱﾚﾝ=Allen;ｶｰｸｽ=Kirks;ﾍﾙｼﾝｸﾞ=Helsing;ｳﾞｧｰﾙ=Wahl;ﾌｪﾃﾞﾘｺ=Federico;ﾓﾆｸ=Monique;ﾎﾙﾊﾞｲﾝ=Holbein;ｿﾝﾈﾝ=Sonnen;ﾃﾞｭﾊﾞﾙ=Duval;ｹﾝ=Ken;ﾀﾞﾝｹﾙ=Dunkel;ﾗﾑｻｽ=Ramsus;ｻﾗ=Sarah
 ﾌﾗﾝｸﾘﾝ=Franklin;ｶﾂ=Katz;ﾍﾞﾙﾄｰﾁｶ=Beltorchika;ｱｽﾄﾅｰｼﾞ=Astonaige;ﾒｽﾞｰﾝ=Mezun;ｼﾞｭﾄﾞｰ=Judau;ﾙｰ=Roux;ﾋﾞｰﾁｬ=Beecha;ｴﾙ=Elle;ｲｰﾉ=Iino;ﾓﾝﾄﾞ=Mondo;ｴﾏﾘｰ=Emary;ﾒｯﾁｬｰ=Metcher;ﾐﾘｨ=Millie;ｺﾞｯﾄﾝ=Gottn;ｲﾘｱ=Illia;ﾊﾟﾝﾊﾟ=Pampa;ﾗﾝｽ=Lance;ﾆｰ=Nie;ｻﾄｳ=Sato;ｵｳｷﾞｭｽﾄ=Auguste;ﾌﾟﾙ=Ple;ﾌﾟﾙﾂｰ=Ple Two;ﾃﾞｨﾄﾞｰ=Dido;ﾁｪｰﾝ=Chan;ｹｰﾗ=Kayra;ﾊｻｳｪｲ=Hathaway;ｸｪｽ=Quess;ｷﾞｭﾈｲ=Gyunei;ﾅﾅｲ=Nanai;ﾚｽﾞﾝ=Rezin
 ﾌﾟﾙｸﾛｰﾝ1=Ple Clone 1;ﾌﾟﾙｸﾛｰﾝ2=Ple Clone 2;ﾌﾟﾙｸﾛｰﾝ3=Ple Clone 3;ﾌﾟﾙｸﾛｰﾝ4=Ple Clone 4;ﾌﾟﾙｸﾛｰﾝ5=Ple Clone 5;ｶｽﾍﾟﾝ=Kuspen;ﾏﾌﾃｨｰ=Mafty;J･ﾗｲﾃﾞﾝ=J. Ridden;S･ﾏﾂﾅｶﾞ=S. Matsunaga;N･ﾋﾞｯﾀｰ=N. Bitter;ﾌﾟﾛﾄ･ｾﾞﾛ=Proto Zero;ｷﾞｷﾞ･ｱﾝﾀﾞﾙｼｱ=G. Andalucia
 # machines: record number=short name (16 letters at most); the others are shortened by tools/small.py
